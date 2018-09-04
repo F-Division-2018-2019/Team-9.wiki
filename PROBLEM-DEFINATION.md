@@ -44,9 +44,13 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 
 1.Lift and place
+
 2.Easy to use
+
 3.Less energy and time consuming
+
 4.Portable
+
 Based on the information gathered through interaction with client and completing the phase 1.1 the problem definition is formulated as follows
 
 Problem definition version 1.1
