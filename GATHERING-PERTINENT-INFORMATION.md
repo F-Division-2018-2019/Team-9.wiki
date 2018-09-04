@@ -1,7 +1,19 @@
+Information sources
+------------------
+searched through
+1. Google websites
+2. Youtube videos
+
 Existing solutions:
 -------------------
-1. Cranes
+1.Cranes
+2.Drones
+3.Conveyor belt
+4. DIY Projects
+
+1.Cranes
 ------------
+
 A crane is a powerful and heavy machine that is equipped with cables and pulleys and is based upon the application of mechanical principles. It is used to lift loads beyond the human capability. Since the invention of the crane in ancient Greece, it has been a part of the working landscape. The mighty tool was soon used in Rome and Egypt. The design of crane has evolved to meet the industrial needs, and in the modern era, they coordinate with simple systems to achieve complex lifting techniques.
 
 The Working Principle of Cranes
@@ -86,12 +98,24 @@ Military surveillance
 Weather and climatic mapping
 Photography
 Drone-delivery services
-Sport – drone racing
+Sport – drone racing[2]
+
+3.Conveyor belt
+---------------
+Belt conveyor is a machine taking friction as the driving force to transport materials in continous way. The equipment consists of frame, conveyor belt , support,roller, tensioning  device , driving device etc.
+It can also work with production process in production system to have stream lined conveying line.[3]
+
 
 References :
 ------------
 [1]https://www.google.co.in/imgres?imgurl=http%3A%2F%2Fpngimg.com%2Fuploads%2Fcrane%2Fcrane_PNG8.png&imgrefurl=http%3A%2F%2Fpngimg.com%2Fdownload%2F20218&docid=ILKXzqcaIbow3M&tbnid=nRXio60VRr6VHM%3A&vet=10ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk..i&w=1000&h=702&bih=759&biw=1536&q=cranes&ved=0ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk&iact=mrc&uact=8
+
+[2] www,azorobotics.com/drone
+
+[3] www.sieheindustry.com/beltconveyor
+
 Youtube videos
+--------------
 
 1. https://youtu.be/2s8wkdNNmg8
 
