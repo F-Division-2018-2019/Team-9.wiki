@@ -104,6 +104,8 @@ Drone-delivery services
 Sport – drone racing[2]
 
 3.Conveyor belt
+-----------------
+
 
 ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FS5VvV4JrIRIPq8wIxSqnRz0W5kxgeap5KLAmuTteaxly8YP](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FS5VvV4JrIRIPq8wIxSqnRz0W5kxgeap5KLAmuTteaxly8YP)
 
