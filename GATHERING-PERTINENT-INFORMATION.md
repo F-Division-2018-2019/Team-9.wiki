@@ -3,6 +3,7 @@ Information sources
 searched through
 1. Google websites
 2. Youtube videos
+3. Books
 
 Existing solutions:
 -------------------
@@ -113,6 +114,12 @@ Sport – drone racing[2]
 ---------------
 Belt conveyor is a machine taking friction as the driving force to transport materials in continous way. The equipment consists of frame, conveyor belt , support,roller, tensioning  device , driving device etc.
 It can also work with production process in production system to have stream lined conveying line.[3]
+
+Costs:
+-------
+1. Crane - 
+2. Drone - 
+3. Conveyor belt - 
 
 
 References :
