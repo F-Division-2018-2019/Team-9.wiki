@@ -53,6 +53,7 @@ Problem definition version 1.1
 Design an automatic cargo lifting machine that can lift and place cargo at specified area and that is easy to use,less energy and time consuming and it should be portable. 
 
 1.3 Identify constraints
+---------------
 
 1. It should travel maximum distance of 5 feet.
 2. Dimensions of cargo 6* 8* 3 cm.
