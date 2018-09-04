@@ -138,7 +138,7 @@ parallel-pneumatic-gripper![https://blog.robotiq.com/hs-fs/hub/13401/file-248393
 
 Pneumatic grippers, as the name proposes, works with compressed air. The gripper is connected to a compressed air supply network. When air pressure is applied on the pistons, the gripper closes. When the pressure is released the gripper opens. The only way to manage the force in the gripper is to manage the air pressure in the air intake (or valve).
 
-To further elaborate on this concept, imagine that the gripper is two pneumatic actuators placed in opposite directions. Referring to the figure below. When the robot program asks the gripper to close against the part, first the valve (colored in green) is moving right to let the air pressure enter into the left portion of the pneumatic actuator (colored in pink). As the pressure builds up in this section, the piston moves in the ''x'' direction. The piston will then apply a force according to the pressure on the piston (Force = Pressure * Surface). To keep a constant force on the part, the valve can be closed or remains open and must keep a constant air pressure on the piston. 
+To further elaborate on this concept, imagine that the gripper is two pneumatic actuators placed in opposite directions. Referring to the figure below. When the robot program asks the gripper to close against the part, first the valve (colored in green) is moving right to let the air pressure enter into the left portion of the pneumatic actuator (colored in pink). As the pressure builds up in this section, the piston moves in the ''x'' direction. The piston will then apply a force according to the pressure on the piston (Force = Pressure * ![https://blog.robotiq.com/hs-fs/hub/13401/file-2483547305-jpg/pneumatic_schematic.jpg?t=1536069900938](https://blog.robotiq.com/hs-fs/hub/13401/file-2483547305-jpg/pneumatic_schematic.jpg?t=1536069900938)Surface). To keep a constant force on the part, the valve can be closed or remains open and must keep a constant air pressure on the piston. 
 
  
 
@@ -152,6 +152,7 @@ Notice that the working principle for a pneumatic gripper can be compared to a h
 
 Electric Gripper
 Electric grippers are actuated by electric motors. A lot of different motors can be used in this type of gripper (servo, steppers, etc.). Most of the time, the principle is a 4-bar linkage that translates the motions of the motor rotation into linear motion.
+![https://blog.robotiq.com/hs-fs/hub/13401/file-2484377049-jpg/gripper.jpg?t=1536069900938&width=395&name=gripper.jpg](https://blog.robotiq.com/hs-fs/hub/13401/file-2484377049-jpg/gripper.jpg?t=1536069900938&width=395&name=gripper.jpg)
 
 electric-robot-gripper
 There are different ways to synchronize the fingers. In some cases, a single screw will turn and a mechanism will go up and down as the fingers open and close. Other designs use gears (as shown in the figure) to make sure the two fingers open and close together. 
