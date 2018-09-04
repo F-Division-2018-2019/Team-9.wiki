@@ -1,6 +1,5 @@
 
-Design an automatic cargo lifting machine from building to another that can lift and place cargo at specified area.
-Easy to use and portable. It should consume less energy and time. It should sense the cargo, and should travel maximum distance of 5 feet. It should transfer cargo from one floor of one building to the particular floor of another building. Machine weight should not exceed 2 kg and machine dimensions are 20* 20* 20 cm and cargo dimensions are 6* 8* 3 cm and machine cost should not exceed Rs 4000.
+Design an automatic cargo lifting machine that can lift and place cargo at specified area and that is easy to use,less energy and time consuming and it should be portable. It should travel maximum distance of 5 feet. Dimension of cargo is 6* 8* 3. Weight of machine is about 2 kg , and cost of machine should not exceed 4000 Rs.It should indicate the process of completion, It should sense the cargo and it is movable from one building to other. 
 
 
 Discussions
@@ -67,4 +66,15 @@ Design an automatic cargo lifting machine that can lift and place cargo at speci
 Problem definition version 1.2
 ---------------
 Design an automatic cargo lifting machine that can lift and place cargo at specified area and that is easy to use,less energy and time consuming and it should be portable. It should travel maximum distance of 5 feet. Dimension of cargo is 6* 8* 3. Weight of machine is about 2 kg , and cost of machine should not exceed 4000 Rs.
+
+1.3 Establishing functions
+
+1. Yes,It should indicate the process of completion.
+2. Yes, It should sense the cargo.
+3. Yes, It is movable.
+
+Problem definition version 1.3
+--------------------
+Design an automatic cargo lifting machine that can lift and place cargo at specified area and that is easy to use,less energy and time consuming and it should be portable. It should travel maximum distance of 5 feet. Dimension of cargo is 6* 8* 3. Weight of machine is about 2 kg , and cost of machine should not exceed 4000 Rs.It should indicate the process of completion, It should sense the cargo and it is movable from one building to other. 
+
 
