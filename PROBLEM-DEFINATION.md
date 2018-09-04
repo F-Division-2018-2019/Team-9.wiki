@@ -19,7 +19,8 @@ Questions such as |This questions helps the designer to
 |10.Whether it should indicate the process of completion?  |functions |
 |11.Whether it can sense the cargo?  |functions |
 |12.Whether it is movable from one building to other? |functions |
-Step 1:
+
+Step 1 :Prepare list of design objectives
 
 |sl no. |objectives|
 --------|-----------|
