@@ -13,7 +13,7 @@ Existing solutions:
 
 3.Conveyor belt
 
-4. DIY Projects
+4.DIY Projects
 
 1.Cranes
 ------------
@@ -117,7 +117,7 @@ It can also work with production process in production system to have stream lin
 
 Costs:
 -------
-1. Crane - Per machine 90,000,capacity 5-10 ton.
+1. Crane - Capacity 5-10 tons, Rs: 90000/piece.
 
 2. Drone -  1.05 lakhs/piece
 
