@@ -77,6 +77,15 @@ Amazon are currently trialling the use of autonomous drones for package delivery
 
 Applications
 Flying drones have a range of current applications such as:
+Automatic Pollination of field of crops
+Search and rescue operations
+Traffic monitoring
+Exploring hazardous sites
+Military surveillance
+Weather and climatic mapping
+Photography
+Drone-delivery services
+Sport – drone racing
 
 4.![ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uAUIniaISfGqKcEiBTMJkzvH47eLmYatF1JzM1tQid-Dnalv]( https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uAUIniaISfGqKcEiBTMJkzvH47eLmYatF1JzM1tQid-Dnalv)
 
