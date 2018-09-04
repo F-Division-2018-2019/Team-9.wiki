@@ -1,23 +1,30 @@
 Existing solutions:
-Cranes
-Drones
-Hydrolic machines
-Conveyer belt
-References :
-Youtube videos
-https://youtu.be/2s8wkdNNmg8
+-------------------
+1. Cranes
+2. Drones
+3. Hydrolic machines
+4. Conveyer belt
 
-https://youtu.be/sr8VmulTtcg
+References :
+------------
+Youtube videos
+
+1. https://youtu.be/2s8wkdNNmg8
+
+2. https://youtu.be/sr8VmulTtcg
 
 2.channel name:
+---------------
 Nevonprojects.com
 
 Google
+
 Images:
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbMIYAEAU9DZG7BXesLN96d9C0HCl6TgVzu82_QT5bZuCCtL9b
+---------
+1. ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbMIYAEAU9DZG7BXesLN96d9C0HCl6TgVzu82_QT5bZuCCtL9b](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbMIYAEAU9DZG7BXesLN96d9C0HCl6TgVzu82_QT5bZuCCtL9b)
 
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmhul4kBAzlM8X2X3RR-dh9mzZvMT1m_JNfoUfrsd2qsxxL0qzQA
+2.![ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmhul4kBAzlM8X2X3RR-dh9mzZvMT1m_JNfoUfrsd2qsxxL0qzQA]( https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmhul4kBAzlM8X2X3RR-dh9mzZvMT1m_JNfoUfrsd2qsxxL0qzQA)
 
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM
+3. ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM)
 
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uAUIniaISfGqKcEiBTMJkzvH47eLmYatF1JzM1tQid-Dnalv
+4.![ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uAUIniaISfGqKcEiBTMJkzvH47eLmYatF1JzM1tQid-Dnalv]( https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uAUIniaISfGqKcEiBTMJkzvH47eLmYatF1JzM1tQid-Dnalv)
