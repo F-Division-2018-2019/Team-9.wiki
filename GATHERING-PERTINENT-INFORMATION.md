@@ -2,24 +2,24 @@ Existing solutions:
 -------------------
 1. Cranes
 ------------
-         a large, tall machine used for moving heavy objects by suspending them from a projecting arm or beam[1].
-       What is a Crane?
 A crane is a powerful and heavy machine that is equipped with cables and pulleys and is based upon the application of mechanical principles. It is used to lift loads beyond the human capability. Since the invention of the crane in ancient Greece, it has been a part of the working landscape. The mighty tool was soon used in Rome and Egypt. The design of crane has evolved to meet the industrial needs, and in the modern era, they coordinate with simple systems to achieve complex lifting techniques.
 
-crane picture
 The Working Principle of Cranes
+--------------------------------
 Obeying the laws of physics, the crane operates efficiently and maintains its stability. The two major considerations in the making of cranes are:
 
 The crane must be able to lift the weight of the load.
 The crane must not overbalance or fall, that is, stability is essential.
 The lever and the pulley coordinate with each other to create the mechanical advantage. Cables, winders, chains, ropes, and a basic level-pulley system are the essential parts of any type of crane. Simply, crane illustrates the use of simple machines to create mechanical advantage.
-       
+         ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTeVNNomeb-L1N6aplEO8XCQ2MZRwiHydmPY8L_cCDNwHEsI5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTeVNNomeb-L1N6aplEO8XCQ2MZRwiHydmPY8L_cCDNwHEsI5)  
+      fig.1 crane[1]     
 2. Drones
 3. Hydrolic machines
 4. Conveyer belt
 
 References :
 ------------
+[1]https://www.google.co.in/imgres?imgurl=http%3A%2F%2Fpngimg.com%2Fuploads%2Fcrane%2Fcrane_PNG8.png&imgrefurl=http%3A%2F%2Fpngimg.com%2Fdownload%2F20218&docid=ILKXzqcaIbow3M&tbnid=nRXio60VRr6VHM%3A&vet=10ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk..i&w=1000&h=702&bih=759&biw=1536&q=cranes&ved=0ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk&iact=mrc&uact=8
 Youtube videos
 
 1. https://youtu.be/2s8wkdNNmg8
