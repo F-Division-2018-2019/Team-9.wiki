@@ -34,7 +34,7 @@ Discussions
 -----------
 Questions such as |This questions helps the designer to
 ------------------|------------------------------------|
-|1. |objectives|
-|2.  |objectives|
-|3.  |objectives|
-|4.  |objectives|
+|1.Whether it can lift and place cargo in specified area? |objectives|
+|2.Whether it can consume less energy and time? |objectives|
+|3.Whether it is easy to use? |objectives|
+|4.Whether it is portable?  |objectives|
