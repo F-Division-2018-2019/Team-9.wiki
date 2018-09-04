@@ -1,0 +1,3 @@
+
+Design an automatic cargo lifting machine from building to another that can lift and place cargo at specified area.
+Easy to use and portable. It should consume less energy and time. It should sense the cargo, and should travel maximum distance of 5 feet. It should transfer cargo from one floor of one building to the particular floor of another building. Machine weight should not exceed 2 kg and machine dimensions are 20* 20* 20 cm and cargo dimensions are 6* 8* 3 cm and machine cost should not exceed Rs 4000.
