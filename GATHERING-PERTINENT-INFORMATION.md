@@ -38,15 +38,11 @@ Questions such as |This questions helps the designer to
 |2.Whether it can consume less energy and time? |objectives|
 |3.Whether it is easy to use? |objectives|
 |4.Whether it is portable?  |objectives|
-|1. |objectives|
-|2.  |objectives|
-|3.  |objectives|
-|4.  |objectives|
-|5.  |constraints|
-|6.  |constraints|
-|7.  |constraints|
-|8.  |constraints|
-|9.  |constraints|
-|10.  |functions |
-|11.  |functions |
-|12. |functions |
+|5.How much distance it should travel?  |constraints|
+|6.What is the dimension of cargo? |constraints|
+|7.What is the dimension of machine?  |constraints|
+|8.What is the weight of machine?  |constraints|
+|9.What should be the cost of machine?  |constraints|
+|10.Whether it should indicate the process of completion?  |functions |
+|11.Whether it can sense the cargo?  |functions |
+|12.Whether it is movable from one building to other? |functions |
