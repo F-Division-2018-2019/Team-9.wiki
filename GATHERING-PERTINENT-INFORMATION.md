@@ -117,8 +117,10 @@ It can also work with production process in production system to have stream lin
 
 Costs:
 -------
-1. Crane - 
-2. Drone - 
+1. Crane - Per machine 90,000,capacity 5-10 ton.
+
+2. Drone -  1.05 lakhs/piece
+
 3. Conveyor belt - Slider Bed or Belt over Roller  -	$155 per foot
                     Belted Zero Pressure DC        -      $361 per foot
                    Chain Driven Live Roller (CDLR) AC -  $164 per foot
