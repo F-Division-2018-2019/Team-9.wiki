@@ -38,3 +38,15 @@ Questions such as |This questions helps the designer to
 |2.Whether it can consume less energy and time? |objectives|
 |3.Whether it is easy to use? |objectives|
 |4.Whether it is portable?  |objectives|
+|1. |objectives|
+|2.  |objectives|
+|3.  |objectives|
+|4.  |objectives|
+|5.  |constraints|
+|6.  |constraints|
+|7.  |constraints|
+|8.  |constraints|
+|9.  |constraints|
+|10.  |functions |
+|11.  |functions |
+|12. |functions |
