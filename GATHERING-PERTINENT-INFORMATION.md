@@ -550,6 +550,389 @@ An electronic detector is cooled to low temperatures using liquid helium or liqu
 
 Thus, this is all about IR sensor circuit with working and applications. These sensors are used in many sensor based electronics projects. We believe that, you might have got a better understanding of this IR sensor and its working principle.Furthermore, any doubts regarding this article or projects please give your feedback by commenting in the comment section below.Here is a question for you, can the infrared thermometer operate in complete darkness?
 
+4.Rack and pinion
+-------------------
+Rack and pinion gears are used to convert rotation into linear motion. The flat, toothed part is the rack and the gear is the pinion. A piston coaxial to the rack provides hydraulic assistance force, and an open centered rotary valve controls the assist level. A rack and pinion gears system is composed of two gears. The normal round gear is the pinion gear and the straight or flat gear is the rack. The rack has teeth cut into it and they mesh with the teeth of the pinion gear.
+![https://www.globalspec.com/ImageRepository/LearnMore/201510/Rack_and_pinion_animationc8779df226454e7eab96ca2c1d198c99.gif](https://www.globalspec.com/ImageRepository/LearnMore/201510/Rack_and_pinion_animationc8779df226454e7eab96ca2c1d198c99.gif)
+ 
+
+
+
+Rack and Pinion Gear. Image Credit Wikipedia
+
+ 
+
+A ring and pinion gear is the differential's critical point of power transfer. A ring and pinion gear set is one of the simplest performance modifications that can be performed on a vehicle. The most common reason to change ring and pinion ratios from the original equipment is to retain power when bigger tires are put on a vehicle. The torque can be increased by a ratio change when there is enhanced pulling or higher take off power from a dead start. A well designed mechanism such as the rack and pinion gears save effort and time.
+
+ 
+
+Product Selection
+The Engineering360 SpecSearch database allows industrial buyers to select rack and pinion gears by gear type, configuration, and performance specifications.
+
+ 
+
+Gear Types
+Rack and pinion gears are available in three variations:
+
+ ![https://www.globalspec.com/ImageRepository/LearnMore/201510/155675d7e5c7b1458b85b1c5c8d0f3c4f0.png](https://www.globalspec.com/ImageRepository/LearnMore/201510/155675d7e5c7b1458b85b1c5c8d0f3c4f0.png)
+
+Straight teeth have the tooth axis parallel to the axis of rotation. Straight teeth that run parallel to the axis of the gear. Load movement or transfer is manual or walk-behind.
+ 
+
+
+
+
+Straight Tooth. Image Credit: mechanicalmania.blogspot.com
+
+ 
+
+Helical teeth gears provide continuous engagement along the tooth length and are often quieter and more efficient than straight tooth gears. Helical tooth gears resemble spur gears in the plane of rotation, but include teeth that are twisted along a helical path in the axial direction.
+
+![https://www.globalspec.com/ImageRepository/LearnMore/201510/atlanta_gearrackse01e648c926f4317b86ae6cb14bbb3d8.png](https://www.globalspec.com/ImageRepository/LearnMore/201510/atlanta_gearrackse01e648c926f4317b86ae6cb14bbb3d8.png)
+
+Helical Tooth. Image Credit: i-automation.com
+
+ 
+
+Roller pinion drives use bearing supported rollers that mesh with the teeth of that rack in orderto provide minimal to no backlash.
+
+
+
+Roller Pinion. Image Credit: engineeringenuity.blogspot.com
+
+ ![https://www.globalspec.com/ImageRepository/LearnMore/201510/roller-pinionc3aa1675f1894223a564c27e504b27ec.gif](https://www.globalspec.com/ImageRepository/LearnMore/201510/roller-pinionc3aa1675f1894223a564c27e504b27ec.gif)
+
+Quality
+Rack and pinion gears variations are available in different qualities,
+
+ 
+
+9/10 milled teeth are milled and hardened quality
+7/8 precision cut or precision cut and hardened quality
+5/6 teeth hardened and ground quality
+Performance Specifications
+The speed with which the rack moves as the pinion turns is determined by the diameter of the gear.
+
+ 
+
+Application
+ 
+
+Rack and pinion  gears provide a less mechanical advantage than other mechanisms, but greater feedback and steering sensation. A rack and pinion gear gives a positive motion especially compared to the friction drive of a wheel in tarmac. In a rack and pinion railway, a central rack between the two rails engages with a pinion on the engine allowing a train to be pulled up very steep slopes.
+
+ 
+
+Rack and pinions gears are commonly used in the steering system of cars to convert the rotary motion of the steering wheel to the side to side motion in the wheels. The steering wheel rotates a gear which engages the rack. As the gear turns, it slides the rack either to the right or left, depending on which way the wheel is turned. Rack and pinion gears are also used in some scales to turn the dial that displays a weight.
+
+
+
+Related Products & Services
+Bevel and Miter Gears
+Bevel gears are gears designed to transmit motion between intersecting axes. Perpendicular arrangements are most common, but bevel gears can be manufactured for nearly any angle. The teeth bearing surface of the gear, or surface pitch, is conically shaped or tapered. Miter gears are bevel gears manufactured in a 1:1 ratio, with the same number of teeth on mating gears and with perpendicular axes.
+
+Gears
+Gears are rotating mechanical devices employing 'teeth' in order to transmit torque between separate axes. Two or more cooperating gears are called a transmission and can produce a mechanical advantage by changing speed, torque or rotation direction.
+
+Helical Gears
+Helical gears are cylindrilical gears whose teeth are not parallel to the axis of rotation. The teeth are angled and appear as a segment of a helix. Helical gears can transmit power between parallel or right angle axes.
+
+Hypoid Gears
+A hypoid gear is a style of spiral bevel gear whose main variance is that the mating gears' axes do not intersect. The hypoid gear is offset from the gear center, allowing unique configurations and a large diameter shaft. The teeth on a hypoid gear are helical, and the pitch surface is best described as a hyperboloid. A hypoid gear can be considered a cross between a bevel gear and a worm drive.
+
+Metric Gears
+Metric gears are defined by module, which designates the center-to-center distance between successive teeth. This criteria of gear selection is used in countries which have adopted the metric system and is intended to standardize gear selection.
+
+Spur Gears
+Spur gears are the simplest type of gear. Transmitting power between parallel axes, the teeth project radially on the disc.
+
+Worms and Worm Gears
+Worms and worm gears are gear sets that offer high gear reduction and torque multiplication with a small footprint. A worm drive is a cylindrical gear with a shallow spiral thread that engages the worm gear in a non-intersecting, perpendicular axes configuration.
+
+5.Belt Pulley
+------------
+Step 1: What Are Pulleys?
+![https://cdn.instructables.com/F06/BU5S/ID0PTNHV/F06BU5SID0PTNHV.LARGE.jpg?auto=webp&width=598](https://cdn.instructables.com/F06/BU5S/ID0PTNHV/F06BU5SID0PTNHV.LARGE.jpg?auto=webp&width=598)
+ Picture of What Are Pulleys?
+ Picture of What Are Pulleys?
+The pulley is one of the six simple machines. Basically, all that a pulley is is a wheel spinning around an axle to aid the motion of a belt. The sprockets on a bike, for example, are a type of pulley, because when they spin, they drive other sprockets on the bike, that in turn rotate the rear wheel. So to make a basic pulley, all you need to do is loop a rope over some sort of wheel and axle.
+
+Two pulleys can be used to create a simple belt and pulley system, in which a belt is looped between the two pulleys. One pulley is the "driving pulley", and as it spins, it transmits power through the belt either via friction or teeth, thus spinning a "driven pulley". I'll be showing how you can use pulleys to make some pretty insteresting mechanisms later on.
+
+Step 2: Why Use Pulleys?
+![https://cdn.instructables.com/FFA/TCT0/ICX7V6P6/FFATCT0ICX7V6P6.LARGE.jpg?auto=webp&width=982](https://cdn.instructables.com/FFA/TCT0/ICX7V6P6/FFATCT0ICX7V6P6.LARGE.jpg?auto=webp&width=982)
+ Picture of Why Use Pulleys?
+ Picture of Why Use Pulleys?
+ Picture of Why Use Pulleys?
+Pulleys are probably most commonly used for lifting heavy loads and transmitting power across axes. Elevators, cranes, and boats all use pulleys because a pulley changes the direction of the applied force on the belt. Because the rope or belt is looped around the circumference of the pulley, the force of the object on one end of the rope can loop around the pulley to the other end. Certain types of pulley systems, like the block and tackle (to be explained later), can actually lessen the applied force needed to lift an object via a system of moving pulleys and lines, which can be very useful in high-load situations.
+
+Pulleys are also one of a few different methods of transmitting rotation from one axis to another. Belts and pulleys can be used to transmit power over larger distances and in constricted spaces, which is one advantage they have over gears. Because most pulleys are driven by the friction between the pulley and the belt, if a part of a mechanism jams, then the motor
+
+Step 3: Calculating Speed Ratios for Pulleys
+![https://cdn.instructables.com/FQ4/UE7G/ICX7VE23/FQ4UE7GICX7VE23.LARGE.jpg?auto=webp&width=466](https://cdn.instructables.com/FQ4/UE7G/ICX7VE23/FQ4UE7GICX7VE23.LARGE.jpg?auto=webp&width=466)
+ Picture of Calculating Speed Ratios for Pulleys
+The Speed Ratio is the ratio of angular velocity of the input pulley of a system to the angular velocity of the output pulley. If you've calculated gear ratios, it is almost exactly the same! This is all based on a pulley's reference diameter, as defined below:
+
+Reference/Pitch Diameter: The working diameter of the pulley, where the belt or cable contacts the pulley. This is what you will use to calculate the speed ratio
+
+The speed ratio is equivalent to the reference diameter of the output pulley over the reference diameter of the input pulley in a two pulley system. Calculating the speed ratio of a more complicated pulley system is fairly simple as long as you take it step by step. With multiple pulleys, the ratio for each segment of the mechanism has to be calculated to determine the overall ratio. In the image above, the lower, driving pulley has a reference diameter of 20 mm and the upper pulley has a radius of 40 mm, making the ratio 2:1. It takes 2 rotations of the lower wheel to rotate the upper wheel once. The speed ratio also tells us something about the torque of the system, as the ratio of the output torque over the input torque is equal to the speed ratio. The upper wheel thus exerts twice the torque, but half the speed.
+
+Step 4: Types of Pulleys
+![https://cdn.instructables.com/FH4/YW5V/ICX7VF1G/FH4YW5VICX7VF1G.LARGE.jpg?auto=webp&width=800](https://cdn.instructables.com/FH4/YW5V/ICX7VF1G/FH4YW5VICX7VF1G.LARGE.jpg?auto=webp&width=800)
+ Picture of Types of Pulleys
+ Picture of Types of Pulleys
+ Picture of Types of Pulleys 2 More Images
+There are a few different types of pulleys that I'll explain, which apply to multiple types of pulley systems. These the naming conventions for the basic types of pulleys. In future steps you'll see how some of them can be applied to improve mechanisms.
+
+Driving Pulley: The "input" pulley of a two-pulley system. This is the pulley whose shaft is being driven by something, like a motor, crank, or possibly by another pulley if in a larger system. This pulley is what is controlling the motion of the belt.
+
+Driven Pulley: The "output" pulley of a two-pulley system. This is the pulley that is being turned because of the belt's motion.
+
+Idler Pulley: A type of driven pulley not meant to transmit power through its shaft. It spins freely, while most driven pulleys are linked to other devices, like wheels or actuators, via their drive shafts.
+
+Fixed Pulley: A pulley whose axis is fixed in place. It can rotate, but it cannot translate in any direction freely.
+
+Movable Pulley: A pulley that can both rotate and translate based on the motions of the pulley or belt. This is commonly used in block and tackle systems, which I'll explain later.
+
+Guide Pulley: A smaller type of idler pulley usually used to guide cable and keep it along a specific path.
+
+Drum: Common pulleys have a single groove for belts,chains, or cable. Drums are much wider pulleys, usually used in cable systems, that allow the cable to wrap around the drum's diameter multiple times.
+
+Sprocket: A sprocket is used to drive chain systems. It has teeth around its diameter to catch the links in the chain and drive it forward.
+
+Step 5: Belt Drives
+![https://cdn.instructables.com/F34/6IGV/ICX7VCRQ/F346IGVICX7VCRQ.LARGE.jpg?auto=webp&width=900](https://cdn.instructables.com/F34/6IGV/ICX7VCRQ/F346IGVICX7VCRQ.LARGE.jpg?auto=webp&width=900)
+ Picture of Belt Drives
+ Picture of Belt Drives
+ Picture of Belt Drives
+ Picture of Belt Drives
+A belt and pulley system is one of the simplest types of pulley systems. As I described before, it contains two pulleys, one driving the belt and one driven by a belt. Belt drives can take many different forms; in tank treads, band saws, and sewing machines. Below are the four most common types of belts.
+
+Round Belt: Round belts have a round cross sectional profile. They are used for lighter loads and are usually made of rubber. All "sides" of the profile of the belt are the same, so you can make some fancy pulley systems that interface with different sides of the belt to transmit motion in interesting ways.
+
+Flat Belt: Flat belts have a rectangular cross sectional profile. Usually they are elastic, so they reduce vibration of the belt and usually do not need tensioners as a result.
+
+Timing Belt: Timing belts are like flat belts except they are toothed on their inside face. This allows for more precise control over the position of a mechanism, and it means that power is transmitted via the teeth instead of friction between the belt and pulley. As a result, timing belts don't slip like other belts do, so the pulleys remain in sync. Some mechanisms, like XY gantries, use timing belts and mount parts to the belts to control their position.
+
+V-Belt: V-belts are the most common type of belt. They have a "V" or trapezoidal shaped cross section, which corresponds to the shape of the pulley they rest in. V belts cannot slip out of their pulleys like some of the other belts because of their cross section.
+
+Other types of belts are specific to certain situations but branch off from these four belt types. The blade on a band saw, for example, is a type of flat belt, while tank treads are a type of timing belt.
+
+Step 6: Chain Drives
+![https://cdn.instructables.com/FJY/AJD4/ICX7WCQJ/FJYAJD4ICX7WCQJ.LARGE.jpg?auto=webp&width=831&crop=3:2](https://cdn.instructables.com/FJY/AJD4/ICX7WCQJ/FJYAJD4ICX7WCQJ.LARGE.jpg?auto=webp&width=831&crop=3:2)
+ Picture of Chain Drives
+ Picture of Chain Drives
+Although we often refer to the sprockets on a bike as gears, chains mechanisms, like the ones on your bike, are actually pulley systems. The sprockets are just toothed pulleys, and each tooth catches in the link of a chain to pull the chain along. Here are some of the important things to know about chains:
+
+Link: A single unit of chain, consisting of a pin going through two symmetrical plates with one hole for the link's pin and one to cover the pin on the next chain link.
+
+Master Link: A specific clip-like link in a chain that is easier to remove than the other links,so that chain can be easily replaced or tightened without breaking or damaging it.
+
+Chain Breaker: A tool used to push the pins out of a link if links need to be removed to make the loop tighter.
+
+Pitch: The distance between two links of chain. The pitch of a chain and the sprockets it wraps should match.
+
+Teeth: The bumps around the rim of the sprocket that interface with the chain
+
+Reference/Pitch Diameter: The working diameter of the sprocket. This is what you would use to calculate speed ratios. The pitch diameter is equal to the number of teeth times the pitch.
+
+Chains, unlike belts, cannot slip because the teeth mesh with the links in the chain. As a result, they are great for high torque situations, which is why chains are used for things like bikes, motorcycles, and heavy machinery.
+
+Step 7: Cable Drives
+![https://cdn.instructables.com/FHT/AU93/ID4CULW1/FHTAU93ID4CULW1.LARGE.jpg?auto=webp&width=831](https://cdn.instructables.com/FHT/AU93/ID4CULW1/FHTAU93ID4CULW1.LARGE.jpg?auto=webp&width=831)
+ Picture of Cable Drives
+ Picture of Cable Drives
+A cable drive is a bit different than a belt or chain drive because the cable doesn't have to be a continuous loop. The cable can be fixed at one end and free or attached to something else at the other. A fishing line is a great simple example of a cable system. The line is wrapped around a drum, and by spinning the pulley one way, you can let out the line, and spinning the pulley the other way, you can reel it in. Other things that use cable drive systems include cranes and some weightlifting machines.
+
+Cable drives can be beneficial over belt or chain systems because they don't need a continuous loop to operate, and the cable can be attached to things other than more pulleys. For example, a crane uses cable to pull in and let out the hook block it uses to lift loads. While belts and chain are usually the best for continuous rotational motion of two pulleys, cable drives can be useful because they can be used to manipulate the motion of mechanisms with smaller, slower movements, and these rotational motions can be easily translated to linear movements.
+
+Step 8: Pulley Mechanisms
+![https://cdn.instructables.com/FH3/OY2X/ICX7V2PG/FH3OY2XICX7V2PG.LARGE.jpg?auto=webp&width=600](https://cdn.instructables.com/FH3/OY2X/ICX7V2PG/FH3OY2XICX7V2PG.LARGE.jpg?auto=webp&width=600)
+ Picture of Pulley Mechanisms
+ Picture of Pulley Mechanisms
+There are lots and lots of different types of pulley mechanisms out there, and this Instructable definitely doesn't cover all of them. However, I hope this will give you a basic idea of some of the ways that you can use pulleys to improve your mechanical design techniques. I'll be starting with some of the simplest mechanisms and design techniques and I'll introduce some more complicated mechanisms, but not all of them. If you're really interested in learning more, I would suggest you check out this book, 507 Mechanical Movements, as it comes with a lot of really neat mechanisms!
+
+Step 9: Simple Pulley
+![https://cdn.instructables.com/FKA/7EQ3/ICX7VC9J/FKA7EQ3ICX7VC9J.LARGE.jpg?auto=webp&width=467](https://cdn.instructables.com/FKA/7EQ3/ICX7VC9J/FKA7EQ3ICX7VC9J.LARGE.jpg?auto=webp&width=467)
+ Picture of Simple Pulley
+ Picture of Simple Pulley
+As I mentioned previously, the simple pulley is a wheel and axle with a rope or belt looped around it. As the rope is tugged, the pulley turns. The force on the rope travels around the pulley to the other end of the rope, so the pulley changes the direction of the force. If you were to attach a weight to one side of a rope, loop it around a pulley, and pull down on the other side of the pulley, the weight would lift up! It's very simple. The direction of the force of your tug is changed from down to up.
+
+Step 10: Block and Tackle
+![https://cdn.instructables.com/FGK/E4I2/ID4CUH8X/FGKE4I2ID4CUH8X.LARGE.jpg?auto=webp&width=467](https://cdn.instructables.com/FGK/E4I2/ID4CUH8X/FGKE4I2ID4CUH8X.LARGE.jpg?auto=webp&width=467)
+ Picture of Block and Tackle
+ Picture of Block and Tackle
+A block and tackle is a cable system primarily found on cranes and boats that involves two pulleys and a cable or rope. The mechanism consists of one fixed pulley and one movable, usually hanging, pulley. A single rope is fixed to on or near the carriage of the fixed pulley, loops down and around the movable pulley, then back up and around the fixed pulley. A hook is attached to the underside of the movable pulley, and by tugging on the rope, the hook will lift or lower.
+
+The beautiful thing about the block and tackle is that it decreases the force required to lift an object. As shown in the image above, the force of the object pulling down is split between the side of the rope with the fixed end and the free end. Thus when you pull on the free end, you only need to exert half the force that you would have had to exert with just a single pulley. The downside of the standard block and tackle is that the weight will only rise half as far as the distance you pull the rope, because the change in distance is split between the rope segment on the fixed end and the free end.
+
+Block and tackle mechanisms can be stacked to incorporate multiple pulleys, which even further decreases the applied load required to lift a weight. Cable mechanisms in cranes frequently use this system to lift very heavy loads.
+
+Step 11: Belt and Pulley
+![https://cdn.instructables.com/F6W/FV5F/ICX7UZYN/F6WFV5FICX7UZYN.LARGE.jpg?auto=webp&width=831](https://cdn.instructables.com/F6W/FV5F/ICX7UZYN/F6WFV5FICX7UZYN.LARGE.jpg?auto=webp&width=831)
+ Picture of Belt and Pulley
+ Picture of Belt and Pulley
+As I mentioned before, the belt and pulley system is a very simple one, composed of two pulleys and a belt connecting them. You can use a belt and pulley to trasmit rotation from one axis to another by simply spinning one of the shafts connected to a pulley.
+
+A belt and pulley system can transmit rotation and power to other axes over long distances and tight spaces. To do this with something like a gear mechanism, you either need a lot of gears, or very large gears, and that can ramp up the cost of a product pretty quickly. Another advantage of a belt and pulley system over a gear system is that the direction of rotation is conserved on a standard belt and pulley drive (although it can be altered). If the drive pulley spins a certain direction, the driven pulley will too. This is a big difference from gear mechanisms, in which two adjacent gears will turn in opposite directions.
+
+Most pulley systems are friction based, which means that if the one side of a belt and pulley system jams,the belt can slip against the pulley if it needs to. Although this may sound bad, it is actually beneficial because it prevents the system from stalling out the motor by taking on too much torque. Band saws are a great example of this. The blade of the band saw is a large loop that acts as the belt, and two large pulleys turn the band saw to make it cut. If the blade were to catch badly on something, the saw would simply jam while the motor would keep turning the drive pulley.
+
+Step 12: Winches
+![https://cdn.instructables.com/FTJ/44CM/ICX7V2UQ/FTJ44CMICX7V2UQ.LARGE.jpg?auto=webp&width=600](https://cdn.instructables.com/FTJ/44CM/ICX7V2UQ/FTJ44CMICX7V2UQ.LARGE.jpg?auto=webp&width=600)
+ Picture of Winches
+ Picture of Winches
+Winches are mechanisms that allow you to wind up or unwind cable. They provide the basis for many large cable drive systems, because they consist of a large drum that can spool up the cable and can be used to collect slack. Many winches come with a ratcheting system that stops the drum from spinning if the cable is tugged on, which can be very useful in heavy lifting machines like cranes. A simple example of a winch is a fishing rod. When you cast out a rod, the ratchet is released and the line can extend freely. Once the ratchet is locked in place, any tug on the line will not turn the drum, but you can reel the line in to shorten it. A winch is a very simple, yet powerful cable drive mechanism.
+
+Step 13: Switching Rotational Direction
+![https://cdn.instructables.com/FT6/RAWG/ICX7UWDJ/FT6RAWGICX7UWDJ.LARGE.jpg?auto=webp&width=595](https://cdn.instructables.com/FT6/RAWG/ICX7UWDJ/FT6RAWGICX7UWDJ.LARGE.jpg?auto=webp&width=595)
+ Picture of Switching Rotational Direction
+ Picture of Switching Rotational Direction
+While most simple pulley systems usually just spin in one direction, you may need to reverse the direction of spin on one of your axes. These methods cannot be applied to all types of pulley systems as they depend on the flexibility and type of belt. Here are two of the most common ways to invert rotation:
+
+Cross Belt Drive: The simplest method to invert rotation is by "flipping" one side of your belt so that the belt loop creates a figure 8. This is commonly seen in cable drive mechanisms. However, this technique cannot be applied to chain or belts with specific profiles, like V-belts or timing belts, because chains are not flexible enough, and the pulley would interface with the outside face of the belt. This technique may be tricky if the pulleys are close together.
+
+Outside Pulley: A method common to chain driven mechanisms involves placing an idler sprocket on the outside of the chain loop. This can be done with belts too, except the pulley will be interfacing with the outside of the belt if this were to happen.
+
+Step 14: Variable Speed Mechanisms
+![https://cdn.instructables.com/FYH/WJ49/ICX7V32B/FYHWJ49ICX7V32B.LARGE.jpg?auto=webp&width=600](https://cdn.instructables.com/FYH/WJ49/ICX7V32B/FYHWJ49ICX7V32B.LARGE.jpg?auto=webp&width=600)
+ Picture of Variable Speed Mechanisms
+ Picture of Variable Speed Mechanisms
+One of the great things about pulley systems is that they can be very modular, and you can make very simple mechanisms to create variable speeds and torques in a system. Here are a few different ways you can do this:
+
+Speed Pulleys: This is pretty common in drill presses and lathes. By stacking pulleys of different diameters on top of one another, you can create different speed options just by sliding the belt onto a different set of pulleys. Each set of pulleys is paired such that the belt length and the distance between the pulleys' pivots stay the same while the speed ratio changes. This is similar to how a bike chain mechanism works, except on a bike a tensioner (which I'll talk about soon) compensates for the slack on the chain.
+
+Cone Pulleys: Cone shaped pulleys can be used to manipulate the speed as well. This system gives the user much more fine control over the speed ratio of the system, and is commonly used on milling machines and some other rotary tools. While stacking the pulleys allows for set ratios that need to be changed while the machine is stopped, with conical pulleys the belt can and should be moved while the mechanism is running, as the belt makes use of the spinning pulleys to slide up or down the pulleys. Cone pulleys usually work best with flat or round belts.
+
+Step 15: Tensioning
+![https://cdn.instructables.com/FTA/WF1L/ICX7VC7R/FTAWF1LICX7VC7R.LARGE.jpg?auto=webp&width=369](https://cdn.instructables.com/FTA/WF1L/ICX7VC7R/FTAWF1LICX7VC7R.LARGE.jpg?auto=webp&width=369)
+ Picture of Tensioning
+ Picture of Tensioning
+Tensioning pulleys is a pretty important aspect of pulley design. Most belts, including chain, may not be a perfect fit on the system you design, and may stretch a little after repeated use. This is when tensioners come into play. Tensioners are usually idler pulleys or sprockets whose position can be adjusted. They can either be found on the outside of the belt pushing inward, or on the inside of the belt pushing out. Belts can be tensioned in one of two ways:
+
+Manual Tensioning: The tensioning pulley is attached to some sort of locking slide system so that a user can push the pulley tighter against the belt to maintain tension.
+
+Self Adjusting Tensioning: The tensioning pulley is attached to some sort of spring or weight so that there is constantly a force pushing the pulley up against the belt.
+
+Note: You may not need or want to tension your belts all the time.If your mechanism isn't going to spin at very high speeds, the pulleys are not very far apart, or your belt is elastic and thus self tensioning, you may not need to use a tensioning system on your mechanism. However, it's never a bad idea.
+
+Step 16: Transferring Motion to Non-Parallel Axes
+![https://cdn.instructables.com/FEM/L7TR/ICX7UXML/FEML7TRICX7UXML.LARGE.jpg?auto=webp&width=830](https://cdn.instructables.com/FEM/L7TR/ICX7UXML/FEML7TRICX7UXML.LARGE.jpg?auto=webp&width=830)
+ Picture of Transferring Motion to Non-Parallel Axes
+ Picture of Transferring Motion to Non-Parallel Axes
+Using some of the ideas from the mechanisms used to invert the rotation of the pulleys, we can transmit rotation from one axis to a perpendicular axis. Like the rotational inversion mechanisms, chain cannot be used on either of these mechanisms because chain isn't flexible in the sideways direction.
+
+To An Axis on the Same Plane: If you want to use a pulley system to transmit rotation from a driving axis to another axis on the same plane, you'll need to feed the belt around two idler pulleys and onto the pulley you want to drive. The idler pulleys basically allow the belt to "bend" at a given angle to get to the driven pulley on the other side. This system can work with most belts and cable, although it will not work with timing belt pulleys because they aren't very thick, and the idlers contact the side of the belt.
+
+To An Axis on a different plane: To transmit rotation to an axis on a different plane, all you have to do is twist the belt! This requires wider pulleys, to give the belt space to wrap around, as the belt may come and leave contact with the pulley at an angle. This means that timing belts are unsuitable for use on this type of mechanism, because they require meshing with the teeth on timing belt pulleys.
+
+Step 17: Make Something With Pulleys
+![https://cdn.instructables.com/FI0/ZRJS/ID99D9BW/FI0ZRJSID99D9BW.LARGE.jpg?auto=webp&width=635](https://cdn.instructables.com/FI0/ZRJS/ID99D9BW/FI0ZRJSID99D9BW.LARGE.jpg?auto=webp&width=635)
+ Picture of Make Something With Pulleys!
+ Picture of Make Something With Pulleys!
+Now its your turn to make something cool with pulleys! I made this simple 3D printed PulleyBot to go along with this Instructable, but there are many other directions to go in from here. Use what you've learned and don't forget to share it!
+
+6. Servo mechanisms
+-----------------
+ 
+What is a servo mechanism?
+![http://www.skillbank.co.uk/arduino/images/servo1.gif](http://www.skillbank.co.uk/arduino/images/servo1.gif)
+servomechanismA servo mechanism consists of a motor, motor control system, a sensor, and a user input called the "SET POINT". The set point may be a motor speed, or the position of a driven component such as a rudder. All servo mechanisms have these basic parts.
+
+The purpose of this system is to ensure that the load is driven correctly according to the users requirements.
+
+A simple example is the positioning of a print head in an inkjet printer. The controller sets a desired position for the print head, a motor drives it on, and a sensor checks the position. When the desired position is reached the motor stops.
+
+What makes a servo system different is what happens if there is a problem. As the inkjet priter ages the load on the motor increases - due to wear in the drive chain, dirt on the slides etc. The motor turns more slowly. If there was no position sensor the head would be misplaced. But because there is a sensor the drive to the motor is maintained until the desired position (set point) is reached. It gets there more slowly - but it still ends up in the right place.
+
+ 
+
+Parts of a servo mechanism
+![http://www.skillbank.co.uk/arduino/images/servofig.gif](http://www.skillbank.co.uk/arduino/images/servofig.gif)
+Here you can see a typical servo system. The motor is coupled through a drive chain (shaft, gearbox,etc) to the load. Electric motors provide high speed at low torque, so its usually necessary to couple the output through a gearbox, to increase the troque and reduce the speed. Position and/or speed (velocity) sensors "feed back" information to the control system. This is compared with the desired "set point" established by the control input.
+
+The usual way of providing velocity feedback is with a "tachogenerator" - this produces a voltage that is proportional to the speed at which it is driven.
+
+The position sensor will often be an optical or magnetic sensor. These are robust and do not require contact with the drive, so friction and wear are not a problem. Optical sensors are capable of finer resolution, but need to be kept clean, while magnetic sensors can work in dirty environments.
+
+More about these sensors later.
+
+Example of servo mechanism: anti-lock braking system
+![http://www.skillbank.co.uk/arduino/images/ABS.gif](http://www.skillbank.co.uk/arduino/images/ABS.gif)
+absThe anti-lock braking system found on modern cars is an example of a servosystem. Here we will just focus on the sensor and actuator for this system.
+
+A hydraulic system drives the brake shoes to slow down the wheel. The speed of rotation is monitored by a magnetic "Hall Effect" sensor, placed very close to a toothed wheel that is attached to the hub.
+
+In normal use when braking the wheel slows down progressively. Whenit loses adhesion with the road. the wheel slows down extremely quickly. With ABS this change is detected, and the brake pressure momentarilty released. so the wheel does not "lock up" and skid.
+
+This use of a hall sensor is very common, especially on automobiles and other "dirty" environments where optical sensors would fail.
+
+Servo control
+![http://www.skillbank.co.uk/arduino/images/servocontroller.gif](http://www.skillbank.co.uk/arduino/images/servocontroller.gif)
+We have seen that a servo system comprises a motor or "actuator", one or more sensors giving information about the result, and a control system that uses this "feedback" to ensure the desired result is achieved. Lets look now at the control system. This consists of an amplifier, to drive the motor; and a "summer" that adds together the input signal and the feedback signal. The + sign shows a positive input to the summer, and the - a negative input. The output from the summer is (+ input) + (- sensor signal).
+
+servo controllerSuppose our motor is at rest. The signal from the input is zero, and from the sensor is zero.
+
+Now an input of 5.00 is applied, demanding a motor speed of 5000rpm. The motor starts and accelerates the load. The speed rises. When a speed of 5000rpm is reached the signal from the sensor is 5.00.
+
+The output from the summer is (+5.00) + (-5.00) = 0
+
+The load speed is correct so the drive to the motor is cut off. When the load speed falls (due to friction etc) the snsor signal falls to 4.99. The output from the summer is now (+5.00) + (-4.99) = +0.01 and a little power is sent to the motor. If the speed continues to fall the drive is increased until a speed NEAR the desired speed is reached.
+
+The graph and table below show the behaviour of a simple servo system with a speed sensor (tachogenerator) providing a feedback signal.
+![http://www.skillbank.co.uk/arduino/images/servosignals.gif](http://www.skillbank.co.uk/arduino/images/servosignals.gif)
+
+signals in servo system
+time	demand (blue line)	result (green line)
+0	at rest	 
+20	motor speed 5000	motor speeding up
+30	 	overshoot
+40-50	 	hunting - around 5000
+50	slowly to 4000 over 10 sec	slowly to 4000 over 15 sec
+60	motor speed 4000	still slowing
+65	motor speed 1000	motor slowing
+75	 	negative overshoot
+85	stop motor	positive overshoot
+95	 	motor stopped.
+You can see the motor speed does not match the demand exactly. The main reason for this is that while the input signal can change VERY quickly from 0 to 5V the motor needs time to get the load up to speed.(see math below)
+
+Other differences include "overshoot", "gain error", "hunting"
+
+Overshoot (seen at t=30) is when the output goes from less than the set speed to more than the set speed.
+
+When the speed is at the desired value the motor speed can vary slightly. if its a little too slow the system feeds power to speed it upto the right value. It overshoots, and the system reduces the power. This "fidgeting" around the correct value is called "hunting"
+
+ 
+
+(Math here) The energy E needed to spin up a flywheel from rest is E = 0.5 I ω ^2
+where I is the moment of inertia and ω is the new speed. (in radians/sec)
+
+Lets look at spinning up a lathe chuck t0 400 rpm. 400 rpm = 400 * 2 * pi / 60 = 42 radians per second.
+
+I = 0.5 m r^2. so a 10kg chuck of 0.2m dia has I = 0.05
+
+E = 0.5 * 0.05 * 42^2 = 44.1 Joules. To get this up to speed in 10 seconds uses 5 watts. In 1 second - 50 Watts!
+Sensors
+1: Speed
+![http://www.skillbank.co.uk/arduino/images/optical-encoder-ring.png](http://www.skillbank.co.uk/arduino/images/optical-encoder-ring.png)
+Perhaps the easiest way to sense rotational speed is with a tachogenerator. The output voltage of a permanent magnet type generator is proportional to the shaft speed. Tachogeneratos are characterised to give an exact value eg 5V / 1000 rpm. This means at 2,200 rpm the output voltage will be 5v * 2200 / 100 = 11.0V
+
+optoencoder"Incremental optical encoders" shown here use a metal disc with holes, or a glass disc with clear and opaque sections to interrupt a light beam . A photosensor produces a train of pulses. This can be fed to a "frequency to voltage convertor" to produce a voltage dependent on shaft speed.
+
+The same technique can be used as described above with a toothed steel wheel and magnetic sensor. Deending upon the demands of the application, a variable reluctance, inductive proximity, or hall effect sensor may be chosen.
+
+2: position
+![http://www.skillbank.co.uk/arduino/images/optogray.gif](http://www.skillbank.co.uk/arduino/images/optogray.gif)
+Optical encoders can also be used to measure the position of a slide or shaft to extremely high accuracy. Here a series of photodiodes is placed in a line along the axis, and the code read out defines the shaft position. These sensors are called "absolute optical encoders".
+
+Different codes are used depending on the application. The disk on the left is binary coded, with 8 bands, offering a resolution of 360/256 = 1.4 degrees; while the disk on the right uses "Gray code"with 10 bands giving a resolution of 360/1024 = 0.35 degrees.
+
+Each circle of bands needs its own photodiode.
+
+Another sensor used for position measurement is the RVDT or LVDT (a type of electrical transformer used for measuring angular displacement)
+
+Using laser interferometry it is possible to achieve accuracies down to 10nm.
+
+
 References :
 ------------
 [1]https://www.google.co.in/imgres?imgurl=http%3A%2F%2Fpngimg.com%2Fuploads%2Fcrane%2Fcrane_PNG8.png&imgrefurl=http%3A%2F%2Fpngimg.com%2Fdownload%2F20218&docid=ILKXzqcaIbow3M&tbnid=nRXio60VRr6VHM%3A&vet=10ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk..i&w=1000&h=702&bih=759&biw=1536&q=cranes&ved=0ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk&iact=mrc&uact=8
