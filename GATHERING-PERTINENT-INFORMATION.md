@@ -15,9 +15,6 @@ The lever and the pulley coordinate with each other to create the mechanical adv
   ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTeVNNomeb-L1N6aplEO8XCQ2MZRwiHydmPY8L_cCDNwHEsI5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTeVNNomeb-L1N6aplEO8XCQ2MZRwiHydmPY8L_cCDNwHEsI5)  
                                 fig.1 crane[1] 
     
-2. Drones
-3. Hydrolic machines
-4. Conveyer belt
 
 References :
 ------------
@@ -28,19 +25,8 @@ Youtube videos
 
 2. https://youtu.be/sr8VmulTtcg
 
-2.channel name:
----------------
-Nevonprojects.com
 
-Google
-
-Images:
----------
-1. ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbMIYAEAU9DZG7BXesLN96d9C0HCl6TgVzu82_QT5bZuCCtL9b](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbMIYAEAU9DZG7BXesLN96d9C0HCl6TgVzu82_QT5bZuCCtL9b)
-
-2.![ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmhul4kBAzlM8X2X3RR-dh9mzZvMT1m_JNfoUfrsd2qsxxL0qzQA]( https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmhul4kBAzlM8X2X3RR-dh9mzZvMT1m_JNfoUfrsd2qsxxL0qzQA)
-
-3. ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM)
+2. ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM)
 
 DRONE:
 Unmanned aerial vehicles, also known as drones, are miniature robots that are capable of flying with the help of a remote control system.
@@ -100,5 +86,13 @@ Photography
 Drone-delivery services
 Sport – drone racing
 
-4.![ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uAUIniaISfGqKcEiBTMJkzvH47eLmYatF1JzM1tQid-Dnalv]( https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uAUIniaISfGqKcEiBTMJkzvH47eLmYatF1JzM1tQid-Dnalv)
+References :
+------------
+[1]https://www.google.co.in/imgres?imgurl=http%3A%2F%2Fpngimg.com%2Fuploads%2Fcrane%2Fcrane_PNG8.png&imgrefurl=http%3A%2F%2Fpngimg.com%2Fdownload%2F20218&docid=ILKXzqcaIbow3M&tbnid=nRXio60VRr6VHM%3A&vet=10ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk..i&w=1000&h=702&bih=759&biw=1536&q=cranes&ved=0ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk&iact=mrc&uact=8
+Youtube videos
+
+1. https://youtu.be/2s8wkdNNmg8
+
+2. https://youtu.be/sr8VmulTtcg
+
 
