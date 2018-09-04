@@ -1,2 +1,22 @@
-Need statement :   Cargo from one multi-storied building is to be transferred to another.Unfortunately bringing the cargo down and up in another building is time and energy consuming. Design solution to transfer the cargo to other building directly.
-problem definition:    Design an automatic cargo lifting machine from one multi storied building to another that can lift and place cargo at specified area. Easy to use and portable. It should consume less energy and time. It should sense the cargo, and should travel maximum distance of 5 feet. It should transfer cargo from one floor of one building to the particular floor of another building. Machine weight should not exceed 2 kg and machine dimensions are 20*20*20 cm and cargo dimensions are 6*8*3 cm and machine cost should not exceed Rs 4000. 
+Need statement :
+-----------------------
+   Cargo from one multi-storied building is to be transferred to another.Unfortunately bringing the cargo down and up in another building is time and energy consuming. Design solution to transfer the cargo to other building directly.
+
+problem definition:
+------------------
+    Design an automatic cargo lifting machine from building to another that can lift and place cargo at specified area.
+
+ Easy to use and portable. It should consume less energy and time. It should sense the cargo, and should travel maximum distance of 5 feet.
+ It should transfer cargo from one floor of one building to the particular floor of another building.
+ Machine weight should not exceed 2 kg and machine dimensions are 20*20*20 cm and cargo dimensions are 6*8*3 cm and machine cost should not exceed Rs 4000.
+
+
+References :
+------------
+[https://youtu.be/2s8wkdNNmg8](https://youtu.be/2s8wkdNNmg8)
+
+[https://youtu.be/sr8VmulTtcg](https://youtu.be/sr8VmulTtcg)
+
+channel name: 
+------------
+[Nevonprojects.com](Nevonprojects.com)
