@@ -41,6 +41,8 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |portable |0 |0 |0 | -|0 |
 
 Rank the objectives in order of decreasing value of importance and the list is
+
+
 1.Lift and place
 2.Easy to use
 3.Less energy and time consuming
