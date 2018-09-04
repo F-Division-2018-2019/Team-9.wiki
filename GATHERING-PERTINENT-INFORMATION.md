@@ -1,6 +1,7 @@
 Existing solutions:
 -------------------
 1. Cranes
+------------
          a large, tall machine used for moving heavy objects by suspending them from a projecting arm or beam[1].
 2. Drones
 3. Hydrolic machines
