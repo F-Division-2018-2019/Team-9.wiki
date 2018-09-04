@@ -28,3 +28,13 @@ Images:
 3. ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM)
 
 4.![ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uAUIniaISfGqKcEiBTMJkzvH47eLmYatF1JzM1tQid-Dnalv]( https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7uAUIniaISfGqKcEiBTMJkzvH47eLmYatF1JzM1tQid-Dnalv)
+
+------------
+Discussions
+-----------
+Questions such as |This questions helps the designer to
+------------------|------------------------------------|
+|1. |objectives|
+|2.  |objectives|
+|3.  |objectives|
+|4.  |objectives|
