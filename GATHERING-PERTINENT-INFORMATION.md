@@ -123,6 +123,29 @@ References :
 
 [3] www.sieheindustry.com/beltconveyor
 
+[4Image from page 384 of "Material handling cyclopedia; a reference book covering definitions, descriptions, illustrations and methods of use of material handling machines employed in industry" (1921) 
+Identifier: cu31924004680017
+
+Title: Material handling cyclopedia; a reference book covering definitions, descriptions, illustrations and methods of use of material handling machines employed in industry
+
+Year: 1921 (1920s)
+
+Authors: Wright, Roydon Vincent, 1876- ed Little, John G., joint ed Augur, Robert C., joint ed
+
+Subjects: Hoisting machinery Conveying machinery
+
+Publisher: New York, N.Y., Simmons-Boardman Publishing Co
+
+Contributing Library: Cornell University Library
+
+Digitizing Sponsor: MSN
+
+  
+View Book Page: Book Viewer
+
+About This Book: Catalog Entry
+
+View All Images: All Images From Book] 
 Youtube videos
 --------------
 
