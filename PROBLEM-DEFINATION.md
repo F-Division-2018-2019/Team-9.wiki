@@ -1,8 +1,4 @@
-
-Design an automatic cargo lifting machine that can lift and place cargo at specified area and that is easy to use,less energy and time consuming and it should be portable. It should travel maximum distance of 5 feet. Dimension of cargo is 6* 8* 3. Weight of machine is about 2 kg , and cost of machine should not exceed 4000 Rs.It should indicate the process of completion, It should sense the cargo and it is movable from one building to other. 
-
-
-Discussions
+Complete the phasel of design process for the below mentioned need statement
 -----------
 Questions such as |This questions helps the designer to
 ------------------|------------------------------------|
