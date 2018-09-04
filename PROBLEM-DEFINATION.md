@@ -56,3 +56,15 @@ Based on the information gathered through interaction with client and completing
 Problem definition version 1.1
 -------------
 Design an automatic cargo lifting machine that can lift and place cargo at specified area and that is easy to use,less energy and time consuming and it should be portable. 
+
+1.3 Identify constraints
+
+1. It should travel maximum distance of 5 feet.
+2. Dimensions of cargo 6* 8* 3 cm.
+3. Weight of machine is 2 kg.
+4. Cost should not exceed  4000 Rs.
+
+Problem definition version 1.2
+---------------
+Design an automatic cargo lifting machine that can lift and place cargo at specified area and that is easy to use,less energy and time consuming and it should be portable. It should travel maximum distance of 5 feet. Dimension of cargo is 6* 8* 3.
+
