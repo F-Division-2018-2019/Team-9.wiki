@@ -18,12 +18,12 @@ Questions such as |This questions helps the designer to
 |9.What should be the cost of machine?  |constraints|
 |10.Whether it should indicate the process of completion?  |functions |
 |11.Whether it can sense the cargo?  |functions |
+|12.Whether it is movable from one building to other? |functions |
 Step 1:
 
 |sl no. |objectives|
 --------|-----------|
-|1. |  |
-|2. | |
-|3. | |
-|4. | |
-|12.Whether it is movable from one building to other? |functions |
+|1. |Yes  |
+|2. |Yes |
+|3. |Yes |
+|4. |Yes |
