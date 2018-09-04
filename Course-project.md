@@ -8,7 +8,7 @@ problem definition:
 
  Easy to use and portable. It should consume less energy and time. It should sense the cargo, and should travel maximum distance of 5 feet.
  It should transfer cargo from one floor of one building to the particular floor of another building.
- Machine weight should not exceed 2 kg and machine dimensions are 20*20*20 cm and cargo dimensions are 6*8*3 cm and machine cost should not exceed Rs 4000.
+ Machine weight should not exceed 2 kg and machine dimensions are 20* 20* 20 cm and cargo dimensions are 6* 8* 3 cm and machine cost should not exceed Rs 4000.
 
 
 References :
@@ -24,4 +24,8 @@ channel name:
 
 Image reference:
 ---------------
-![https://www.google.co.in/imgres?imgurl=http%3A%2F%2Fnevonprojects.com%2Fwp-content%2Fuploads%2F2015%2F02%2Fembedded2-730x410.jpg&imgrefurl=http%3A%2F%2Fpacte-contre-hulot.info%2F%3Fo%3DMscit%2Band%2BMca%2Bprojects%2B%2BNevonProjects&docid=tjek_9XIGwTdBM&tbnid=Z7GXRZU5Hap5ZM%3A&vet=12ahUKEwjx1-yUiqHdAhWKuo8KHUvoDXU4ZBAzKEIwQnoECAEQRQ..i&w=730&h=410&itg=1&bih=759&biw=1536&q=nevon%20projects&ved=2ahUKEwjx1-yUiqHdAhWKuo8KHUvoDXU4ZBAzKEIwQnoECAEQRQ&iact=mrc&uact=8](https://www.google.co.in/imgres?imgurl=http%3A%2F%2Fnevonprojects.com%2Fwp-content%2Fuploads%2F2015%2F02%2Fembedded2-730x410.jpg&imgrefurl=http%3A%2F%2Fpacte-contre-hulot.info%2F%3Fo%3DMscit%2Band%2BMca%2Bprojects%2B%2BNevonProjects&docid=tjek_9XIGwTdBM&tbnid=Z7GXRZU5Hap5ZM%3A&vet=12ahUKEwjx1-yUiqHdAhWKuo8KHUvoDXU4ZBAzKEIwQnoECAEQRQ..i&w=730&h=410&itg=1&bih=759&biw=1536&q=nevon%20projects&ved=2ahUKEwjx1-yUiqHdAhWKuo8KHUvoDXU4ZBAzKEIwQnoECAEQRQ&iact=mrc&uact=8)
+
+1.   ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbMIYAEAU9DZG7BXesLN96d9C0HCl6TgVzu82_QT5bZuCCtL9b](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbMIYAEAU9DZG7BXesLN96d9C0HCl6TgVzu82_QT5bZuCCtL9b)
+
+2.   ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmhul4kBAzlM8X2X3RR-dh9mzZvMT1m_JNfoUfrsd2qsxxL0qzQA](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmhul4kBAzlM8X2X3RR-dh9mzZvMT1m_JNfoUfrsd2qsxxL0qzQA)
+
