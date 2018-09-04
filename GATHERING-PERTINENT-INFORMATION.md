@@ -12,8 +12,7 @@ The crane must be able to lift the weight of the load.
 The crane must not overbalance or fall, that is, stability is essential.
 The lever and the pulley coordinate with each other to create the mechanical advantage. Cables, winders, chains, ropes, and a basic level-pulley system are the essential parts of any type of crane. Simply, crane illustrates the use of simple machines to create mechanical advantage.
 
-
-         ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTeVNNomeb-L1N6aplEO8XCQ2MZRwiHydmPY8L_cCDNwHEsI5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTeVNNomeb-L1N6aplEO8XCQ2MZRwiHydmPY8L_cCDNwHEsI5)  
+  ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTeVNNomeb-L1N6aplEO8XCQ2MZRwiHydmPY8L_cCDNwHEsI5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTeVNNomeb-L1N6aplEO8XCQ2MZRwiHydmPY8L_cCDNwHEsI5)  
                                 fig.1 crane[1] 
     
 2. Drones
