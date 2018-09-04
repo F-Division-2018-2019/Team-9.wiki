@@ -10,21 +10,30 @@ problem definition:
  It should transfer cargo from one floor of one building to the particular floor of another building.
  Machine weight should not exceed 2 kg and machine dimensions are 20* 20* 20 cm and cargo dimensions are 6* 8* 3 cm and machine cost should not exceed Rs 4000.
 
+Existing solutions:
+-------------------
+1. Cranes
+2. Drones
+3. Hydrolic machines
+4. Conveyer belt
 
 References :
 ------------
+1. Youtube videos
+--------------
 [https://youtu.be/2s8wkdNNmg8](https://youtu.be/2s8wkdNNmg8)
 
 [https://youtu.be/sr8VmulTtcg](https://youtu.be/sr8VmulTtcg)
 
-channel name: 
+2.channel name: 
 ------------
 [Nevonprojects.com](Nevonprojects.com)
 
+3. Google 
+-----------
 
-Image reference:
+4. Images:
 ---------------
-
 1.   ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbMIYAEAU9DZG7BXesLN96d9C0HCl6TgVzu82_QT5bZuCCtL9b](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbMIYAEAU9DZG7BXesLN96d9C0HCl6TgVzu82_QT5bZuCCtL9b)
 
 2.   ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmhul4kBAzlM8X2X3RR-dh9mzZvMT1m_JNfoUfrsd2qsxxL0qzQA](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmhul4kBAzlM8X2X3RR-dh9mzZvMT1m_JNfoUfrsd2qsxxL0qzQA)
