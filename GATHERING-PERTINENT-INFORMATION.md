@@ -7,8 +7,11 @@ searched through
 Existing solutions:
 -------------------
 1.Cranes
+
 2.Drones
+
 3.Conveyor belt
+
 4. DIY Projects
 
 1.Cranes
@@ -110,7 +113,7 @@ References :
 ------------
 [1]https://www.google.co.in/imgres?imgurl=http%3A%2F%2Fpngimg.com%2Fuploads%2Fcrane%2Fcrane_PNG8.png&imgrefurl=http%3A%2F%2Fpngimg.com%2Fdownload%2F20218&docid=ILKXzqcaIbow3M&tbnid=nRXio60VRr6VHM%3A&vet=10ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk..i&w=1000&h=702&bih=759&biw=1536&q=cranes&ved=0ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk&iact=mrc&uact=8
 
-[2] www,azorobotics.com/drone
+[2] www.azorobotics.com/drone
 
 [3] www.sieheindustry.com/beltconveyor
 
