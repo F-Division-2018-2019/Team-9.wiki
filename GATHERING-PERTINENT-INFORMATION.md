@@ -21,14 +21,16 @@ References :
 [1]https://www.google.co.in/imgres?imgurl=http%3A%2F%2Fpngimg.com%2Fuploads%2Fcrane%2Fcrane_PNG8.png&imgrefurl=http%3A%2F%2Fpngimg.com%2Fdownload%2F20218&docid=ILKXzqcaIbow3M&tbnid=nRXio60VRr6VHM%3A&vet=10ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk..i&w=1000&h=702&bih=759&biw=1536&q=cranes&ved=0ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk&iact=mrc&uact=8
 Youtube videos
 
-1. https://youtu.be/2s8wkdNNmg8
+i. https://youtu.be/2s8wkdNNmg8
 
-2. https://youtu.be/sr8VmulTtcg
+ii. https://youtu.be/sr8VmulTtcg
+
+--------
+2.DRONE
+---------
+ ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM)
 
 
-2. ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM)
-
-DRONE:
 Unmanned aerial vehicles, also known as drones, are miniature robots that are capable of flying with the help of a remote control system.
 
 One of the most common and popular flying drone designs is the quadcopter, is a type of drone that is lifted and propelled by four rotors. The concept of quadcopter vehicles is not new; manned quadcopters were first experimented with in the 1920s, but their effectiveness was hampered by the technology available at the time.
