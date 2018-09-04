@@ -3,6 +3,17 @@ Existing solutions:
 1. Cranes
 ------------
          a large, tall machine used for moving heavy objects by suspending them from a projecting arm or beam[1].
+       What is a Crane?
+A crane is a powerful and heavy machine that is equipped with cables and pulleys and is based upon the application of mechanical principles. It is used to lift loads beyond the human capability. Since the invention of the crane in ancient Greece, it has been a part of the working landscape. The mighty tool was soon used in Rome and Egypt. The design of crane has evolved to meet the industrial needs, and in the modern era, they coordinate with simple systems to achieve complex lifting techniques.
+
+crane picture
+The Working Principle of Cranes
+Obeying the laws of physics, the crane operates efficiently and maintains its stability. The two major considerations in the making of cranes are:
+
+The crane must be able to lift the weight of the load.
+The crane must not overbalance or fall, that is, stability is essential.
+The lever and the pulley coordinate with each other to create the mechanical advantage. Cables, winders, chains, ropes, and a basic level-pulley system are the essential parts of any type of crane. Simply, crane illustrates the use of simple machines to create mechanical advantage.
+       
 2. Drones
 3. Hydrolic machines
 4. Conveyer belt
