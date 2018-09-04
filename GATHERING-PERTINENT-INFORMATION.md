@@ -119,7 +119,11 @@ Costs:
 -------
 1. Crane - 
 2. Drone - 
-3. Conveyor belt - 
+3. Conveyor belt - Slider Bed or Belt over Roller  -	$155 per foot
+                    Belted Zero Pressure DC        -      $361 per foot
+                   Chain Driven Live Roller (CDLR) AC -  $164 per foot
+              Gravity Roller and Gravity Skate Wheel  -	  $46 per foot
+                Gravity Flexible	             -  $118 per foot
 
 
 References :
