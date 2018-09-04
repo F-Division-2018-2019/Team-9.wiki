@@ -134,7 +134,7 @@ Mechanisms:
 The etymology of the phrase, parallel gripper, relates to the fact that the gripper's fingers will remain in perfect parallelism throughout all the gripper's opening and closing movements. A parallel gripper is generally used for pick and place operations where parts have a predictable geometry. In other words, the gripper will be specific to a given geometry. This means that the gripper will close around the object and hold it during whatever motions the robot arm is making and will release the object afterward. There are two general categories of parallel grippers: pneumatic parallel gripper and electric parallel grippers. As there are a  lot of variations in the design of the grippers depending on the company, I will try to explain the general or most popular functionalities of parallel grippers. 
 
 Pneumatic Gripper
-parallel-pneumatic-gripper
+parallel-pneumatic-gripper![https://blog.robotiq.com/hs-fs/hub/13401/file-2483930070-gif/gripper_parallel.gif?t=1536069900938](https://blog.robotiq.com/hs-fs/hub/13401/file-2483930070-gif/gripper_parallel.gif?t=1536069900938)
 
 Pneumatic grippers, as the name proposes, works with compressed air. The gripper is connected to a compressed air supply network. When air pressure is applied on the pistons, the gripper closes. When the pressure is released the gripper opens. The only way to manage the force in the gripper is to manage the air pressure in the air intake (or valve).
 
