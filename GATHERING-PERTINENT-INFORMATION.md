@@ -129,7 +129,9 @@ Costs:
 
 Mechanisms:
 -----------
-1. Gripping :Choosing a robot gripper can sometimes be confusing. As there are a wide choice of different grippers out there, you really want to make the right choice for your applications. Some gripper manufacturers will be promoting the performance or reliability of their grippers without even considering your needs. This article will discuss only one type of industrial robot end effector: the parallel gripper. 
+1. Gripping
+-----------
+ :Choosing a robot gripper can sometimes be confusing. As there are a wide choice of different grippers out there, you really want to make the right choice for your applications. Some gripper manufacturers will be promoting the performance or reliability of their grippers without even considering your needs. This article will discuss only one type of industrial robot end effector: the parallel gripper. 
 
 The etymology of the phrase, parallel gripper, relates to the fact that the gripper's fingers will remain in perfect parallelism throughout all the gripper's opening and closing movements. A parallel gripper is generally used for pick and place operations where parts have a predictable geometry. In other words, the gripper will be specific to a given geometry. This means that the gripper will close around the object and hold it during whatever motions the robot arm is making and will release the object afterward. There are two general categories of parallel grippers: pneumatic parallel gripper and electric parallel grippers. As there are a  lot of variations in the design of the grippers depending on the company, I will try to explain the general or most popular functionalities of parallel grippers. 
 
@@ -164,6 +166,323 @@ The advantage of using an electric gripper is that it is possible to adjust the 
 With all parallel gripper models, there is no way to encompass the object that you want to grab. This is a serious downside when it's time to automate a process with circular parts or even with irregular parts. Since only two point of contacs are established on the part instead of four in the encompassing mode. To have a robot end effector that is capable of making an encompassing gesture, you need to go with an Adaptive Gripper. These grippers are electric grippers with a 5-bar linkage that allow encompassing motions. They can also be adapted really quickly to do parallel grasping.
 
 To get more information on how to select your future robot end effector, take a look at the link below. In the mean time, subscribe to our blog to get weekly blog posts on robotic news and technologies.
+
+2.Actuator 
+--------
+
+What Is An Actuator
+Actuators are devices that convert some type of stored energy into motion. The stored energy is usually in the form of compressed air (pneumatic pressure), electrical potential, or liquid (hydraulic) pressure. It is typically stored within a sealed cylinder made in most cases from metal.
+
+Contact Us
+Different Types of Actuators
+ Crowbar-1.jpg
+Pneumatic Actuators
+Actuators that utilize compressed air are referred to as pneumatic actuators or pneumatic cylinders. Many types of pneumatic actuators exist that can produce either rotary or linear motion. These mechanisms primarily consist of a piston sealed within a cylinder and valves to control the flow of compressed air into the cylinder. Pneumatic cylinders can be single or double acting actuators. Single acting pneumatic actuators use compressed air to create motion in one direction. A spring serves to return the piston to its original position.
+
+Electric Actuators
+Electric actuators used to create linear or rotary motion are usually comprised of an electric motor and a control system which converts electrical energy into torque. These mechanisms can be used to create very precise movements. For example, the rotary motion of an electric motor can be used to create precise linear motion through the use of a screw and nut assembly within a fixed housing. The motor rotates a screw within the housing causing the nut to move linearly along the threads.
+
+Hydraulic Actuators
+![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgzLhgcWyzdfMdDeQ6zvX1i1LRYqzuGcirG2rIb_-zeylEQLho](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgzLhgcWyzdfMdDeQ6zvX1i1LRYqzuGcirG2rIb_-zeylEQLho)
+Hydraulic cylinders are based on the principle (and assumption) that fluids are incompressible, meaning that the volume of the fluid cannot be changed, regardless of how much pressure is applied to the fluid. These mechanisms usually consist of two pistons in separate cylinders where the hydraulic fluid can travel from one cylinder to the other. When a force is applied to one of the pistons, the force is transmitted through the fluid to the other piston.
+
+What Is An Actuator
+Actuators are devices that convert some type of stored energy into motion. The stored energy is usually in the form of compressed air (pneumatic pressure), electrical potential, or liquid (hydraulic) pressure. It is typically stored within a sealed cylinder made in most cases from metal.
+
+Contact Us
+Different Types of Actuators
+ Crowbar-1.jpg
+Pneumatic Actuators
+![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgorbKKnrwguHg_-_EOjxHgznDuuW-yRTJDwkFWqlETFuL5quq](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgorbKKnrwguHg_-_EOjxHgznDuuW-yRTJDwkFWqlETFuL5quq)
+Actuators that utilize compressed air are referred to as pneumatic actuators or pneumatic cylinders. Many types of pneumatic actuators exist that can produce either rotary or linear motion. These mechanisms primarily consist of a piston sealed within a cylinder and valves to control the flow of compressed air into the cylinder. Pneumatic cylinders can be single or double acting actuators. Single acting pneumatic actuators use compressed air to create motion in one direction. A spring serves to return the piston to its original position.
+
+ Crowbar-1.jpg
+Electric Actuators
+Electric actuators used to create linear or rotary motion are usually comprised of an electric motor and a control system which converts electrical energy into torque. These mechanisms can be used to create very precise movements. For example, the rotary motion of an electric motor can be used to create precise linear motion through the use of a screw and nut assembly within a fixed housing. The motor rotates a screw within the housing causing the nut to move linearly along the threads.
+
+ Crowbar-1.jpg
+
+Hydraulic Actuators
+Hydraulic cylinders are based on the principle (and assumption) that fluids are incompressible, meaning that the volume of the fluid cannot be changed, regardless of how much pressure is applied to the fluid. These mechanisms usually consist of two pistons in separate cylinders where the hydraulic fluid can travel from one cylinder to the other. When a force is applied to one of the pistons, the force is transmitted through the fluid to the other piston.
+
+Actuator
+---------
+![https://upload.wikimedia.org/wikipedia/commons/9/9d/Aileron_actuator_hg.jpg](https://upload.wikimedia.org/wikipedia/commons/9/9d/Aileron_actuator_hg.jpg)
+Every motor requires controls,
+and the motor of an electric
+valve actuator is no different. The
+function of the electric actuator’s
+controls is to start and stop the
+motor. Those controls typically
+consist of the motor switchgear,
+devices that control that
+switchgear and various interfaces
+with the plant control system.
+A simple on-off switch or a
+switch and a motor starter can
+control a fan motor that operates
+in only one direction. However,
+a valve actuator motor
+must be controlled considering
+criteria such as:
+ valve position
+ torque or thrust output
+ motor protection
+ control system commands
+ local control
+ operation in both directions
+(since we want to
+open and close the valve).
+
+.
+Since an actuator must operate
+in both directions, we need a
+means to reverse the direction of
+the motor.
+
+
+E L E C T R I C A C T U A T O R C O N T R O L
+![http://www.total-valve.com/images/Content/Electro-Hydraulic%20Quarter%20Turn-crop.jpg](http://www.total-valve.com/images/Content/Electro-Hydraulic%20Quarter%20Turn-crop.jpg)
+—In this motor control logic block diagram,the power circuit is shown with blue lines and the control circuit with green lines.
+Three Phase
+Power
+Control Supply
+Power
+Open
+Direction
+Starter
+Contacts
+Open
+Direction
+Control
+Signal
+Open
+Position
+Sensor
+Open
+Direction
+Torque
+Sensor
+Closed
+Direction
+Control
+Signal
+Closed
+Position
+Sensor
+Closed
+Direction
+Torque
+Sensor
+Open Direction
+Starter Coil
+Closed Direction
+Starter Coil
+Motor
+Protection
+Closed
+Direction
+Starter
+Contacts
+Motor
+Figure 2—Local controls: open-stop-close
+pushbuttons; open-fault-close indicating
+lights;local-off-remote selector switch
+© 2009 Valve Manufacturers Association. Reprinted with permission.
+pushbuttons—for local open-stopclose
+control and selector
+switches—generally for local openstop-close
+control or selection of
+local-off-remote modes of operation.
+In addition to controls, indicating
+lights are used to designate various
+actuator status criteria such as
+when:
+ open valve position is reached
+ closed valve position is
+reached
+ the monitor relay is tripped
+ over-torque condition occurs
+or
+ the selector switch is in the
+remote position.
+Figure 2 shows a typical local
+control station with three pushbuttons
+(open-stop-close), a selector
+switch (local-off-remote) and three
+indicating lights (open-fault-close).
+Motor Control Circuit
+
+We now have several important
+devices that must be tied together to
+control the actuator motor. Each
+direction of travel has a control circuit
+in which the controlling devices
+work together logically to control
+the respective motor starter.
+Figure 3 shows a block diagram
+of an actuator motor control circuit.
+The motor power components are
+connected with blue lines. Those
+components are the input of the
+control power supply, the open
+starter contacts, the closed starter
+contacts and the motor. The control
+components are connected with
+green lines. An open direction control
+signal, open position limit
+switch or sensor, and open direction
+torque switch or sensor are tied
+together in series with the open
+direction starter coil. When we get
+a signal to open the valve, the open
+direction starter coil will be energized
+as long as the open position
+has not been reached and the preset
+torque limit has not been
+exceeded. The starter coil will pull
+in the starter contacts, and the
+motor will run until the starter
+drops out, which will occur when the
+position is reached, the torque
+exceeds the pre-set limit, the control
+signal is removed, or the motor protection
+trips. The closed direction
+control signal, limit switch, torque
+switch and starter coil are similarly
+configured. The output of the control
+power supply and motor protection
+devices are usually common to
+both circuits.
+In the past, these devices were all
+hard-wired into an electrical control
+circuit. Most actuators furnished
+today perform the same function
+electronically by connecting the
+devices with electronic-printed circuit
+boards. The availability of
+LEDs and dip switches on the circuit
+boards and interfaces with PCs
+gives actuator users the ability to
+easily change control circuit parameters,
+such as selecting position or
+torque seating for the clockwise
+direction or counter clockwise direction
+of actuator rotation.
+Where Are
+Controls Located?
+The location of the electric actuator
+controls varies. While the position
+sensing, torque sensing and motor
+thermal switch protection devices are
+always at the actuator, the rest of the
+controls (reversing starters, power
+supply, control logic and local controls)
+can be located either
+located at the actuator, they are
+described as integral controls.
+Figure 4 shows an actuator with
+such controls. Over the past 20
+years, the trend has increasingly
+been toward furnishing integral
+controls with electric actuators.
+This configuration is preferred
+because of its high degree of reliability,
+since the entire control package
+is designed, assembled and
+tested by one responsible supplier—the
+actuator manufacturer.
+When the motor controls are
+located in a remote location, they
+are called remote controls. Figure
+5 shows an actuator with remote
+controls and cabling between the
+actuator and controls. Furnishing
+the controls remotely is common
+practice when the automated valve
+is inaccessible or located in an
+environmentally unfriendly spot
+such as places with high-ambient
+temperatures or that are frequently
+submerged.
+Control Signals
+Control of electric actuators is
+very flexible. Command control
+signals can originate from a device
+as simple as a local open-stopclose
+switch or pushbuttons.
+Contact closure or discrete openand-close
+control signals can also
+originate from remote control
+stations or process control
+systems. With contact closure, a
+normally open contact closes,
+completing the control circuit and
+allowing the actuator motor to run
+until a limit is reached, the torque
+switch trips or the control contact
+is opened. When the control circuit
+is interrupted, the starter drops
+out and the motor stops.
+A local-off-remote selector
+switch is frequently used to allow
+plant personnel to select between
+controlling with integral
+pushbuttons or remote open-andclose
+contacts. This switch is
+usually furnished with the local
+controls.
+A 4-20 milliamp analog signal
+also can be used to position an
+automated valve at or between the
+fully open or fully closed positions.
+Generally, 4 milliamps is a close
+signal while 20 milliamps is an
+open signal, and any signal
+between 4 and 20 commands
+the valve to go to a position
+proportional to the signal—for
+example, 12 milliamps is a 50%
+open signal.
+The device that accepts the
+analog signal is known as a
+positioner. It compares the
+command signal (usually 4-20 mA)
+and the present valve position
+commonly known as position
+feedback (usually 4-20 mA or 0 to
+5000 ohms). The positioner
+determines the difference between
+the two values and energizes the
+open-or-close motor control
+circuits accordingly. For example,
+if 4 milliamps represents the
+closed position and the command
+signal is 8 milliamps while the
+feedback signal is 12 milliamps,
+the positioner will determine what
+is required for the valve to travel
+from the 12 milliamp position
+toward the 8 milliamp position,
+therefore driving the actuator in
+the closed direction.
+The positioner is furnished with
+the motor controls. Analog signals
+Valve M AGAZ INE
+
+The means of communication is
+by one of many protocols such as
+Profibus, DeviceNet, Modbus or
+Foundation Fieldbus. When we use
+digital communications, the
+control station is a computer or
+programmable logic controller
+(PLC). This PC or PLC may be
+tied into a larger distributed
+control system, supervisory control
+and data acquisition system, or
+plant-wide network.
+
 
 References :
 ------------
