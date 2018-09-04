@@ -39,3 +39,14 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |less energy and time |0 |- |0 |1 |1 |
 |easy to use |0 | 1|- |1 |2 |
 |portable |0 |0 |0 | -|0 |
+
+Rank the objectives in order of decreasing value of importance and the list is
+1.Lift and place
+2.Easy to use
+3.Less energy and time consuming
+4.Portable
+Based on the information gathered through interaction with client and completing the phase 1.1 the problem definition is formulated as follows
+
+Problem definition version 1.1
+-------------
+Design an automatic cargo lifting machine that can lift and place cargo at specified area and that is easy to use,less energy and time consuming and it should be portable. 
