@@ -27,3 +27,14 @@ Step 1:
 |2. |Yes |
 |3. |Yes |
 |4. |Yes |
+
+1.2 Prioritize the identified design objectives
+----------------------------------------------
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
+
+|Objectives|lift and place | less energy and time| easy to use |portable|Total|
+|-----------|---------------|---------------------|-------------|--------|-----|
+|lift and place |- |1 |1 |1 |3 |
+|less energy and time |0 |- |0 |1 |1 |
+|easy to use |0 | 1|- |1 |2 |
+|portable |0 |0 |0 | -|0 |
