@@ -1,5 +1,15 @@
 INTRODUCTION:
 ----------------
+With regard to general cargo (goods, merchandise, commodities), also referred
+to as break bulk cargo, almost 90 percent of all such cargo in most liner cargo
+trades today is containerized. Meanwhile the system of dockers handling cargo
+will continue, but doubtless every effort will be made to expand the a1ready
+extensive use of various types of mechanized cargo-hand1ing equipment.
+General cargo is handled by cranes on the quay, floating cranes or by the ship's
+own cargo gear (deck cranes, derricks, etc.). Attached to such lifting gear is a
+shackle which links the crane or derrick with the form of cargo-handling
+equipment being used. For most lifts a hook is used. 
+
 Fork lift trucks (FLT) : 
 -------------
 Are mechanically or electrically operated and fitted in front
