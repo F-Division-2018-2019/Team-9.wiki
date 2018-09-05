@@ -1151,7 +1151,13 @@ A relay is an electromagnetic switch operated by a relatively small electric cur
 
 When the current is switched off, the contacts open again, switching the circuit off. A useful property of relays is that the circuit powering the coil is completely separate from the circuit switched on by the relay. For this reason relays are used where a safe low-voltage circuit controls a high-voltage circuit.
 
+10.Limit switches
+----------------
+A limit switch is an electro-mechanical device that consists of an actuator mechanically linked to a set of contacts. When an object comes into contact with the actuator, the device operates the contacts to make or break an electrical connection. Limit switches are used in a variety of applications and environments because of their ruggedness, simple visible operations, ease of installation and operational reliability. 
 
+Limit switches are used in an assortment of applications and environments due to their ruggedness, simplicity of installation and reliability of operation. 
+
+![http://www.galco.com/images/mcro/glaa001e7b_p.jpg](http://www.galco.com/images/mcro/glaa001e7b_p.jpg)
 
 References :
 ------------
