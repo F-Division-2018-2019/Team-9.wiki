@@ -1094,6 +1094,20 @@ arduino-uno-breadboard-300w
 
 Are you ready to create your first Arduino project?  Our next post called Simple Arduino Projects For Beginners will walk you step by step from setup to completion.  These simple Arduino projects are a great way to get your feet wet and learn about the board and coding language.
 
+Breadboard:
+---------------
+A breadboard is a device used as a construction base in developing an electronic circuit. Breadboards can be solderless, which allows them to be reusable. A solderless breadboard is made of plastic and perforated with numerous holes. Small tin-plated bronze or nickel alloy clips are located under the perforations and provide contact points or "nodes" to attach electronic pieces to create a circuit. A breadboard is used for multiple functions to create a variety of products using electricity.
+
+wires:
+--------------
+Wires
+Wires are components used with a breadboard to create a functioning circuit. Use solid, not stranded, wire to connect a circuit in a breadboard. Stranded wire is thin and strands may separate when applying wire into a node. Solid wire is insulated with plastic and comes in different colors to help the engineer creating the circuit to differentiate between paths. Use a pair of pliers or wire cutters to gently cut into the plastic and strip off the end, leaving exposed wire to connect to the breadboard. The breadboard functions as a host for wire connections.
+
+Power Supply and other components.
+----------------
+
+A breadboard has a long row of holes or nodes at the top and bottom of the board. This serves as an area for power supply additions for circuits. A special attachable battery is one type of power supply and provides energy to light up lights, send information or complete a circuit.
+
 
 References :
 ------------
