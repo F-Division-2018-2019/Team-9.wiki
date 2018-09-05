@@ -1096,6 +1096,9 @@ Are you ready to create your first Arduino project?  Our next post called Simple
 
 Breadboard:
 ---------------
+![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP)
+
+
 A breadboard is a device used as a construction base in developing an electronic circuit. Breadboards can be solderless, which allows them to be reusable. A solderless breadboard is made of plastic and perforated with numerous holes. Small tin-plated bronze or nickel alloy clips are located under the perforations and provide contact points or "nodes" to attach electronic pieces to create a circuit. A breadboard is used for multiple functions to create a variety of products using electricity.
 
 wires:
