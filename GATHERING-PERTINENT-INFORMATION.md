@@ -5,11 +5,13 @@ Fork lift trucks (FLT) :
 Are mechanically or electrically operated and fitted in front
 with a platform in the shape of two prongs of a fork; lifting capacity varies from 1
 to 45 tons. Clamps for reels and bales are provided on some fork lift trucks.
------------
+
+
 On the docks various types of dockside cranes, level-luffing cranes, mobile cranes
 etc. are used for moving and lifting packages. All the vertical cargo movements
 are conducted by the lifting gear (lift-on/lift-off equipment).
---------
+
+
 Roll-on/roll-off cargoes: 
 -----------
 Containers and heavy loads on trailers, roll on and off
