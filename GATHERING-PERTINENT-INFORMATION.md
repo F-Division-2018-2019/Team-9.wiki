@@ -1125,7 +1125,17 @@ View Book Page: Book Viewer
 
 About This Book: Catalog Entry
 
-View All Images: All Images From Book] 
+View All Images: All Images From Book]
+ 
+blog.robotiq.com/parallelrobotgripperwork
+www.creativemechanism.com/actuatorsmechanismprinciple
+www.elcropus.com/irsensors
+www.globalspec.com/rackandpiniongearsinformations
+www.instuctables.com/basicpulleymechanism
+www.skillbank.com/controllingservomechanismwithanardiunomicrocontroller
+www.makerspace.com/arduinounoforbeginners-projects,programmingandparts
+
+
 Youtube videos
 --------------
 
