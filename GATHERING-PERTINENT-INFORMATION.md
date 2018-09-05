@@ -1128,7 +1128,7 @@ arduino-uno-breadboard-300w
 
 Are you ready to create your first Arduino project?  Our next post called Simple Arduino Projects For Beginners will walk you step by step from setup to completion.  These simple Arduino projects are a great way to get your feet wet and learn about the board and coding language.
 
-Breadboard:
+8. Breadboard:
 ---------------
 ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP)
 
@@ -1144,6 +1144,13 @@ Power Supply and other components.
 ----------------
 
 A breadboard has a long row of holes or nodes at the top and bottom of the board. This serves as an area for power supply additions for circuits. A special attachable battery is one type of power supply and provides energy to light up lights, send information or complete a circuit.
+
+9.Relay
+-----------------
+A relay is an electromagnetic switch operated by a relatively small electric current that can turn on or off a much larger electric current. The heart of a relay is an electromagnet (a coil of wire that becomes a temporary magnet when electricity flows through it).
+
+When the current is switched off, the contacts open again, switching the circuit off. A useful property of relays is that the circuit powering the coil is completely separate from the circuit switched on by the relay. For this reason relays are used where a safe low-voltage circuit controls a high-voltage circuit.
+
 
 
 References :
