@@ -577,7 +577,7 @@ An electronic detector is cooled to low temperatures using liquid helium or liqu
 
 Thus, this is all about IR sensor circuit with working and applications. These sensors are used in many sensor based electronics projects. We believe that, you might have got a better understanding of this IR sensor and its working principle.Furthermore, any doubts regarding this article or projects please give your feedback by commenting in the comment section below.Here is a question for you, can the infrared thermometer operate in complete darkness?[16]
 
- Ultrasonic Sensor - Working
+ 4. Ultrasonic Sensor - Working
 ---------------------
  The HC-SR04 Ultrasonic (US) sensor is a 4 pin module, whose pin names are Vcc, Trigger, Echo and Ground respectively. This sensor is a very popular sensor used in many applications where measuring distance or sensing objects are required. The module has two eyes like projects in the front which forms the Ultrasonic transmitter and Receiver. The sensor works with the simple high school formula that
 
@@ -611,7 +611,7 @@ Can be used to map the objects surrounding the sensor by rotating it
 Depth of certain places like wells, pits etc can be measured since the waves can penetrate through water[17]
  
 
-4.Rack and pinion
+5.Rack and pinion
 -------------------
 Rack and pinion gears are used to convert rotation into linear motion. The flat, toothed part is the rack and the gear is the pinion. A piston coaxial to the rack provides hydraulic assistance force, and an open centered rotary valve controls the assist level. A rack and pinion gears system is composed of two gears. The normal round gear is the pinion gear and the straight or flat gear is the rack. The rack has teeth cut into it and they mesh with the teeth of the pinion gear.
 ![https://www.globalspec.com/ImageRepository/LearnMore/201510/Rack_and_pinion_animationc8779df226454e7eab96ca2c1d198c99.gif](https://www.globalspec.com/ImageRepository/LearnMore/201510/Rack_and_pinion_animationc8779df226454e7eab96ca2c1d198c99.gif)[18]
@@ -709,7 +709,7 @@ Spur gears are the simplest type of gear. Transmitting power between parallel ax
 Worms and Worm Gears
 Worms and worm gears are gear sets that offer high gear reduction and torque multiplication with a small footprint. A worm drive is a cylindrical gear with a shallow spiral thread that engages the worm gear in a non-intersecting, perpendicular axes configuration.[22]
 
-5.Belt Pulley
+6.Belt Pulley
 ------------
 Step 1: What Are Pulleys?
 ![https://cdn.instructables.com/F06/BU5S/ID0PTNHV/F06BU5SID0PTNHV.LARGE.jpg?auto=webp&width=598](https://cdn.instructables.com/F06/BU5S/ID0PTNHV/F06BU5SID0PTNHV.LARGE.jpg?auto=webp&width=598)[23]
@@ -892,7 +892,7 @@ Step 17: Make Something With Pulleys
  Picture of Make Something With Pulleys!
 Now its your turn to make something cool with pulleys! I made this simple 3D printed PulleyBot to go along with this Instructable, but there are many other directions to go in from here. Use what you've learned and don't forget to share it!
 
-6. Servo mechanisms
+7. Servo mechanisms
 -----------------
  
 What is a servo mechanism?
@@ -993,7 +993,7 @@ Another sensor used for position measurement is the RVDT or LVDT (a type of elec
 
 Using laser interferometry it is possible to achieve accuracies down to 10nm.[43]
 
-7.Arduino
+8. Arduino
 -----------
 What Is Arduino?
 Arduino is an open source programmable circuit board that can be integrated into a wide variety of makerspace projects both simple and complex.  This board contains a microcontroller which is able to be programmed to sense and control objects in the physical world.   By responding to sensors and inputs, the Arduino is able to interact with a large array of outputs such as LEDs, motors and displays.  Because of it’s flexibility and low cost, Arduino has become a very popular choice for makers and makerspaces looking to create interactive hardware projects.
@@ -1155,7 +1155,7 @@ arduino-uno-breadboard-300w
 
 Are you ready to create your first Arduino project?  Our next post called Simple Arduino Projects For Beginners will walk you step by step from setup to completion.  These simple Arduino projects are a great way to get your feet wet and learn about the board and coding language.
 
-8. Breadboard:
+9. Breadboard:
 ---------------
 ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP)[54]
 
@@ -1172,13 +1172,13 @@ Power Supply and other components.
 
 A breadboard has a long row of holes or nodes at the top and bottom of the board. This serves as an area for power supply additions for circuits. A special attachable battery is one type of power supply and provides energy to light up lights, send information or complete a circuit.
 
-9.Relay
+10. Relay
 -----------------
 A relay is an electromagnetic switch operated by a relatively small electric current that can turn on or off a much larger electric current. The heart of a relay is an electromagnet (a coil of wire that becomes a temporary magnet when electricity flows through it).
 
 When the current is switched off, the contacts open again, switching the circuit off. A useful property of relays is that the circuit powering the coil is completely separate from the circuit switched on by the relay. For this reason relays are used where a safe low-voltage circuit controls a high-voltage circuit.
 
-10.Limit switches
+11.Limit switches
 ----------------
 A limit switch is an electro-mechanical device that consists of an actuator mechanically linked to a set of contacts. When an object comes into contact with the actuator, the device operates the contacts to make or break an electrical connection. Limit switches are used in a variety of applications and environments because of their ruggedness, simple visible operations, ease of installation and operational reliability. 
 
@@ -1239,3 +1239,22 @@ Youtube videos
 
 4. http://bit.ly/TheNewInventions
 
+5. https://www.youtube.com/watch?v=Vn298-ZXZfk
+
+6. https://www.youtube.com/watch?v=2Pl2cR43hYw
+
+7. https://www.youtube.com/watch?v=1jGvzNrtF24
+
+8. https://www.buyautoparts.com/howto/what-is-a-rack-and-pinion.htm
+
+9. http://blog.misumiusa.com/mechminutes-video-belt-pulley-applications/
+
+10. https://www.youtube.com/watch?v=hYu9fGE4pCk
+
+11. https://www.youtube.com/watch?v=_ItSHuIJAJ8
+
+12. https://learn.adafruit.com/breadboards-for-beginners/breadboards
+
+13. https://www.youtube.com/watch?v=1_YfuH_AcxQ
+
+14. https://www.youtube.com/watch?v=hpFSh4yCJ6A
