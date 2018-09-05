@@ -155,14 +155,14 @@ The 4-bar linkage or parallelogram mechanism is quite complex to understand. But
 
 The advantage of using an electric gripper is that it is possible to adjust the finger stroke with simplified programming methods. Some models even allow you to adjust force and speed. These grippers normally can also be customized to have various fingertip shapes which would allow a wide range of objects to be grasped.
 
-With all parallel gripper models, there is no way to encompass the object that you want to grab. This is a serious downside when it's time to automate a process with circular parts or even with irregular parts. Since only two point of contacs are established on the part instead of four in the encompassing mode. To have a robot end effector that is capable of making an encompassing gesture, you need to go with an Adaptive Gripper. These grippers are electric grippers with a 5-bar linkage that allow encompassing motions. They can also be adapted really quickly to do parallel grasping.
+With all parallel gripper models, there is no way to encompass the object that you want to grab. This is a serious downside when it's time to automate a process with circular parts or even with irregular parts. Since only two point of contacs are established on the part instead of four in the encompassing mode. To have a robot end effector that is capable of making an encompassing gesture, you need to go with an Adaptive Gripper. These grippers are electric grippers with a 5-bar linkage that allow encompassing motions. They can also be adapted really quickly to do parallel grasping.[7]
 
-To get more information on how to select your future robot end effector, take a look at the link below. In the mean time, subscribe to our blog to get weekly blog posts on robotic news and technologies.[7]
 
 2.Actuator 
 --------
 
-What Is An Actuator
+What Is An Actuator?
+
 Actuators are devices that convert some type of stored energy into motion. The stored energy is usually in the form of compressed air (pneumatic pressure), electrical potential, or liquid (hydraulic) pressure. It is typically stored within a sealed cylinder made in most cases from metal.
 
 Contact Us
