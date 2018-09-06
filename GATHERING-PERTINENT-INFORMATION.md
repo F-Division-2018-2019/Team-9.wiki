@@ -63,7 +63,11 @@ The crane must be able to lift the weight of the load.
 The crane must not overbalance or fall, that is, stability is essential.
 The lever and the pulley coordinate with each other to create the mechanical advantage. Cables, winders, chains, ropes, and a basic level-pulley system are the essential parts of any type of crane. Simply, crane illustrates the use of simple machines to create mechanical advantage.
 
-  ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTeVNNomeb-L1N6aplEO8XCQ2MZRwiHydmPY8L_cCDNwHEsI5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTeVNNomeb-L1N6aplEO8XCQ2MZRwiHydmPY8L_cCDNwHEsI5)  
+
+
+  ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTeVNNomeb-L1N6aplEO8XCQ2MZRwiHydmPY8L_cCDNwHEsI5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTeVNNomeb-L1N6aplEO8XCQ2MZRwiHydmPY8L_cCDNwHEsI5)
+
+  
                                 fig.1 crane[1] 
     
 
@@ -71,7 +75,11 @@ The lever and the pulley coordinate with each other to create the mechanical adv
 --------
 2.DRONE
 ---------
+
+
  ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeokOzxYr8RL8HYTG8R_1_uhR6EtLSW1slmlp-ac9W6KL6UKYM)
+
+                     fig.2 drone
 
 
 Unmanned aerial vehicles, also known as drones, are miniature robots that are capable of flying with the help of a remote control system.
@@ -81,6 +89,8 @@ One of the most common and popular flying drone designs is the quadcopter, is a 
 However, with the advancement of electronic technology in sensors, batteries, cameras and GPS systems, quadcopters have become widely employed over the past decade both recreationally and commercially.
 
 Basic Principle - How do quadcopters work?
+
+
 The 4 propellers of a quadcopter are fixed and vertically orientated. Each propeller has a variable and independent speed which allows a full range of movements. Shown below is the different propeller combinations that facilitate different drone movements.
 This is unlike conventional helicopters which are controlled by propellers with blades that  dynamically pitch around the rotor hub. The components required for blade pitch are expensive which is one of the reasons quadcopters are becoming so common with recreational UAV enthusiasts.
 
@@ -107,6 +117,8 @@ Gimbals for UAV and Their Applications
 Further to this, sensors can be used such as accelerometers, gyroscopes, GPS and barometers for positional measurements. Cameras are also frequently mounted for navigation and aerial photography.
 
 How do you Fly a Quadcopter Drone?
+
+
 A quadcopter is controlled manually with a hand-held radio control transmitter which manually controls the propellers. Sticks on the controller allow movements in different directions and trim buttons allow the trim to be adjusted to balance the drone. Screens can also be used to receive live video footage from the on-board camera and to display sensor data.
 
 Further to this, on-board sensors can provide helpful settings such as;
@@ -135,8 +147,13 @@ Sport – drone racing[2]
 -----------------
 
 
+
 ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FS5VvV4JrIRIPq8wIxSqnRz0W5kxgeap5KLAmuTteaxly8YP](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FS5VvV4JrIRIPq8wIxSqnRz0W5kxgeap5KLAmuTteaxly8YP)
-[4]
+ [4] 
+     fig 3.conveyor belt
+
+
+
 
 ---------------
 Belt conveyor is a machine taking friction as the driving force to transport materials in continous way. The equipment consists of frame, conveyor belt , support,roller, tensioning  device , driving device etc.
@@ -156,18 +173,30 @@ Costs:
 
 Components and Mechanisms:
 -----------
-1. Gripping
+1. Gripping:
 -----------
- :Choosing a robot gripper can sometimes be confusing. As there are a wide choice of different grippers out there, you really want to make the right choice for your applications. Some gripper manufacturers will be promoting the performance or reliability of their grippers without even considering your needs. This article will discuss only one type of industrial robot end effector: the parallel gripper. 
+ Choosing a robot gripper can sometimes be confusing. As there are a wide choice of different grippers out there, you really want to make the right choice for your applications. Some gripper manufacturers will be promoting the performance or reliability of their grippers without even considering your needs. This article will discuss only one type of industrial robot end effector: the parallel gripper. 
 
 The etymology of the phrase, parallel gripper, relates to the fact that the gripper's fingers will remain in perfect parallelism throughout all the gripper's opening and closing movements. A parallel gripper is generally used for pick and place operations where parts have a predictable geometry. In other words, the gripper will be specific to a given geometry. This means that the gripper will close around the object and hold it during whatever motions the robot arm is making and will release the object afterward. There are two general categories of parallel grippers: pneumatic parallel gripper and electric parallel grippers. As there are a  lot of variations in the design of the grippers depending on the company, I will try to explain the general or most popular functionalities of parallel grippers. 
 
 Pneumatic Gripper
-parallel-pneumatic-gripper![https://blog.robotiq.com/hs-fs/hub/13401/file-2483930070-gif/gripper_parallel.gif?t=1536069900938](https://blog.robotiq.com/hs-fs/hub/13401/file-2483930070-gif/gripper_parallel.gif?t=1536069900938)
+
+parallel-pneumatic-gripper
+
+
+![https://blog.robotiq.com/hs-fs/hub/13401/file-2483930070-gif/gripper_parallel.gif?t=1536069900938](https://blog.robotiq.com/hs-fs/hub/13401/file-2483930070-gif/gripper_parallel.gif?t=1536069900938)
+
+
 
 Pneumatic grippers, as the name proposes, works with compressed air. The gripper is connected to a compressed air supply network. When air pressure is applied on the pistons, the gripper closes. When the pressure is released the gripper opens. The only way to manage the force in the gripper is to manage the air pressure in the air intake (or valve).
 
-To further elaborate on this concept, imagine that the gripper is two pneumatic actuators placed in opposite directions. Referring to the figure below. When the robot program asks the gripper to close against the part, first the valve (colored in green) is moving right to let the air pressure enter into the left portion of the pneumatic actuator (colored in pink). As the pressure builds up in this section, the piston moves in the ''x'' direction. The piston will then apply a force according to the pressure on the piston (Force = Pressure * ![https://blog.robotiq.com/hs-fs/hub/13401/file-2483547305-jpg/pneumatic_schematic.jpg?t=1536069900938](https://blog.robotiq.com/hs-fs/hub/13401/file-2483547305-jpg/pneumatic_schematic.jpg?t=1536069900938)Surface). To keep a constant force on the part, the valve can be closed or remains open and must keep a constant air pressure on the piston. 
+To further elaborate on this concept, imagine that the gripper is two pneumatic actuators placed in opposite directions. Referring to the figure below. When the robot program asks the gripper to close against the part, first the valve (colored in green) is moving right to let the air pressure enter into the left portion of the pneumatic actuator (colored in pink). As the pressure builds up in this section, the piston moves in the ''x'' direction. The piston will then apply a force according to the pressure on the piston
+
+
+ (Force = Pressure * ![https://blog.robotiq.com/hs-fs/hub/13401/file-2483547305-jpg/pneumatic_schematic.jpg?t=1536069900938](https://blog.robotiq.com/hs-fs/hub/13401/file-2483547305-jpg/pneumatic_schematic.jpg?t=1536069900938)Surface).
+
+
+ To keep a constant force on the part, the valve can be closed or remains open and must keep a constant air pressure on the piston. 
 
  
 
@@ -180,10 +209,17 @@ As both actuators are attached to each individual finger in direct opposition to
 Notice that the working principle for a pneumatic gripper can be compared to a hydraulic gripper. In this case, the fluid is oil or water instead of air. Other types of pneumatic gripper exist on the market, check this past blog post for more information. 
 
 Electric Gripper
+
+
 Electric grippers are actuated by electric motors. A lot of different motors can be used in this type of gripper (servo, steppers, etc.). Most of the time, the principle is a 4-bar linkage that translates the motions of the motor rotation into linear motion.
+
+
 ![https://blog.robotiq.com/hs-fs/hub/13401/file-2484377049-jpg/gripper.jpg?t=1536069900938&width=395&name=gripper.jpg](https://blog.robotiq.com/hs-fs/hub/13401/file-2484377049-jpg/gripper.jpg?t=1536069900938&width=395&name=gripper.jpg)
 
+
+
 electric-robot-gripper
+
 There are different ways to synchronize the fingers. In some cases, a single screw will turn and a mechanism will go up and down as the fingers open and close. Other designs use gears (as shown in the figure) to make sure the two fingers open and close together. 
 
 The 4-bar linkage or parallelogram mechanism is quite complex to understand. But the baseline is that, since all the bars have a fixed length, opposite bars will always remain parallel. Most of the time, there is one actuated pivot and all others pivots are free to turn around their end. Most designs for electric grippers will have gear nubs that stop the finger motions. These nub stops will mark the longest stroke the gripper can reach.
@@ -207,34 +243,56 @@ Pneumatic Actuators
 Actuators that utilize compressed air are referred to as pneumatic actuators or pneumatic cylinders. Many types of pneumatic actuators exist that can produce either rotary or linear motion. These mechanisms primarily consist of a piston sealed within a cylinder and valves to control the flow of compressed air into the cylinder. Pneumatic cylinders can be single or double acting actuators. Single acting pneumatic actuators use compressed air to create motion in one direction. A spring serves to return the piston to its original position.
 
 Electric Actuators
+
 Electric actuators used to create linear or rotary motion are usually comprised of an electric motor and a control system which converts electrical energy into torque. These mechanisms can be used to create very precise movements. For example, the rotary motion of an electric motor can be used to create precise linear motion through the use of a screw and nut assembly within a fixed housing. The motor rotates a screw within the housing causing the nut to move linearly along the threads.
 
 Hydraulic Actuators
+
+
 ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgzLhgcWyzdfMdDeQ6zvX1i1LRYqzuGcirG2rIb_-zeylEQLho](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgzLhgcWyzdfMdDeQ6zvX1i1LRYqzuGcirG2rIb_-zeylEQLho)
+
+
 Hydraulic cylinders are based on the principle (and assumption) that fluids are incompressible, meaning that the volume of the fluid cannot be changed, regardless of how much pressure is applied to the fluid. These mechanisms usually consist of two pistons in separate cylinders where the hydraulic fluid can travel from one cylinder to the other. When a force is applied to one of the pistons, the force is transmitted through the fluid to the other piston.
 
-What Is An Actuator
+What Is An Actuator?
+
+
 Actuators are devices that convert some type of stored energy into motion. The stored energy is usually in the form of compressed air (pneumatic pressure), electrical potential, or liquid (hydraulic) pressure. It is typically stored within a sealed cylinder made in most cases from metal.
 
 Contact Us
 Different Types of Actuators
  Crowbar-1.jpg
 Pneumatic Actuators
+
+
 ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgorbKKnrwguHg_-_EOjxHgznDuuW-yRTJDwkFWqlETFuL5quq](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgorbKKnrwguHg_-_EOjxHgznDuuW-yRTJDwkFWqlETFuL5quq)
+
+
 Actuators that utilize compressed air are referred to as pneumatic actuators or pneumatic cylinders. Many types of pneumatic actuators exist that can produce either rotary or linear motion. These mechanisms primarily consist of a piston sealed within a cylinder and valves to control the flow of compressed air into the cylinder. Pneumatic cylinders can be single or double acting actuators. Single acting pneumatic actuators use compressed air to create motion in one direction. A spring serves to return the piston to its original position.
 
+
  Crowbar-1.jpg
-Electric Actuators
+
+
+Electric Actuators:
+
+
 Electric actuators used to create linear or rotary motion are usually comprised of an electric motor and a control system which converts electrical energy into torque. These mechanisms can be used to create very precise movements. For example, the rotary motion of an electric motor can be used to create precise linear motion through the use of a screw and nut assembly within a fixed housing. The motor rotates a screw within the housing causing the nut to move linearly along the threads.
 
  Crowbar-1.jpg
 
-Hydraulic Actuators
+
+Hydraulic Actuators:
+
 Hydraulic cylinders are based on the principle (and assumption) that fluids are incompressible, meaning that the volume of the fluid cannot be changed, regardless of how much pressure is applied to the fluid. These mechanisms usually consist of two pistons in separate cylinders where the hydraulic fluid can travel from one cylinder to the other. When a force is applied to one of the pistons, the force is transmitted through the fluid to the other piston.
 
 Actuator
 ---------
+
+
 ![https://upload.wikimedia.org/wikipedia/commons/9/9d/Aileron_actuator_hg.jpg](https://upload.wikimedia.org/wikipedia/commons/9/9d/Aileron_actuator_hg.jpg)
+
+
 Every motor requires controls,
 and the motor of an electric
 valve actuator is no different. The
@@ -268,8 +326,13 @@ means to reverse the direction of
 the motor.
 
 
-E L E C T R I C A C T U A T O R C O N T R O L
+E L E C T R I C   A C T U A T O R    C O N T R O L
+
+
+
 ![http://www.total-valve.com/images/Content/Electro-Hydraulic%20Quarter%20Turn-crop.jpg](http://www.total-valve.com/images/Content/Electro-Hydraulic%20Quarter%20Turn-crop.jpg)
+
+
 —In this motor control logic block diagram,the power circuit is shown with blue lines and the control circuit with green lines.
 Three Phase
 Power
@@ -312,7 +375,8 @@ Direction
 Starter
 Contacts
 Motor
-Figure 2—Local controls: open-stop-close
+
+Local controls: open-stop-close
 pushbuttons; open-fault-close indicating
 lights;local-off-remote selector switch
 © 2009 Valve Manufacturers Association. Reprinted with permission.
@@ -512,12 +576,17 @@ plant-wide network.
 
 3.IR Sensors :
 ----------
+
+
 Infrared IR Sensor Circuit Diagram and Working Principle
 by Tarun Agarwal at
 ELECTRONICSSENSORS
 20 COMMENTS
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. Usually in the infrared spectrum, all the objects radiate some form of thermal radiations. These types of radiations are  invisible to our eyes, that can be detected by an infrared sensor.The emitter is simply an IR LED (Light Emitting Diode) and the detector is simply an IR photodiode which is sensitive to IR light of the same wavelength as that emitted by the IR LED. When IR light falls on the photodiode, The resistances and these output voltages, change in proportion to the magnitude of the IR light received.
+
+
 ![https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-300x245.jpg](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-300x245.jpg)
+
 
 IR Sensor Circuit Diagram and Working Principle
 An infrared  sensor circuit is one of the basic and popular sensor module in an electronic device. This sensor is analogous to human’s visionary senses, which can be used to detect obstacles and it is one of the common applications in real time.This circuit comprises of the following components
@@ -533,6 +602,8 @@ In this project, the transmitter section includes an IR sensor, which transmits 
 When the IR receiver does not receive a signal, the potential at the inverting input goes higher than that non-inverting input of the comparator IC (LM339). Thus the output of the comparator goes low, but the LED does not glow. When the IR receiver module receives signal to the potential at the inverting input goes low. Thus the output of the comparator (LM 339) goes high and the LED starts glowing. Resistor R1 (100 ), R2 (10k ) and R3 (330) are used to ensure that minimum 10 mA current passes through the IR LED Devices like Photodiode and normal LEDs respectively. Resistor VR2 (preset=5k ) is used to adjust the output terminals. Resistor VR1 (preset=10k ) is used to set the sensitivity of the circuit Diagram. Read more about IR sensors.
 
 Different Types of IR Sensors and Their Applications
+
+
 IR sensors are classified into different types depending on the applications. Some of the typical applications of different types of sensors are
 
 The speed sensor is used for synchronizing the speed of multiple motors. The temperature sensor is used for industrial temperature control. PIR sensor is used for automatic door opening system and  Ultrasonic sensor are used for distance measurement.
@@ -543,6 +614,8 @@ IR sensors are used in various Sensor based projects and also in various electro
 
  
 Radiation Thermometers
+
+
 IR sensors are used in radiation thermometers to measure the temperature depend upon the temperature and the material of the object and these thermometers have some of the following features
 
 Measurement without direct contact with the object
@@ -552,10 +625,15 @@ Flame Monitors
 These types of devices are used for detecting the light emitted from the flames and to monitor how the flames are burning. The Light emitted from flames extend from UV to IR region types. PbS, PbSe, Two-color detector, pyro electric detector are some of the commonly employed detector used in flame monitors.
 
 Moisture Analyzers
+
+
 Moisture analyzers use wavelengths which are absorbed by the moisture in the IR region. Objects are irradiated with light having these wavelengths(1.1 µm, 1.4 µm, 1.9 µm, and 2.7µm) and also with reference wavelengths. The Lights reflected from the objects depend upon the moisture content and is detected by analyzer to measure moisture (ratio of reflected light at these wavelengths to the reflected light at reference wavelength). In GaAs PIN photodiodes, Pbs photoconductive detectors are employed in moisture analyzer circuits.
 
 Gas Analyzers
+
 ![https://www.elprocus.com/wp-content/uploads/2015/01/gas-analizer.jpg](https://www.elprocus.com/wp-content/uploads/2015/01/gas-analizer.jpg)
+
+
 IR sensors are used in gas analyzers which use absorption characteristics of gases in the IR region. Two types of methods are used to measure the density of gas such as dispersive and non dispersive.
 
 Gas Analizer
@@ -567,15 +645,19 @@ Non dispersive: It is most commonly used method and it uses absorption character
 This type of configuration is commonly referred to as non dispersive infrared (NDIR) technology. This type of analyzer is used for carbonated drinks, whereas non dispersive analyzer is used in most of the commercial IR instruments, for an automobile exhaust gas fuel leakages.
 
 IR Imaging Devices
+
 IR image device is one of the major applications of IR waves, primarily by virtue of its property that is not visible. It is used for thermal imagers, night vision devices, etc.
+
+
 ![https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-devices.jpg](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-devices.jpg)
-IR Imaging Devices
+
+
 IR Imaging Devices
 For examples Water, rocks, soil, vegetation, an atmosphere, and human tissue all features emit IR radiation. The Thermal infrared detectors measure these radiations in IR range and map the spatial temperature distributions of the object/area on an image. Thermal imagers usually composed of a Sb (indium antimonite), Gd Hg (mercury-doped germanium), Hg Cd Te (mercury-cadmium-telluride) sensors.
 
 An electronic detector is cooled to low temperatures using liquid helium or liquid nitrogen’s.  Then the Cooling the detectors ensures that the radiant energy (photons) recorded by the detectors comes from the terrain and not from the ambient temperature of objects within the scanner itself an IR imaging electronic devices.
 
-Thus, this is all about IR sensor circuit with working and applications. These sensors are used in many sensor based electronics projects. We believe that, you might have got a better understanding of this IR sensor and its working principle.Furthermore, any doubts regarding this article or projects please give your feedback by commenting in the comment section below.Here is a question for you, can the infrared thermometer operate in complete darkness?
+Thus, this is all about IR sensor circuit with working and applications. These sensors are used in many sensor based electronics projects. We believe that, you might have got a better understanding of this IR sensor and its working principle.Furthermore, any doubts regarding this article or projects please give your feedback by commenting in the comment section below.
 
  4. Ultrasonic Sensor - Working
 ---------------------
@@ -614,6 +696,9 @@ Depth of certain places like wells, pits etc can be measured since the waves can
 5.Rack and pinion
 -------------------
 Rack and pinion gears are used to convert rotation into linear motion. The flat, toothed part is the rack and the gear is the pinion. A piston coaxial to the rack provides hydraulic assistance force, and an open centered rotary valve controls the assist level. A rack and pinion gears system is composed of two gears. The normal round gear is the pinion gear and the straight or flat gear is the rack. The rack has teeth cut into it and they mesh with the teeth of the pinion gear.
+
+
+
 ![https://www.globalspec.com/ImageRepository/LearnMore/201510/Rack_and_pinion_animationc8779df226454e7eab96ca2c1d198c99.gif](https://www.globalspec.com/ImageRepository/LearnMore/201510/Rack_and_pinion_animationc8779df226454e7eab96ca2c1d198c99.gif)
  
 
@@ -628,14 +713,20 @@ A ring and pinion gear is the differential's critical point of power transfer. A
  
 
 Product Selection
+
 The Engineering360 SpecSearch database allows industrial buyers to select rack and pinion gears by gear type, configuration, and performance specifications.
 
  
 
 Gear Types
+
 Rack and pinion gears are available in three variations:
 
+
+
  ![https://www.globalspec.com/ImageRepository/LearnMore/201510/155675d7e5c7b1458b85b1c5c8d0f3c4f0.png](https://www.globalspec.com/ImageRepository/LearnMore/201510/155675d7e5c7b1458b85b1c5c8d0f3c4f0.png)
+
+
 
 Straight teeth have the tooth axis parallel to the axis of rotation. Straight teeth that run parallel to the axis of the gear. Load movement or transfer is manual or walk-behind.
  
@@ -649,7 +740,11 @@ Straight Tooth. Image Credit: mechanicalmania.blogspot.com
 
 Helical teeth gears provide continuous engagement along the tooth length and are often quieter and more efficient than straight tooth gears. Helical tooth gears resemble spur gears in the plane of rotation, but include teeth that are twisted along a helical path in the axial direction.
 
+
+
 ![https://www.globalspec.com/ImageRepository/LearnMore/201510/atlanta_gearrackse01e648c926f4317b86ae6cb14bbb3d8.png](https://www.globalspec.com/ImageRepository/LearnMore/201510/atlanta_gearrackse01e648c926f4317b86ae6cb14bbb3d8.png)
+
+
 
 Helical Tooth. Image Credit: i-automation.com
 
@@ -661,7 +756,11 @@ Roller pinion drives use bearing supported rollers that mesh with the teeth of t
 
 Roller Pinion. Image Credit: engineeringenuity.blogspot.com
 
+
+
  ![https://www.globalspec.com/ImageRepository/LearnMore/201510/roller-pinionc3aa1675f1894223a564c27e504b27ec.gif](https://www.globalspec.com/ImageRepository/LearnMore/201510/roller-pinionc3aa1675f1894223a564c27e504b27ec.gif)
+
+
 
 Quality
 Rack and pinion gears variations are available in different qualities,
@@ -709,27 +808,38 @@ Spur gears are the simplest type of gear. Transmitting power between parallel ax
 Worms and Worm Gears
 Worms and worm gears are gear sets that offer high gear reduction and torque multiplication with a small footprint. A worm drive is a cylindrical gear with a shallow spiral thread that engages the worm gear in a non-intersecting, perpendicular axes configuration.
 
+
 6.Belt Pulley
 ------------
 Step 1: What Are Pulleys?
+
+
+
 ![https://cdn.instructables.com/F06/BU5S/ID0PTNHV/F06BU5SID0PTNHV.LARGE.jpg?auto=webp&width=598](https://cdn.instructables.com/F06/BU5S/ID0PTNHV/F06BU5SID0PTNHV.LARGE.jpg?auto=webp&width=598)
- Picture of What Are Pulleys?
- Picture of What Are Pulleys?
+
+
+ 
 The pulley is one of the six simple machines. Basically, all that a pulley is is a wheel spinning around an axle to aid the motion of a belt. The sprockets on a bike, for example, are a type of pulley, because when they spin, they drive other sprockets on the bike, that in turn rotate the rear wheel. So to make a basic pulley, all you need to do is loop a rope over some sort of wheel and axle.
 
 Two pulleys can be used to create a simple belt and pulley system, in which a belt is looped between the two pulleys. One pulley is the "driving pulley", and as it spins, it transmits power through the belt either via friction or teeth, thus spinning a "driven pulley". I'll be showing how you can use pulleys to make some pretty insteresting mechanisms later on.
 
 Step 2: Why Use Pulleys?
+
+
 ![https://cdn.instructables.com/FFA/TCT0/ICX7V6P6/FFATCT0ICX7V6P6.LARGE.jpg?auto=webp&width=982](https://cdn.instructables.com/FFA/TCT0/ICX7V6P6/FFATCT0ICX7V6P6.LARGE.jpg?auto=webp&width=982)
- Picture of Why Use Pulleys?
- Picture of Why Use Pulleys?
- Picture of Why Use Pulleys?
+ 
+ 
+
 Pulleys are probably most commonly used for lifting heavy loads and transmitting power across axes. Elevators, cranes, and boats all use pulleys because a pulley changes the direction of the applied force on the belt. Because the rope or belt is looped around the circumference of the pulley, the force of the object on one end of the rope can loop around the pulley to the other end. Certain types of pulley systems, like the block and tackle (to be explained later), can actually lessen the applied force needed to lift an object via a system of moving pulleys and lines, which can be very useful in high-load situations.
 
 Pulleys are also one of a few different methods of transmitting rotation from one axis to another. Belts and pulleys can be used to transmit power over larger distances and in constricted spaces, which is one advantage they have over gears. Because most pulleys are driven by the friction between the pulley and the belt, if a part of a mechanism jams, then the motor
 
 Step 3: Calculating Speed Ratios for Pulleys
+
+
 ![https://cdn.instructables.com/FQ4/UE7G/ICX7VE23/FQ4UE7GICX7VE23.LARGE.jpg?auto=webp&width=466](https://cdn.instructables.com/FQ4/UE7G/ICX7VE23/FQ4UE7GICX7VE23.LARGE.jpg?auto=webp&width=466)
+
+
  Picture of Calculating Speed Ratios for Pulleys
 The Speed Ratio is the ratio of angular velocity of the input pulley of a system to the angular velocity of the output pulley. If you've calculated gear ratios, it is almost exactly the same! This is all based on a pulley's reference diameter, as defined below:
 
@@ -738,10 +848,12 @@ Reference/Pitch Diameter: The working diameter of the pulley, where the belt or 
 The speed ratio is equivalent to the reference diameter of the output pulley over the reference diameter of the input pulley in a two pulley system. Calculating the speed ratio of a more complicated pulley system is fairly simple as long as you take it step by step. With multiple pulleys, the ratio for each segment of the mechanism has to be calculated to determine the overall ratio. In the image above, the lower, driving pulley has a reference diameter of 20 mm and the upper pulley has a radius of 40 mm, making the ratio 2:1. It takes 2 rotations of the lower wheel to rotate the upper wheel once. The speed ratio also tells us something about the torque of the system, as the ratio of the output torque over the input torque is equal to the speed ratio. The upper wheel thus exerts twice the torque, but half the speed.
 
 Step 4: Types of Pulleys
+
+
 ![https://cdn.instructables.com/FH4/YW5V/ICX7VF1G/FH4YW5VICX7VF1G.LARGE.jpg?auto=webp&width=800](https://cdn.instructables.com/FH4/YW5V/ICX7VF1G/FH4YW5VICX7VF1G.LARGE.jpg?auto=webp&width=800)
- Picture of Types of Pulleys
- Picture of Types of Pulleys
- Picture of Types of Pulleys 2 More Images
+
+
+ 
 There are a few different types of pulleys that I'll explain, which apply to multiple types of pulley systems. These the naming conventions for the basic types of pulleys. In future steps you'll see how some of them can be applied to improve mechanisms.
 
 Driving Pulley: The "input" pulley of a two-pulley system. This is the pulley whose shaft is being driven by something, like a motor, crank, or possibly by another pulley if in a larger system. This pulley is what is controlling the motion of the belt.
@@ -761,12 +873,14 @@ Drum: Common pulleys have a single groove for belts,chains, or cable. Drums are 
 Sprocket: A sprocket is used to drive chain systems. It has teeth around its diameter to catch the links in the chain and drive it forward.
 
 Step 5: Belt Drives
+
+
 ![https://cdn.instructables.com/F34/6IGV/ICX7VCRQ/F346IGVICX7VCRQ.LARGE.jpg?auto=webp&width=900](https://cdn.instructables.com/F34/6IGV/ICX7VCRQ/F346IGVICX7VCRQ.LARGE.jpg?auto=webp&width=900)
- Picture of Belt Drives
- Picture of Belt Drives
- Picture of Belt Drives
- Picture of Belt Drives
-A belt and pulley system is one of the simplest types of pulley systems. As I described before, it contains two pulleys, one driving the belt and one driven by a belt. Belt drives can take many different forms; in tank treads, band saws, and sewing machines. Below are the four most common types of belts.
+
+
+
+ 
+ A belt and pulley system is one of the simplest types of pulley systems. As I described before, it contains two pulleys, one driving the belt and one driven by a belt. Belt drives can take many different forms; in tank treads, band saws, and sewing machines. Below are the four most common types of belts.
 
 Round Belt: Round belts have a round cross sectional profile. They are used for lighter loads and are usually made of rubber. All "sides" of the profile of the belt are the same, so you can make some fancy pulley systems that interface with different sides of the belt to transmit motion in interesting ways.
 
@@ -779,9 +893,12 @@ V-Belt: V-belts are the most common type of belt. They have a "V" or trapezoidal
 Other types of belts are specific to certain situations but branch off from these four belt types. The blade on a band saw, for example, is a type of flat belt, while tank treads are a type of timing belt.
 
 Step 6: Chain Drives
+
+
 ![https://cdn.instructables.com/FJY/AJD4/ICX7WCQJ/FJYAJD4ICX7WCQJ.LARGE.jpg?auto=webp&width=831&crop=3:2](https://cdn.instructables.com/FJY/AJD4/ICX7WCQJ/FJYAJD4ICX7WCQJ.LARGE.jpg?auto=webp&width=831&crop=3:2)
- Picture of Chain Drives
- Picture of Chain Drives
+
+
+ 
 Although we often refer to the sprockets on a bike as gears, chains mechanisms, like the ones on your bike, are actually pulley systems. The sprockets are just toothed pulleys, and each tooth catches in the link of a chain to pull the chain along. Here are some of the important things to know about chains:
 
 Link: A single unit of chain, consisting of a pin going through two symmetrical plates with one hole for the link's pin and one to cover the pin on the next chain link.
@@ -799,29 +916,42 @@ Reference/Pitch Diameter: The working diameter of the sprocket. This is what you
 Chains, unlike belts, cannot slip because the teeth mesh with the links in the chain. As a result, they are great for high torque situations, which is why chains are used for things like bikes, motorcycles, and heavy machinery.
 
 Step 7: Cable Drives
+
+
 ![https://cdn.instructables.com/FHT/AU93/ID4CULW1/FHTAU93ID4CULW1.LARGE.jpg?auto=webp&width=831](https://cdn.instructables.com/FHT/AU93/ID4CULW1/FHTAU93ID4CULW1.LARGE.jpg?auto=webp&width=831)
- Picture of Cable Drives
- Picture of Cable Drives
+
+
+ 
 A cable drive is a bit different than a belt or chain drive because the cable doesn't have to be a continuous loop. The cable can be fixed at one end and free or attached to something else at the other. A fishing line is a great simple example of a cable system. The line is wrapped around a drum, and by spinning the pulley one way, you can let out the line, and spinning the pulley the other way, you can reel it in. Other things that use cable drive systems include cranes and some weightlifting machines.
 
 Cable drives can be beneficial over belt or chain systems because they don't need a continuous loop to operate, and the cable can be attached to things other than more pulleys. For example, a crane uses cable to pull in and let out the hook block it uses to lift loads. While belts and chain are usually the best for continuous rotational motion of two pulleys, cable drives can be useful because they can be used to manipulate the motion of mechanisms with smaller, slower movements, and these rotational motions can be easily translated to linear movements.
 
 Step 8: Pulley Mechanisms
+
+
 ![https://cdn.instructables.com/FH3/OY2X/ICX7V2PG/FH3OY2XICX7V2PG.LARGE.jpg?auto=webp&width=600](https://cdn.instructables.com/FH3/OY2X/ICX7V2PG/FH3OY2XICX7V2PG.LARGE.jpg?auto=webp&width=600)
- Picture of Pulley Mechanisms
- Picture of Pulley Mechanisms
+
+
+ 
 There are lots and lots of different types of pulley mechanisms out there, and this Instructable definitely doesn't cover all of them. However, I hope this will give you a basic idea of some of the ways that you can use pulleys to improve your mechanical design techniques. I'll be starting with some of the simplest mechanisms and design techniques and I'll introduce some more complicated mechanisms, but not all of them. If you're really interested in learning more, I would suggest you check out this book, 507 Mechanical Movements, as it comes with a lot of really neat mechanisms!
 
 Step 9: Simple Pulley
+
+
+
 ![https://cdn.instructables.com/FKA/7EQ3/ICX7VC9J/FKA7EQ3ICX7VC9J.LARGE.jpg?auto=webp&width=467](https://cdn.instructables.com/FKA/7EQ3/ICX7VC9J/FKA7EQ3ICX7VC9J.LARGE.jpg?auto=webp&width=467)
- Picture of Simple Pulley
- Picture of Simple Pulley
+
+
+ 
 As I mentioned previously, the simple pulley is a wheel and axle with a rope or belt looped around it. As the rope is tugged, the pulley turns. The force on the rope travels around the pulley to the other end of the rope, so the pulley changes the direction of the force. If you were to attach a weight to one side of a rope, loop it around a pulley, and pull down on the other side of the pulley, the weight would lift up! It's very simple. The direction of the force of your tug is changed from down to up.
 
 Step 10: Block and Tackle
+
+
 ![https://cdn.instructables.com/FGK/E4I2/ID4CUH8X/FGKE4I2ID4CUH8X.LARGE.jpg?auto=webp&width=467](https://cdn.instructables.com/FGK/E4I2/ID4CUH8X/FGKE4I2ID4CUH8X.LARGE.jpg?auto=webp&width=467)
- Picture of Block and Tackle
- Picture of Block and Tackle
+
+
+
 A block and tackle is a cable system primarily found on cranes and boats that involves two pulleys and a cable or rope. The mechanism consists of one fixed pulley and one movable, usually hanging, pulley. A single rope is fixed to on or near the carriage of the fixed pulley, loops down and around the movable pulley, then back up and around the fixed pulley. A hook is attached to the underside of the movable pulley, and by tugging on the rope, the hook will lift or lower.
 
 The beautiful thing about the block and tackle is that it decreases the force required to lift an object. As shown in the image above, the force of the object pulling down is split between the side of the rope with the fixed end and the free end. Thus when you pull on the free end, you only need to exert half the force that you would have had to exert with just a single pulley. The downside of the standard block and tackle is that the weight will only rise half as far as the distance you pull the rope, because the change in distance is split between the rope segment on the fixed end and the free end.
@@ -829,9 +959,12 @@ The beautiful thing about the block and tackle is that it decreases the force re
 Block and tackle mechanisms can be stacked to incorporate multiple pulleys, which even further decreases the applied load required to lift a weight. Cable mechanisms in cranes frequently use this system to lift very heavy loads.
 
 Step 11: Belt and Pulley
+
+
 ![https://cdn.instructables.com/F6W/FV5F/ICX7UZYN/F6WFV5FICX7UZYN.LARGE.jpg?auto=webp&width=831](https://cdn.instructables.com/F6W/FV5F/ICX7UZYN/F6WFV5FICX7UZYN.LARGE.jpg?auto=webp&width=831)
- Picture of Belt and Pulley
- Picture of Belt and Pulley
+
+
+ 
 As I mentioned before, the belt and pulley system is a very simple one, composed of two pulleys and a belt connecting them. You can use a belt and pulley to trasmit rotation from one axis to another by simply spinning one of the shafts connected to a pulley.
 
 A belt and pulley system can transmit rotation and power to other axes over long distances and tight spaces. To do this with something like a gear mechanism, you either need a lot of gears, or very large gears, and that can ramp up the cost of a product pretty quickly. Another advantage of a belt and pulley system over a gear system is that the direction of rotation is conserved on a standard belt and pulley drive (although it can be altered). If the drive pulley spins a certain direction, the driven pulley will too. This is a big difference from gear mechanisms, in which two adjacent gears will turn in opposite directions.
@@ -839,15 +972,21 @@ A belt and pulley system can transmit rotation and power to other axes over long
 Most pulley systems are friction based, which means that if the one side of a belt and pulley system jams,the belt can slip against the pulley if it needs to. Although this may sound bad, it is actually beneficial because it prevents the system from stalling out the motor by taking on too much torque. Band saws are a great example of this. The blade of the band saw is a large loop that acts as the belt, and two large pulleys turn the band saw to make it cut. If the blade were to catch badly on something, the saw would simply jam while the motor would keep turning the drive pulley.
 
 Step 12: Winches
+
+
 ![https://cdn.instructables.com/FTJ/44CM/ICX7V2UQ/FTJ44CMICX7V2UQ.LARGE.jpg?auto=webp&width=600](https://cdn.instructables.com/FTJ/44CM/ICX7V2UQ/FTJ44CMICX7V2UQ.LARGE.jpg?auto=webp&width=600)
- Picture of Winches
- Picture of Winches
+ 
+
+
 Winches are mechanisms that allow you to wind up or unwind cable. They provide the basis for many large cable drive systems, because they consist of a large drum that can spool up the cable and can be used to collect slack. Many winches come with a ratcheting system that stops the drum from spinning if the cable is tugged on, which can be very useful in heavy lifting machines like cranes. A simple example of a winch is a fishing rod. When you cast out a rod, the ratchet is released and the line can extend freely. Once the ratchet is locked in place, any tug on the line will not turn the drum, but you can reel the line in to shorten it. A winch is a very simple, yet powerful cable drive mechanism.
 
 Step 13: Switching Rotational Direction
+
+
 ![https://cdn.instructables.com/FT6/RAWG/ICX7UWDJ/FT6RAWGICX7UWDJ.LARGE.jpg?auto=webp&width=595](https://cdn.instructables.com/FT6/RAWG/ICX7UWDJ/FT6RAWGICX7UWDJ.LARGE.jpg?auto=webp&width=595)
- Picture of Switching Rotational Direction
- Picture of Switching Rotational Direction
+
+
+ 
 While most simple pulley systems usually just spin in one direction, you may need to reverse the direction of spin on one of your axes. These methods cannot be applied to all types of pulley systems as they depend on the flexibility and type of belt. Here are two of the most common ways to invert rotation:
 
 Cross Belt Drive: The simplest method to invert rotation is by "flipping" one side of your belt so that the belt loop creates a figure 8. This is commonly seen in cable drive mechanisms. However, this technique cannot be applied to chain or belts with specific profiles, like V-belts or timing belts, because chains are not flexible enough, and the pulley would interface with the outside face of the belt. This technique may be tricky if the pulleys are close together.
@@ -855,9 +994,12 @@ Cross Belt Drive: The simplest method to invert rotation is by "flipping" one si
 Outside Pulley: A method common to chain driven mechanisms involves placing an idler sprocket on the outside of the chain loop. This can be done with belts too, except the pulley will be interfacing with the outside of the belt if this were to happen.
 
 Step 14: Variable Speed Mechanisms
+
+
 ![https://cdn.instructables.com/FYH/WJ49/ICX7V32B/FYHWJ49ICX7V32B.LARGE.jpg?auto=webp&width=600](https://cdn.instructables.com/FYH/WJ49/ICX7V32B/FYHWJ49ICX7V32B.LARGE.jpg?auto=webp&width=600)
- Picture of Variable Speed Mechanisms
- Picture of Variable Speed Mechanisms
+
+
+ 
 One of the great things about pulley systems is that they can be very modular, and you can make very simple mechanisms to create variable speeds and torques in a system. Here are a few different ways you can do this:
 
 Speed Pulleys: This is pretty common in drill presses and lathes. By stacking pulleys of different diameters on top of one another, you can create different speed options just by sliding the belt onto a different set of pulleys. Each set of pulleys is paired such that the belt length and the distance between the pulleys' pivots stay the same while the speed ratio changes. This is similar to how a bike chain mechanism works, except on a bike a tensioner (which I'll talk about soon) compensates for the slack on the chain.
@@ -865,9 +1007,12 @@ Speed Pulleys: This is pretty common in drill presses and lathes. By stacking pu
 Cone Pulleys: Cone shaped pulleys can be used to manipulate the speed as well. This system gives the user much more fine control over the speed ratio of the system, and is commonly used on milling machines and some other rotary tools. While stacking the pulleys allows for set ratios that need to be changed while the machine is stopped, with conical pulleys the belt can and should be moved while the mechanism is running, as the belt makes use of the spinning pulleys to slide up or down the pulleys. Cone pulleys usually work best with flat or round belts.
 
 Step 15: Tensioning
+
+
 ![https://cdn.instructables.com/FTA/WF1L/ICX7VC7R/FTAWF1LICX7VC7R.LARGE.jpg?auto=webp&width=369](https://cdn.instructables.com/FTA/WF1L/ICX7VC7R/FTAWF1LICX7VC7R.LARGE.jpg?auto=webp&width=369)
- Picture of Tensioning
- Picture of Tensioning
+
+
+ 
 Tensioning pulleys is a pretty important aspect of pulley design. Most belts, including chain, may not be a perfect fit on the system you design, and may stretch a little after repeated use. This is when tensioners come into play. Tensioners are usually idler pulleys or sprockets whose position can be adjusted. They can either be found on the outside of the belt pushing inward, or on the inside of the belt pushing out. Belts can be tensioned in one of two ways:
 
 Manual Tensioning: The tensioning pulley is attached to some sort of locking slide system so that a user can push the pulley tighter against the belt to maintain tension.
@@ -877,9 +1022,13 @@ Self Adjusting Tensioning: The tensioning pulley is attached to some sort of spr
 Note: You may not need or want to tension your belts all the time.If your mechanism isn't going to spin at very high speeds, the pulleys are not very far apart, or your belt is elastic and thus self tensioning, you may not need to use a tensioning system on your mechanism. However, it's never a bad idea.
 
 Step 16: Transferring Motion to Non-Parallel Axes
+
+
 ![https://cdn.instructables.com/FEM/L7TR/ICX7UXML/FEML7TRICX7UXML.LARGE.jpg?auto=webp&width=830](https://cdn.instructables.com/FEM/L7TR/ICX7UXML/FEML7TRICX7UXML.LARGE.jpg?auto=webp&width=830)
- Picture of Transferring Motion to Non-Parallel Axes
- Picture of Transferring Motion to Non-Parallel Axes
+
+
+
+
 Using some of the ideas from the mechanisms used to invert the rotation of the pulleys, we can transmit rotation from one axis to a perpendicular axis. Like the rotational inversion mechanisms, chain cannot be used on either of these mechanisms because chain isn't flexible in the sideways direction.
 
 To An Axis on the Same Plane: If you want to use a pulley system to transmit rotation from a driving axis to another axis on the same plane, you'll need to feed the belt around two idler pulleys and onto the pulley you want to drive. The idler pulleys basically allow the belt to "bend" at a given angle to get to the driven pulley on the other side. This system can work with most belts and cable, although it will not work with timing belt pulleys because they aren't very thick, and the idlers contact the side of the belt.
@@ -887,15 +1036,20 @@ To An Axis on the Same Plane: If you want to use a pulley system to transmit rot
 To An Axis on a different plane: To transmit rotation to an axis on a different plane, all you have to do is twist the belt! This requires wider pulleys, to give the belt space to wrap around, as the belt may come and leave contact with the pulley at an angle. This means that timing belts are unsuitable for use on this type of mechanism, because they require meshing with the teeth on timing belt pulleys.
 
 Step 17: Make Something With Pulleys
+
+
 ![https://cdn.instructables.com/FI0/ZRJS/ID99D9BW/FI0ZRJSID99D9BW.LARGE.jpg?auto=webp&width=635](https://cdn.instructables.com/FI0/ZRJS/ID99D9BW/FI0ZRJSID99D9BW.LARGE.jpg?auto=webp&width=635)
- Picture of Make Something With Pulleys!
- Picture of Make Something With Pulleys!
+
+
+
 Now its your turn to make something cool with pulleys! I made this simple 3D printed PulleyBot to go along with this Instructable, but there are many other directions to go in from here. Use what you've learned and don't forget to share it!
 
 7. Servo mechanisms
 -----------------
  
 What is a servo mechanism?
+
+
 ![http://www.skillbank.co.uk/arduino/images/servo1.gif](http://www.skillbank.co.uk/arduino/images/servo1.gif)
 servomechanismA servo mechanism consists of a motor, motor control system, a sensor, and a user input called the "SET POINT". The set point may be a motor speed, or the position of a driven component such as a rudder. All servo mechanisms have these basic parts.
 
@@ -908,7 +1062,11 @@ What makes a servo system different is what happens if there is a problem. As th
  
 
 Parts of a servo mechanism
+
+
 ![http://www.skillbank.co.uk/arduino/images/servofig.gif](http://www.skillbank.co.uk/arduino/images/servofig.gif)
+
+
 Here you can see a typical servo system. The motor is coupled through a drive chain (shaft, gearbox,etc) to the load. Electric motors provide high speed at low torque, so its usually necessary to couple the output through a gearbox, to increase the troque and reduce the speed. Position and/or speed (velocity) sensors "feed back" information to the control system. This is compared with the desired "set point" established by the control input.
 
 The usual way of providing velocity feedback is with a "tachogenerator" - this produces a voltage that is proportional to the speed at which it is driven.
@@ -918,7 +1076,11 @@ The position sensor will often be an optical or magnetic sensor. These are robus
 More about these sensors later.
 
 Example of servo mechanism: anti-lock braking system
+
+
 ![http://www.skillbank.co.uk/arduino/images/ABS.gif](http://www.skillbank.co.uk/arduino/images/ABS.gif)
+
+
 absThe anti-lock braking system found on modern cars is an example of a servosystem. Here we will just focus on the sensor and actuator for this system.
 
 A hydraulic system drives the brake shoes to slow down the wheel. The speed of rotation is monitored by a magnetic "Hall Effect" sensor, placed very close to a toothed wheel that is attached to the hub.
@@ -928,7 +1090,9 @@ In normal use when braking the wheel slows down progressively. Whenit loses adhe
 This use of a hall sensor is very common, especially on automobiles and other "dirty" environments where optical sensors would fail.
 
 Servo control
+
 ![http://www.skillbank.co.uk/arduino/images/servocontroller.gif](http://www.skillbank.co.uk/arduino/images/servocontroller.gif)
+
 We have seen that a servo system comprises a motor or "actuator", one or more sensors giving information about the result, and a control system that uses this "feedback" to ensure the desired result is achieved. Lets look now at the control system. This consists of an amplifier, to drive the motor; and a "summer" that adds together the input signal and the feedback signal. The + sign shows a positive input to the summer, and the - a negative input. The output from the summer is (+ input) + (- sensor signal).
 
 
@@ -941,7 +1105,9 @@ The output from the summer is (+5.00) + (-5.00) = 0
 The load speed is correct so the drive to the motor is cut off. When the load speed falls (due to friction etc) the snsor signal falls to 4.99. The output from the summer is now (+5.00) + (-4.99) = +0.01 and a little power is sent to the motor. If the speed continues to fall the drive is increased until a speed NEAR the desired speed is reached.
 
 The graph and table below show the behaviour of a simple servo system with a speed sensor (tachogenerator) providing a feedback signal.
+
 ![http://www.skillbank.co.uk/arduino/images/servosignals.gif](http://www.skillbank.co.uk/arduino/images/servosignals.gif)
+
 
 signals in servo system
 time	demand (blue line)	result (green line)
@@ -975,7 +1141,11 @@ I = 0.5 m r^2. so a 10kg chuck of 0.2m dia has I = 0.05
 E = 0.5 * 0.05 * 42^2 = 44.1 Joules. To get this up to speed in 10 seconds uses 5 watts. In 1 second - 50 Watts!
 Sensors
 1: Speed
+
+
 ![http://www.skillbank.co.uk/arduino/images/optical-encoder-ring.png](http://www.skillbank.co.uk/arduino/images/optical-encoder-ring.png)
+
+
 Perhaps the easiest way to sense rotational speed is with a tachogenerator. The output voltage of a permanent magnet type generator is proportional to the shaft speed. Tachogeneratos are characterised to give an exact value eg 5V / 1000 rpm. This means at 2,200 rpm the output voltage will be 5v * 2200 / 100 = 11.0V
 
 optoencoder"Incremental optical encoders" shown here use a metal disc with holes, or a glass disc with clear and opaque sections to interrupt a light beam . A photosensor produces a train of pulses. This can be fed to a "frequency to voltage convertor" to produce a voltage dependent on shaft speed.
@@ -983,7 +1153,11 @@ optoencoder"Incremental optical encoders" shown here use a metal disc with holes
 The same technique can be used as described above with a toothed steel wheel and magnetic sensor. Deending upon the demands of the application, a variable reluctance, inductive proximity, or hall effect sensor may be chosen.
 
 2: position
+
+
 ![http://www.skillbank.co.uk/arduino/images/optogray.gif](http://www.skillbank.co.uk/arduino/images/optogray.gif)
+
+
 Optical encoders can also be used to measure the position of a slide or shaft to extremely high accuracy. Here a series of photodiodes is placed in a line along the axis, and the code read out defines the shaft position. These sensors are called "absolute optical encoders".
 
 Different codes are used depending on the application. The disk on the left is binary coded, with 8 bands, offering a resolution of 360/256 = 1.4 degrees; while the disk on the right uses "Gray code"with 10 bands giving a resolution of 360/1024 = 0.35 degrees.
@@ -997,12 +1171,17 @@ Using laser interferometry it is possible to achieve accuracies down to 10nm.
 8. Arduino
 -----------
 What Is Arduino?
+
 Arduino is an open source programmable circuit board that can be integrated into a wide variety of makerspace projects both simple and complex.  This board contains a microcontroller which is able to be programmed to sense and control objects in the physical world.   By responding to sensors and inputs, the Arduino is able to interact with a large array of outputs such as LEDs, motors and displays.  Because of it’s flexibility and low cost, Arduino has become a very popular choice for makers and makerspaces looking to create interactive hardware projects.
 
 Arduino was introduced back in 2005 in Italy by Massimo Banzi as a way for non-engineers to have access to a low cost, simple tool for creating hardware projects.  Since the board is open-source, it is released under a Creative Commons license which allows anyone to produce their own board.  If you search the web, you will find there are hundreds of Arduino compatible clones and variations available but the only official boards have Arduino in it’s name.
 
 In the next section, we’re going to discuss a few of the Arduino boards available and how they differ from each other.
+
+
 ![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-front-and-back.jpg?resize=800%2C486&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-front-and-back.jpg?resize=800%2C486&ssl=1)
+
+
 
 arduino uno board front and back
 
@@ -1014,7 +1193,11 @@ Below are a few examples of the different types of Arduino boards out there.  Th
 arduino-boards-comparison
 Image credit – Sparkfun.com
 
+
 ![https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/01/arduino-boards-from-sparkfun.jpg?resize=800%2C595&ssl=1](https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/01/arduino-boards-from-sparkfun.jpg?resize=800%2C595&ssl=1)
+
+
+
 Another factor to consider when choosing a board is the type of project you are looking to do.  For example, if you want to create a wearable electronic project, you might want to consider the LilyPad board from Sparkfun.  The LilyPad is designed to be easily sewn into e-textiles and wearable projects.  If your project has a small form factor, you might want to use the Arduino Pro Mini which has a very small footprint compared to other boards.  Check out Sparkfun’s Arduino Comparison Guide for a breakdown and comparison of the top boards out there.
 
 Next, we’re going to focus on our favorite Arduino board which we recommend beginners start with.
@@ -1023,7 +1206,11 @@ Arduino Uno
 One of the most popular Arduino boards out there is the Arduino Uno.  While it was not actually the first board to be released, it remains to be the most actively used and most widely documented on the market.  Because of its extreme popularity, the Arduino Uno has a ton of project tutorials and forums around the web that can help you get started or out of a jam.  We’re big fans of the Uno because of it’s great features and ease of use.
 
 arduino uno board overview
+
+
 ![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/Board-Breakdown.jpg?resize=800%2C618&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/Board-Breakdown.jpg?resize=800%2C618&ssl=1)
+
+
 Board Breakdown
 Here are the components that make up an Arduino board and what each of their functions are.
 
@@ -1046,21 +1233,40 @@ Arduino Power Supply
 The Arduino Uno needs a power source in order for it to operate and can be powered in a variety of ways.  You can do what most people do and connect the board directly to your computer via a USB cable.  If you want your project to be mobile, consider using a 9V battery pack to give it juice.  The last method would be to use a 9V AC power supply.
 
 ![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/power-supplies.jpg?resize=800%2C412&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/power-supplies.jpg?resize=800%2C412&ssl=1)
+
+
 arduino uno power supply
 Arduino Breadboard
 Another very important item when working with Arduino is a solderless breadboard.  This device allows you to prototype your Arduino project without having to permanently solder the circuit together.  Using a breadboard allows you to create temporary prototypes and experiment with different circuit designs.  Inside the holes (tie points) of the plastic housing, are metal clips which are connected to each other by strips of conductive material.
 
+
+
 ![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/breadboard-power-direction.jpg?resize=800%2C524&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/breadboard-power-direction.jpg?resize=800%2C524&ssl=1)
+
+
+
 arduino breadboard connection direction
 On a side note, the breadboard is not powered on its own and needs power brought to it from the Arduino board using jumper wires.  These wires are also used to form the circuit by connecting resistors, switches and other components together.
+
+
+
 ![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/jumper-wires-for-arduino-uno-projects.jpg?resize=800%2C485&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/jumper-wires-for-arduino-uno-projects.jpg?resize=800%2C485&ssl=1)
+
+
 breadboard jumper wires for arduino uno board
 Here is a visual of what a completed Arduino circuit looks like when connected to a breadboard.
 
 ![https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-breadboard-switch.jpg?resize=800%2C550&ssl=1](https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-breadboard-switch.jpg?resize=800%2C550&ssl=1)
 arduino-uno-breadboard-switch
-How To Program Arduino
-Once the circuit has been created on the breadboard, you’ll need to upload the program (known as a sketch) to the Arduino.  The sketch is a set of instructions that tells the board what functions it needs to perform.  An Arduino board can only hold and perform one sketch at a time.  The software used to create Arduino sketches is called the IDE which stands for Integrated Development Environment.  The software is free to download and can be found at https://www.arduino.cc/en/Main/Software
+
+
+How To Program Arduino?
+
+
+Once the circuit has been created on the breadboard, you’ll need to upload the program (known as a sketch) to the Arduino.  The sketch is a set of instructions that tells the board what functions it needs to perform.  An Arduino board can only hold and perform one sketch at a time.  The software used to create Arduino sketches is called the IDE which stands for Integrated Development Environment.  The software is free to download and can be found at 
+
+
+https://www.arduino.cc/en/Main/Software
 ![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/19-button-sketch.png?resize=608%2C800&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/19-button-sketch.png?resize=608%2C800&ssl=1)
 arduino uno sketch blink an LED with switch
 
@@ -1085,7 +1291,11 @@ Arduino Light Following Robot - Instructables.com
 Arduino Light Following Robot – Instructables
 
 arduino based drone quadcopter
+
+
 ![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/F1TN5XUIPMVDHQ3.MEDIUM.jpg?resize=620%2C465&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/F1TN5XUIPMVDHQ3.MEDIUM.jpg?resize=620%2C465&ssl=1)
+
+
 
 Arduino Drone That Follows You – Instructables
 
@@ -1100,7 +1310,10 @@ Tools Needed
 Next we will help to highlight some of the most common tools you will need when working with Arduino projects.
 
 arduino uno projects tools
+
+
 ![https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/tool-collection.jpg?resize=800%2C761&ssl=1](https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/tool-collection.jpg?resize=800%2C761&ssl=1)
+
 
 Needle-nose Pliers
 Wire Strippers
@@ -1125,7 +1338,11 @@ GPS Shield Plugged into Arduino Uno – Sparkfun.com
 
 Arduino Sensors
 If you want your Arduino to sense the world around it, you will need to add a sensor.  There are a wide range of sensors to choose from and they each have a specific purpose.  Below you will find some of the commonly used sensors in projects.
+
+
 ![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/10346-01.jpg?w=600&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/10346-01.jpg?w=600&ssl=1)
+
+
 Distance Ranging Sensor
 PIR Motion Sensor
 Light Sensor
@@ -1140,8 +1357,13 @@ arduino sensors
 Examples of Arduino Sensors
 
 Electronics Retailers
+
 Below are some of our favorite places we tend to go when we need makerspace materials or electronic components.
+
+
 ![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/sensors.jpg?resize=800%2C277&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/sensors.jpg?resize=800%2C277&ssl=1)
+
+
 Adafruit
 Sparkfun
 Makershed
@@ -1151,21 +1373,31 @@ Digikey
 MCM Electronics
 Mouser
 Conclusion
+
+
 ![https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-breadboard-300w.jpg?resize=331%2C241&ssl=1](https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-breadboard-300w.jpg?resize=331%2C241&ssl=1)
+
+
 arduino-uno-breadboard-300w
 
-Are you ready to create your first Arduino project?  Our next post called Simple Arduino Projects For Beginners will walk you step by step from setup to completion.  These simple Arduino projects are a great way to get your feet wet and learn about the board and coding language.
+Are you ready to create your first Arduino project?
+
+  Our next post called Simple Arduino Projects For Beginners will walk you step by step from setup to completion.  These simple Arduino projects are a great way to get your feet wet and learn about the board and coding language.
 
 9. Breadboard:
 ---------------
+
+
 ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP)
+
+
 
 
 A breadboard is a device used as a construction base in developing an electronic circuit. Breadboards can be solderless, which allows them to be reusable. A solderless breadboard is made of plastic and perforated with numerous holes. Small tin-plated bronze or nickel alloy clips are located under the perforations and provide contact points or "nodes" to attach electronic pieces to create a circuit. A breadboard is used for multiple functions to create a variety of products using electricity.
 
 wires:
 --------------
-Wires
+
 Wires are components used with a breadboard to create a functioning circuit. Use solid, not stranded, wire to connect a circuit in a breadboard. Stranded wire is thin and strands may separate when applying wire into a node. Solid wire is insulated with plastic and comes in different colors to help the engineer creating the circuit to differentiate between paths. Use a pair of pliers or wire cutters to gently cut into the plastic and strip off the end, leaving exposed wire to connect to the breadboard. The breadboard functions as a host for wire connections.
 
 Power Supply and other components.
@@ -1185,10 +1417,15 @@ A limit switch is an electro-mechanical device that consists of an actuator mech
 
 Limit switches are used in an assortment of applications and environments due to their ruggedness, simplicity of installation and reliability of operation. 
 
+
 ![http://www.galco.com/images/mcro/glaa001e7b_p.jpg](http://www.galco.com/images/mcro/glaa001e7b_p.jpg)
+
+
 
 References :
 ------------
+
+
 [1]https://www.google.co.in/imgres?imgurl=http%3A%2F%2Fpngimg.com%2Fuploads%2Fcrane%2Fcrane_PNG8.png&imgrefurl=http%3A%2F%2Fpngimg.com%2Fdownload%2F20218&docid=ILKXzqcaIbow3M&tbnid=nRXio60VRr6VHM%3A&vet=10ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk..i&w=1000&h=702&bih=759&biw=1536&q=cranes&ved=0ahUKEwjW9uLGsKHdAhUMto8KHf7uDsEQMwjnASgZMBk&iact=mrc&uact=8
 
 [2] www.azorobotics.com/drone
