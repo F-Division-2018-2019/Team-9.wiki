@@ -1384,9 +1384,9 @@ Are you ready to create your first Arduino project?
 
   Our next post called Simple Arduino Projects For Beginners will walk you step by step from setup to completion.  These simple Arduino projects are a great way to get your feet wet and learn about the board and coding language.
 
+
 9. Breadboard:
 ---------------
-
 
 ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP)
 
@@ -1463,7 +1463,11 @@ www.globalspec.com/rackandpiniongearsinformations
 www.instuctables.com/basicpulleymechanism
 www.skillbank.com/controllingservomechanismwithanardiunomicrocontroller
 www.makerspace.com/arduinounoforbeginners-projects,programmingandparts
-
+components101.com/hc-sr04ultrasonicsensor
+www.techwalla.com/thefunctionsofabreadboard
+https://cdn-learn.adafruit.com/downloads/pdf/breadboards-for-begineers.pdf
+https:www.pfri.uniri.hr/~bopri/documents/16-ME-tal_001.pdf
+www.galco.com/limitswitches
 
 
 Youtube videos
