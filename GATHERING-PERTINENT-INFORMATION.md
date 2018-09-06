@@ -26,7 +26,7 @@ Roll-on/roll-off cargoes:
 -----------
 Containers and heavy loads on trailers, roll on and off
 the ro-ro ship via stern, bow or quarter ramps. They are lifted to various decks on
-board by means of scissor-supported platforms. 
+board by means of scissor-supported platforms. [*]
 
 
 
@@ -184,7 +184,7 @@ Pneumatic Gripper
 parallel-pneumatic-gripper
 
 
-![https://blog.robotiq.com/hs-fs/hub/13401/file-2483930070-gif/gripper_parallel.gif?t=1536069900938](https://blog.robotiq.com/hs-fs/hub/13401/file-2483930070-gif/gripper_parallel.gif?t=1536069900938)
+![https://blog.robotiq.com/hs-fs/hub/13401/file-2483930070-gif/gripper_parallel.gif?t=1536069900938](https://blog.robotiq.com/hs-fs/hub/13401/file-2483930070-gif/gripper_parallel.gif?t=1536069900938) [5]
 
 
 
@@ -193,7 +193,7 @@ Pneumatic grippers, as the name proposes, works with compressed air. The gripper
 To further elaborate on this concept, imagine that the gripper is two pneumatic actuators placed in opposite directions. Referring to the figure below. When the robot program asks the gripper to close against the part, first the valve (colored in green) is moving right to let the air pressure enter into the left portion of the pneumatic actuator (colored in pink). As the pressure builds up in this section, the piston moves in the ''x'' direction. The piston will then apply a force according to the pressure on the piston
 
 
- (Force = Pressure * ![https://blog.robotiq.com/hs-fs/hub/13401/file-2483547305-jpg/pneumatic_schematic.jpg?t=1536069900938](https://blog.robotiq.com/hs-fs/hub/13401/file-2483547305-jpg/pneumatic_schematic.jpg?t=1536069900938)Surface).
+ (Force = Pressure * ![https://blog.robotiq.com/hs-fs/hub/13401/file-2483547305-jpg/pneumatic_schematic.jpg?t=1536069900938](https://blog.robotiq.com/hs-fs/hub/13401/file-2483547305-jpg/pneumatic_schematic.jpg?t=1536069900938)Surface). [6]
 
 
  To keep a constant force on the part, the valve can be closed or remains open and must keep a constant air pressure on the piston. 
@@ -214,7 +214,7 @@ Electric Gripper
 Electric grippers are actuated by electric motors. A lot of different motors can be used in this type of gripper (servo, steppers, etc.). Most of the time, the principle is a 4-bar linkage that translates the motions of the motor rotation into linear motion.
 
 
-![https://blog.robotiq.com/hs-fs/hub/13401/file-2484377049-jpg/gripper.jpg?t=1536069900938&width=395&name=gripper.jpg](https://blog.robotiq.com/hs-fs/hub/13401/file-2484377049-jpg/gripper.jpg?t=1536069900938&width=395&name=gripper.jpg)
+![https://blog.robotiq.com/hs-fs/hub/13401/file-2484377049-jpg/gripper.jpg?t=1536069900938&width=395&name=gripper.jpg](https://blog.robotiq.com/hs-fs/hub/13401/file-2484377049-jpg/gripper.jpg?t=1536069900938&width=395&name=gripper.jpg) [7]
 
 
 
@@ -226,7 +226,7 @@ The 4-bar linkage or parallelogram mechanism is quite complex to understand. But
 
 The advantage of using an electric gripper is that it is possible to adjust the finger stroke with simplified programming methods. Some models even allow you to adjust force and speed. These grippers normally can also be customized to have various fingertip shapes which would allow a wide range of objects to be grasped.
 
-With all parallel gripper models, there is no way to encompass the object that you want to grab. This is a serious downside when it's time to automate a process with circular parts or even with irregular parts. Since only two point of contacs are established on the part instead of four in the encompassing mode. To have a robot end effector that is capable of making an encompassing gesture, you need to go with an Adaptive Gripper. These grippers are electric grippers with a 5-bar linkage that allow encompassing motions. They can also be adapted really quickly to do parallel grasping.
+With all parallel gripper models, there is no way to encompass the object that you want to grab. This is a serious downside when it's time to automate a process with circular parts or even with irregular parts. Since only two point of contacs are established on the part instead of four in the encompassing mode. To have a robot end effector that is capable of making an encompassing gesture, you need to go with an Adaptive Gripper. These grippers are electric grippers with a 5-bar linkage that allow encompassing motions. They can also be adapted really quickly to do parallel grasping. [8]
 
 
 2.Actuator 
@@ -249,7 +249,7 @@ Electric actuators used to create linear or rotary motion are usually comprised 
 Hydraulic Actuators
 
 
-![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgzLhgcWyzdfMdDeQ6zvX1i1LRYqzuGcirG2rIb_-zeylEQLho](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgzLhgcWyzdfMdDeQ6zvX1i1LRYqzuGcirG2rIb_-zeylEQLho)
+![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgzLhgcWyzdfMdDeQ6zvX1i1LRYqzuGcirG2rIb_-zeylEQLho](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgzLhgcWyzdfMdDeQ6zvX1i1LRYqzuGcirG2rIb_-zeylEQLho) [9]
 
 
 Hydraulic cylinders are based on the principle (and assumption) that fluids are incompressible, meaning that the volume of the fluid cannot be changed, regardless of how much pressure is applied to the fluid. These mechanisms usually consist of two pistons in separate cylinders where the hydraulic fluid can travel from one cylinder to the other. When a force is applied to one of the pistons, the force is transmitted through the fluid to the other piston.
@@ -265,7 +265,7 @@ Different Types of Actuators
 Pneumatic Actuators
 
 
-![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgorbKKnrwguHg_-_EOjxHgznDuuW-yRTJDwkFWqlETFuL5quq](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgorbKKnrwguHg_-_EOjxHgznDuuW-yRTJDwkFWqlETFuL5quq)
+![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgorbKKnrwguHg_-_EOjxHgznDuuW-yRTJDwkFWqlETFuL5quq](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgorbKKnrwguHg_-_EOjxHgznDuuW-yRTJDwkFWqlETFuL5quq) [10]
 
 
 Actuators that utilize compressed air are referred to as pneumatic actuators or pneumatic cylinders. Many types of pneumatic actuators exist that can produce either rotary or linear motion. These mechanisms primarily consist of a piston sealed within a cylinder and valves to control the flow of compressed air into the cylinder. Pneumatic cylinders can be single or double acting actuators. Single acting pneumatic actuators use compressed air to create motion in one direction. A spring serves to return the piston to its original position.
@@ -290,7 +290,7 @@ Actuator
 ---------
 
 
-![https://upload.wikimedia.org/wikipedia/commons/9/9d/Aileron_actuator_hg.jpg](https://upload.wikimedia.org/wikipedia/commons/9/9d/Aileron_actuator_hg.jpg)
+![https://upload.wikimedia.org/wikipedia/commons/9/9d/Aileron_actuator_hg.jpg](https://upload.wikimedia.org/wikipedia/commons/9/9d/Aileron_actuator_hg.jpg) [11]
 
 
 Every motor requires controls,
@@ -330,7 +330,7 @@ E L E C T R I C   A C T U A T O R    C O N T R O L
 
 
 
-![http://www.total-valve.com/images/Content/Electro-Hydraulic%20Quarter%20Turn-crop.jpg](http://www.total-valve.com/images/Content/Electro-Hydraulic%20Quarter%20Turn-crop.jpg)
+![http://www.total-valve.com/images/Content/Electro-Hydraulic%20Quarter%20Turn-crop.jpg](http://www.total-valve.com/images/Content/Electro-Hydraulic%20Quarter%20Turn-crop.jpg) [12]
 
 
 —In this motor control logic block diagram,the power circuit is shown with blue lines and the control circuit with green lines.
@@ -572,7 +572,7 @@ programmable logic controller
 tied into a larger distributed
 control system, supervisory control
 and data acquisition system, or
-plant-wide network.
+plant-wide network. [13]
 
 3.IR Sensors :
 ----------
@@ -585,12 +585,12 @@ ELECTRONICSSENSORS
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. Usually in the infrared spectrum, all the objects radiate some form of thermal radiations. These types of radiations are  invisible to our eyes, that can be detected by an infrared sensor.The emitter is simply an IR LED (Light Emitting Diode) and the detector is simply an IR photodiode which is sensitive to IR light of the same wavelength as that emitted by the IR LED. When IR light falls on the photodiode, The resistances and these output voltages, change in proportion to the magnitude of the IR light received.
 
 
-![https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-300x245.jpg](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-300x245.jpg)
+![https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-300x245.jpg](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-300x245.jpg) [14]
 
 
 IR Sensor Circuit Diagram and Working Principle
 An infrared  sensor circuit is one of the basic and popular sensor module in an electronic device. This sensor is analogous to human’s visionary senses, which can be used to detect obstacles and it is one of the common applications in real time.This circuit comprises of the following components
-![https://www.elprocus.com/wp-content/uploads/2015/01/IR-sensor-circuit-diagram-400x250.jpg](https://www.elprocus.com/wp-content/uploads/2015/01/IR-sensor-circuit-diagram-400x250.jpg)
+![https://www.elprocus.com/wp-content/uploads/2015/01/IR-sensor-circuit-diagram-400x250.jpg](https://www.elprocus.com/wp-content/uploads/2015/01/IR-sensor-circuit-diagram-400x250.jpg) [15]
 LM358 IC 2 IR transmitter and receiver pair
 Resistors of the range of kilo ohms.
 Variable resistors.
@@ -631,7 +631,7 @@ Moisture analyzers use wavelengths which are absorbed by the moisture in the IR 
 
 Gas Analyzers
 
-![https://www.elprocus.com/wp-content/uploads/2015/01/gas-analizer.jpg](https://www.elprocus.com/wp-content/uploads/2015/01/gas-analizer.jpg)
+![https://www.elprocus.com/wp-content/uploads/2015/01/gas-analizer.jpg](https://www.elprocus.com/wp-content/uploads/2015/01/gas-analizer.jpg) [16]
 
 
 IR sensors are used in gas analyzers which use absorption characteristics of gases in the IR region. Two types of methods are used to measure the density of gas such as dispersive and non dispersive.
@@ -649,7 +649,7 @@ IR Imaging Devices
 IR image device is one of the major applications of IR waves, primarily by virtue of its property that is not visible. It is used for thermal imagers, night vision devices, etc.
 
 
-![https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-devices.jpg](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-devices.jpg)
+![https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-devices.jpg](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor-devices.jpg) [17]
 
 
 IR Imaging Devices
@@ -657,7 +657,7 @@ For examples Water, rocks, soil, vegetation, an atmosphere, and human tissue all
 
 An electronic detector is cooled to low temperatures using liquid helium or liquid nitrogen’s.  Then the Cooling the detectors ensures that the radiant energy (photons) recorded by the detectors comes from the terrain and not from the ambient temperature of objects within the scanner itself an IR imaging electronic devices.
 
-Thus, this is all about IR sensor circuit with working and applications. These sensors are used in many sensor based electronics projects. We believe that, you might have got a better understanding of this IR sensor and its working principle.Furthermore, any doubts regarding this article or projects please give your feedback by commenting in the comment section below.
+Thus, this is all about IR sensor circuit with working and applications. These sensors are used in many sensor based electronics projects. We believe that, you might have got a better understanding of this IR sensor and its working principle.Furthermore, any doubts regarding this article or projects please give your feedback by commenting in the comment section below. [18]
 
  4. Ultrasonic Sensor - Working
 ---------------------
@@ -690,7 +690,7 @@ Applications
 Used to avoid and detect obstacles with robots like biped robot, obstacle avoider robot, path finding robot etc.
 Used to measure the distance within a wide range of 2cm to 400cm
 Can be used to map the objects surrounding the sensor by rotating it
-Depth of certain places like wells, pits etc can be measured since the waves can penetrate through water
+Depth of certain places like wells, pits etc can be measured since the waves can penetrate through water [19]
  
 
 5.Rack and pinion
@@ -699,7 +699,7 @@ Rack and pinion gears are used to convert rotation into linear motion. The flat,
 
 
 
-![https://www.globalspec.com/ImageRepository/LearnMore/201510/Rack_and_pinion_animationc8779df226454e7eab96ca2c1d198c99.gif](https://www.globalspec.com/ImageRepository/LearnMore/201510/Rack_and_pinion_animationc8779df226454e7eab96ca2c1d198c99.gif)
+![https://www.globalspec.com/ImageRepository/LearnMore/201510/Rack_and_pinion_animationc8779df226454e7eab96ca2c1d198c99.gif (https://www.globalspec.com/ImageRepository/LearnMore/201510/Rack_and_pinion_animationc8779df226454e7eab96ca2c1d198c99.gif) [20]
  
 
 
@@ -724,7 +724,7 @@ Rack and pinion gears are available in three variations:
 
 
 
- ![https://www.globalspec.com/ImageRepository/LearnMore/201510/155675d7e5c7b1458b85b1c5c8d0f3c4f0.png](https://www.globalspec.com/ImageRepository/LearnMore/201510/155675d7e5c7b1458b85b1c5c8d0f3c4f0.png)
+ ![https://www.globalspec.com/ImageRepository/LearnMore/201510/155675d7e5c7b1458b85b1c5c8d0f3c4f0.png](https://www.globalspec.com/ImageRepository/LearnMore/201510/155675d7e5c7b1458b85b1c5c8d0f3c4f0.png) [21]
 
 
 
@@ -742,7 +742,7 @@ Helical teeth gears provide continuous engagement along the tooth length and are
 
 
 
-![https://www.globalspec.com/ImageRepository/LearnMore/201510/atlanta_gearrackse01e648c926f4317b86ae6cb14bbb3d8.png](https://www.globalspec.com/ImageRepository/LearnMore/201510/atlanta_gearrackse01e648c926f4317b86ae6cb14bbb3d8.png)
+![https://www.globalspec.com/ImageRepository/LearnMore/201510/atlanta_gearrackse01e648c926f4317b86ae6cb14bbb3d8.png](https://www.globalspec.com/ImageRepository/LearnMore/201510/atlanta_gearrackse01e648c926f4317b86ae6cb14bbb3d8.png) [22]
 
 
 
@@ -758,7 +758,7 @@ Roller Pinion. Image Credit: engineeringenuity.blogspot.com
 
 
 
- ![https://www.globalspec.com/ImageRepository/LearnMore/201510/roller-pinionc3aa1675f1894223a564c27e504b27ec.gif](https://www.globalspec.com/ImageRepository/LearnMore/201510/roller-pinionc3aa1675f1894223a564c27e504b27ec.gif)
+ ![https://www.globalspec.com/ImageRepository/LearnMore/201510/roller-pinionc3aa1675f1894223a564c27e504b27ec.gif](https://www.globalspec.com/ImageRepository/LearnMore/201510/roller-pinionc3aa1675f1894223a564c27e504b27ec.gif) [23]
 
 
 
@@ -806,7 +806,7 @@ Spur Gears
 Spur gears are the simplest type of gear. Transmitting power between parallel axes, the teeth project radially on the disc.
 
 Worms and Worm Gears
-Worms and worm gears are gear sets that offer high gear reduction and torque multiplication with a small footprint. A worm drive is a cylindrical gear with a shallow spiral thread that engages the worm gear in a non-intersecting, perpendicular axes configuration.
+Worms and worm gears are gear sets that offer high gear reduction and torque multiplication with a small footprint. A worm drive is a cylindrical gear with a shallow spiral thread that engages the worm gear in a non-intersecting, perpendicular axes configuration. [24]
 
 
 6.Belt Pulley
@@ -815,7 +815,7 @@ Step 1: What Are Pulleys?
 
 
 
-![https://cdn.instructables.com/F06/BU5S/ID0PTNHV/F06BU5SID0PTNHV.LARGE.jpg?auto=webp&width=598](https://cdn.instructables.com/F06/BU5S/ID0PTNHV/F06BU5SID0PTNHV.LARGE.jpg?auto=webp&width=598)
+![https://cdn.instructables.com/F06/BU5S/ID0PTNHV/F06BU5SID0PTNHV.LARGE.jpg?auto=webp&width=598](https://cdn.instructables.com/F06/BU5S/ID0PTNHV/F06BU5SID0PTNHV.LARGE.jpg?auto=webp&width=598) [25]
 
 
  
@@ -826,7 +826,7 @@ Two pulleys can be used to create a simple belt and pulley system, in which a be
 Step 2: Why Use Pulleys?
 
 
-![https://cdn.instructables.com/FFA/TCT0/ICX7V6P6/FFATCT0ICX7V6P6.LARGE.jpg?auto=webp&width=982](https://cdn.instructables.com/FFA/TCT0/ICX7V6P6/FFATCT0ICX7V6P6.LARGE.jpg?auto=webp&width=982)
+![https://cdn.instructables.com/FFA/TCT0/ICX7V6P6/FFATCT0ICX7V6P6.LARGE.jpg?auto=webp&width=982](https://cdn.instructables.com/FFA/TCT0/ICX7V6P6/FFATCT0ICX7V6P6.LARGE.jpg?auto=webp&width=982) [26]
  
  
 
@@ -837,7 +837,7 @@ Pulleys are also one of a few different methods of transmitting rotation from on
 Step 3: Calculating Speed Ratios for Pulleys
 
 
-![https://cdn.instructables.com/FQ4/UE7G/ICX7VE23/FQ4UE7GICX7VE23.LARGE.jpg?auto=webp&width=466](https://cdn.instructables.com/FQ4/UE7G/ICX7VE23/FQ4UE7GICX7VE23.LARGE.jpg?auto=webp&width=466)
+![https://cdn.instructables.com/FQ4/UE7G/ICX7VE23/FQ4UE7GICX7VE23.LARGE.jpg?auto=webp&width=466](https://cdn.instructables.com/FQ4/UE7G/ICX7VE23/FQ4UE7GICX7VE23.LARGE.jpg?auto=webp&width=466) [27]
 
 
  Picture of Calculating Speed Ratios for Pulleys
@@ -850,7 +850,7 @@ The speed ratio is equivalent to the reference diameter of the output pulley ove
 Step 4: Types of Pulleys
 
 
-![https://cdn.instructables.com/FH4/YW5V/ICX7VF1G/FH4YW5VICX7VF1G.LARGE.jpg?auto=webp&width=800](https://cdn.instructables.com/FH4/YW5V/ICX7VF1G/FH4YW5VICX7VF1G.LARGE.jpg?auto=webp&width=800)
+![https://cdn.instructables.com/FH4/YW5V/ICX7VF1G/FH4YW5VICX7VF1G.LARGE.jpg?auto=webp&width=800](https://cdn.instructables.com/FH4/YW5V/ICX7VF1G/FH4YW5VICX7VF1G.LARGE.jpg?auto=webp&width=800) [28]
 
 
  
@@ -875,7 +875,7 @@ Sprocket: A sprocket is used to drive chain systems. It has teeth around its dia
 Step 5: Belt Drives
 
 
-![https://cdn.instructables.com/F34/6IGV/ICX7VCRQ/F346IGVICX7VCRQ.LARGE.jpg?auto=webp&width=900](https://cdn.instructables.com/F34/6IGV/ICX7VCRQ/F346IGVICX7VCRQ.LARGE.jpg?auto=webp&width=900)
+![https://cdn.instructables.com/F34/6IGV/ICX7VCRQ/F346IGVICX7VCRQ.LARGE.jpg?auto=webp&width=900](https://cdn.instructables.com/F34/6IGV/ICX7VCRQ/F346IGVICX7VCRQ.LARGE.jpg?auto=webp&width=900) [29]
 
 
 
@@ -895,7 +895,7 @@ Other types of belts are specific to certain situations but branch off from thes
 Step 6: Chain Drives
 
 
-![https://cdn.instructables.com/FJY/AJD4/ICX7WCQJ/FJYAJD4ICX7WCQJ.LARGE.jpg?auto=webp&width=831&crop=3:2](https://cdn.instructables.com/FJY/AJD4/ICX7WCQJ/FJYAJD4ICX7WCQJ.LARGE.jpg?auto=webp&width=831&crop=3:2)
+![https://cdn.instructables.com/FJY/AJD4/ICX7WCQJ/FJYAJD4ICX7WCQJ.LARGE.jpg?auto=webp&width=831&crop=3:2](https://cdn.instructables.com/FJY/AJD4/ICX7WCQJ/FJYAJD4ICX7WCQJ.LARGE.jpg?auto=webp&width=831&crop=3:2) [30]
 
 
  
@@ -918,7 +918,7 @@ Chains, unlike belts, cannot slip because the teeth mesh with the links in the c
 Step 7: Cable Drives
 
 
-![https://cdn.instructables.com/FHT/AU93/ID4CULW1/FHTAU93ID4CULW1.LARGE.jpg?auto=webp&width=831](https://cdn.instructables.com/FHT/AU93/ID4CULW1/FHTAU93ID4CULW1.LARGE.jpg?auto=webp&width=831)
+![https://cdn.instructables.com/FHT/AU93/ID4CULW1/FHTAU93ID4CULW1.LARGE.jpg?auto=webp&width=831](https://cdn.instructables.com/FHT/AU93/ID4CULW1/FHTAU93ID4CULW1.LARGE.jpg?auto=webp&width=831) [31]
 
 
  
@@ -929,7 +929,7 @@ Cable drives can be beneficial over belt or chain systems because they don't nee
 Step 8: Pulley Mechanisms
 
 
-![https://cdn.instructables.com/FH3/OY2X/ICX7V2PG/FH3OY2XICX7V2PG.LARGE.jpg?auto=webp&width=600](https://cdn.instructables.com/FH3/OY2X/ICX7V2PG/FH3OY2XICX7V2PG.LARGE.jpg?auto=webp&width=600)
+![https://cdn.instructables.com/FH3/OY2X/ICX7V2PG/FH3OY2XICX7V2PG.LARGE.jpg?auto=webp&width=600](https://cdn.instructables.com/FH3/OY2X/ICX7V2PG/FH3OY2XICX7V2PG.LARGE.jpg?auto=webp&width=600) [32]
 
 
  
@@ -939,7 +939,7 @@ Step 9: Simple Pulley
 
 
 
-![https://cdn.instructables.com/FKA/7EQ3/ICX7VC9J/FKA7EQ3ICX7VC9J.LARGE.jpg?auto=webp&width=467](https://cdn.instructables.com/FKA/7EQ3/ICX7VC9J/FKA7EQ3ICX7VC9J.LARGE.jpg?auto=webp&width=467)
+![https://cdn.instructables.com/FKA/7EQ3/ICX7VC9J/FKA7EQ3ICX7VC9J.LARGE.jpg?auto=webp&width=467](https://cdn.instructables.com/FKA/7EQ3/ICX7VC9J/FKA7EQ3ICX7VC9J.LARGE.jpg?auto=webp&width=467) [33]
 
 
  
@@ -948,7 +948,7 @@ As I mentioned previously, the simple pulley is a wheel and axle with a rope or 
 Step 10: Block and Tackle
 
 
-![https://cdn.instructables.com/FGK/E4I2/ID4CUH8X/FGKE4I2ID4CUH8X.LARGE.jpg?auto=webp&width=467](https://cdn.instructables.com/FGK/E4I2/ID4CUH8X/FGKE4I2ID4CUH8X.LARGE.jpg?auto=webp&width=467)
+![https://cdn.instructables.com/FGK/E4I2/ID4CUH8X/FGKE4I2ID4CUH8X.LARGE.jpg?auto=webp&width=467](https://cdn.instructables.com/FGK/E4I2/ID4CUH8X/FGKE4I2ID4CUH8X.LARGE.jpg?auto=webp&width=467) [34]
 
 
 
@@ -961,7 +961,7 @@ Block and tackle mechanisms can be stacked to incorporate multiple pulleys, whic
 Step 11: Belt and Pulley
 
 
-![https://cdn.instructables.com/F6W/FV5F/ICX7UZYN/F6WFV5FICX7UZYN.LARGE.jpg?auto=webp&width=831](https://cdn.instructables.com/F6W/FV5F/ICX7UZYN/F6WFV5FICX7UZYN.LARGE.jpg?auto=webp&width=831)
+![https://cdn.instructables.com/F6W/FV5F/ICX7UZYN/F6WFV5FICX7UZYN.LARGE.jpg?auto=webp&width=831](https://cdn.instructables.com/F6W/FV5F/ICX7UZYN/F6WFV5FICX7UZYN.LARGE.jpg?auto=webp&width=831) [35]
 
 
  
@@ -974,7 +974,7 @@ Most pulley systems are friction based, which means that if the one side of a be
 Step 12: Winches
 
 
-![https://cdn.instructables.com/FTJ/44CM/ICX7V2UQ/FTJ44CMICX7V2UQ.LARGE.jpg?auto=webp&width=600](https://cdn.instructables.com/FTJ/44CM/ICX7V2UQ/FTJ44CMICX7V2UQ.LARGE.jpg?auto=webp&width=600)
+![https://cdn.instructables.com/FTJ/44CM/ICX7V2UQ/FTJ44CMICX7V2UQ.LARGE.jpg?auto=webp&width=600](https://cdn.instructables.com/FTJ/44CM/ICX7V2UQ/FTJ44CMICX7V2UQ.LARGE.jpg?auto=webp&width=600) [36]
  
 
 
@@ -983,7 +983,7 @@ Winches are mechanisms that allow you to wind up or unwind cable. They provide t
 Step 13: Switching Rotational Direction
 
 
-![https://cdn.instructables.com/FT6/RAWG/ICX7UWDJ/FT6RAWGICX7UWDJ.LARGE.jpg?auto=webp&width=595](https://cdn.instructables.com/FT6/RAWG/ICX7UWDJ/FT6RAWGICX7UWDJ.LARGE.jpg?auto=webp&width=595)
+![https://cdn.instructables.com/FT6/RAWG/ICX7UWDJ/FT6RAWGICX7UWDJ.LARGE.jpg?auto=webp&width=595](https://cdn.instructables.com/FT6/RAWG/ICX7UWDJ/FT6RAWGICX7UWDJ.LARGE.jpg?auto=webp&width=595) [37]
 
 
  
@@ -996,7 +996,7 @@ Outside Pulley: A method common to chain driven mechanisms involves placing an i
 Step 14: Variable Speed Mechanisms
 
 
-![https://cdn.instructables.com/FYH/WJ49/ICX7V32B/FYHWJ49ICX7V32B.LARGE.jpg?auto=webp&width=600](https://cdn.instructables.com/FYH/WJ49/ICX7V32B/FYHWJ49ICX7V32B.LARGE.jpg?auto=webp&width=600)
+![https://cdn.instructables.com/FYH/WJ49/ICX7V32B/FYHWJ49ICX7V32B.LARGE.jpg?auto=webp&width=600](https://cdn.instructables.com/FYH/WJ49/ICX7V32B/FYHWJ49ICX7V32B.LARGE.jpg?auto=webp&width=600) [38]
 
 
  
@@ -1009,7 +1009,7 @@ Cone Pulleys: Cone shaped pulleys can be used to manipulate the speed as well. T
 Step 15: Tensioning
 
 
-![https://cdn.instructables.com/FTA/WF1L/ICX7VC7R/FTAWF1LICX7VC7R.LARGE.jpg?auto=webp&width=369](https://cdn.instructables.com/FTA/WF1L/ICX7VC7R/FTAWF1LICX7VC7R.LARGE.jpg?auto=webp&width=369)
+![https://cdn.instructables.com/FTA/WF1L/ICX7VC7R/FTAWF1LICX7VC7R.LARGE.jpg?auto=webp&width=369](https://cdn.instructables.com/FTA/WF1L/ICX7VC7R/FTAWF1LICX7VC7R.LARGE.jpg?auto=webp&width=369) [39]
 
 
  
@@ -1024,7 +1024,7 @@ Note: You may not need or want to tension your belts all the time.If your mechan
 Step 16: Transferring Motion to Non-Parallel Axes
 
 
-![https://cdn.instructables.com/FEM/L7TR/ICX7UXML/FEML7TRICX7UXML.LARGE.jpg?auto=webp&width=830](https://cdn.instructables.com/FEM/L7TR/ICX7UXML/FEML7TRICX7UXML.LARGE.jpg?auto=webp&width=830)
+![https://cdn.instructables.com/FEM/L7TR/ICX7UXML/FEML7TRICX7UXML.LARGE.jpg?auto=webp&width=830](https://cdn.instructables.com/FEM/L7TR/ICX7UXML/FEML7TRICX7UXML.LARGE.jpg?auto=webp&width=830) [40]
 
 
 
@@ -1038,11 +1038,11 @@ To An Axis on a different plane: To transmit rotation to an axis on a different 
 Step 17: Make Something With Pulleys
 
 
-![https://cdn.instructables.com/FI0/ZRJS/ID99D9BW/FI0ZRJSID99D9BW.LARGE.jpg?auto=webp&width=635](https://cdn.instructables.com/FI0/ZRJS/ID99D9BW/FI0ZRJSID99D9BW.LARGE.jpg?auto=webp&width=635)
+![https://cdn.instructables.com/FI0/ZRJS/ID99D9BW/FI0ZRJSID99D9BW.LARGE.jpg?auto=webp&width=635](https://cdn.instructables.com/FI0/ZRJS/ID99D9BW/FI0ZRJSID99D9BW.LARGE.jpg?auto=webp&width=635) [41]
 
 
 
-Now its your turn to make something cool with pulleys! I made this simple 3D printed PulleyBot to go along with this Instructable, but there are many other directions to go in from here. Use what you've learned and don't forget to share it!
+Now its your turn to make something cool with pulleys! I made this simple 3D printed PulleyBot to go along with this Instructable, but there are many other directions to go in from here. Use what you've learned and don't forget to share it! [42]
 
 7. Servo mechanisms
 -----------------
@@ -1051,7 +1051,8 @@ What is a servo mechanism?
 
 
 ![http://www.skillbank.co.uk/arduino/images/servo1.gif](http://www.skillbank.co.uk/arduino/images/servo1.gif)
-servomechanismA servo mechanism consists of a motor, motor control system, a sensor, and a user input called the "SET POINT". The set point may be a motor speed, or the position of a driven component such as a rudder. All servo mechanisms have these basic parts.
+servomechanism [43]
+A servo mechanism consists of a motor, motor control system, a sensor, and a user input called the "SET POINT". The set point may be a motor speed, or the position of a driven component such as a rudder. All servo mechanisms have these basic parts.
 
 The purpose of this system is to ensure that the load is driven correctly according to the users requirements.
 
@@ -1064,7 +1065,7 @@ What makes a servo system different is what happens if there is a problem. As th
 Parts of a servo mechanism
 
 
-![http://www.skillbank.co.uk/arduino/images/servofig.gif](http://www.skillbank.co.uk/arduino/images/servofig.gif)
+![http://www.skillbank.co.uk/arduino/images/servofig.gif](http://www.skillbank.co.uk/arduino/images/servofig.gif) [44]
 
 
 Here you can see a typical servo system. The motor is coupled through a drive chain (shaft, gearbox,etc) to the load. Electric motors provide high speed at low torque, so its usually necessary to couple the output through a gearbox, to increase the troque and reduce the speed. Position and/or speed (velocity) sensors "feed back" information to the control system. This is compared with the desired "set point" established by the control input.
@@ -1078,7 +1079,7 @@ More about these sensors later.
 Example of servo mechanism: anti-lock braking system
 
 
-![http://www.skillbank.co.uk/arduino/images/ABS.gif](http://www.skillbank.co.uk/arduino/images/ABS.gif)
+![http://www.skillbank.co.uk/arduino/images/ABS.gif](http://www.skillbank.co.uk/arduino/images/ABS.gif) [45]
 
 
 absThe anti-lock braking system found on modern cars is an example of a servosystem. Here we will just focus on the sensor and actuator for this system.
@@ -1091,7 +1092,7 @@ This use of a hall sensor is very common, especially on automobiles and other "d
 
 Servo control
 
-![http://www.skillbank.co.uk/arduino/images/servocontroller.gif](http://www.skillbank.co.uk/arduino/images/servocontroller.gif)
+![http://www.skillbank.co.uk/arduino/images/servocontroller.gif](http://www.skillbank.co.uk/arduino/images/servocontroller.gif) [46]
 
 We have seen that a servo system comprises a motor or "actuator", one or more sensors giving information about the result, and a control system that uses this "feedback" to ensure the desired result is achieved. Lets look now at the control system. This consists of an amplifier, to drive the motor; and a "summer" that adds together the input signal and the feedback signal. The + sign shows a positive input to the summer, and the - a negative input. The output from the summer is (+ input) + (- sensor signal).
 
@@ -1106,7 +1107,7 @@ The load speed is correct so the drive to the motor is cut off. When the load sp
 
 The graph and table below show the behaviour of a simple servo system with a speed sensor (tachogenerator) providing a feedback signal.
 
-![http://www.skillbank.co.uk/arduino/images/servosignals.gif](http://www.skillbank.co.uk/arduino/images/servosignals.gif)
+![http://www.skillbank.co.uk/arduino/images/servosignals.gif](http://www.skillbank.co.uk/arduino/images/servosignals.gif) [47]
 
 
 signals in servo system
@@ -1143,7 +1144,7 @@ Sensors
 1: Speed
 
 
-![http://www.skillbank.co.uk/arduino/images/optical-encoder-ring.png](http://www.skillbank.co.uk/arduino/images/optical-encoder-ring.png)
+![http://www.skillbank.co.uk/arduino/images/optical-encoder-ring.png](http://www.skillbank.co.uk/arduino/images/optical-encoder-ring.png) [48]
 
 
 Perhaps the easiest way to sense rotational speed is with a tachogenerator. The output voltage of a permanent magnet type generator is proportional to the shaft speed. Tachogeneratos are characterised to give an exact value eg 5V / 1000 rpm. This means at 2,200 rpm the output voltage will be 5v * 2200 / 100 = 11.0V
@@ -1155,7 +1156,7 @@ The same technique can be used as described above with a toothed steel wheel and
 2: position
 
 
-![http://www.skillbank.co.uk/arduino/images/optogray.gif](http://www.skillbank.co.uk/arduino/images/optogray.gif)
+![http://www.skillbank.co.uk/arduino/images/optogray.gif](http://www.skillbank.co.uk/arduino/images/optogray.gif) [49]
 
 
 Optical encoders can also be used to measure the position of a slide or shaft to extremely high accuracy. Here a series of photodiodes is placed in a line along the axis, and the code read out defines the shaft position. These sensors are called "absolute optical encoders".
@@ -1166,7 +1167,7 @@ Each circle of bands needs its own photodiode.
 
 Another sensor used for position measurement is the RVDT or LVDT (a type of electrical transformer used for measuring angular displacement)
 
-Using laser interferometry it is possible to achieve accuracies down to 10nm.
+Using laser interferometry it is possible to achieve accuracies down to 10nm. [50]
 
 8. Arduino
 -----------
@@ -1179,7 +1180,7 @@ Arduino was introduced back in 2005 in Italy by Massimo Banzi as a way for non-e
 In the next section, we’re going to discuss a few of the Arduino boards available and how they differ from each other.
 
 
-![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-front-and-back.jpg?resize=800%2C486&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-front-and-back.jpg?resize=800%2C486&ssl=1)
+![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-front-and-back.jpg?resize=800%2C486&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-front-and-back.jpg?resize=800%2C486&ssl=1) [51]
 
 
 
@@ -1194,7 +1195,7 @@ arduino-boards-comparison
 Image credit – Sparkfun.com
 
 
-![https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/01/arduino-boards-from-sparkfun.jpg?resize=800%2C595&ssl=1](https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/01/arduino-boards-from-sparkfun.jpg?resize=800%2C595&ssl=1)
+![https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/01/arduino-boards-from-sparkfun.jpg?resize=800%2C595&ssl=1](https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/01/arduino-boards-from-sparkfun.jpg?resize=800%2C595&ssl=1) [52]
 
 
 
@@ -1208,7 +1209,7 @@ One of the most popular Arduino boards out there is the Arduino Uno.  While it w
 arduino uno board overview
 
 
-![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/Board-Breakdown.jpg?resize=800%2C618&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/Board-Breakdown.jpg?resize=800%2C618&ssl=1)
+![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/Board-Breakdown.jpg?resize=800%2C618&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/Board-Breakdown.jpg?resize=800%2C618&ssl=1) [53]
 
 
 Board Breakdown
@@ -1232,7 +1233,7 @@ Analog Pins –  These pins can read the signal from an analog sensor and conver
 Arduino Power Supply
 The Arduino Uno needs a power source in order for it to operate and can be powered in a variety of ways.  You can do what most people do and connect the board directly to your computer via a USB cable.  If you want your project to be mobile, consider using a 9V battery pack to give it juice.  The last method would be to use a 9V AC power supply.
 
-![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/power-supplies.jpg?resize=800%2C412&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/power-supplies.jpg?resize=800%2C412&ssl=1)
+![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/power-supplies.jpg?resize=800%2C412&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/power-supplies.jpg?resize=800%2C412&ssl=1) [54]
 
 
 arduino uno power supply
@@ -1241,7 +1242,7 @@ Another very important item when working with Arduino is a solderless breadboard
 
 
 
-![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/breadboard-power-direction.jpg?resize=800%2C524&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/breadboard-power-direction.jpg?resize=800%2C524&ssl=1)
+![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/breadboard-power-direction.jpg?resize=800%2C524&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/breadboard-power-direction.jpg?resize=800%2C524&ssl=1) [55]
 
 
 
@@ -1250,13 +1251,13 @@ On a side note, the breadboard is not powered on its own and needs power brought
 
 
 
-![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/jumper-wires-for-arduino-uno-projects.jpg?resize=800%2C485&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/jumper-wires-for-arduino-uno-projects.jpg?resize=800%2C485&ssl=1)
+![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/jumper-wires-for-arduino-uno-projects.jpg?resize=800%2C485&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/jumper-wires-for-arduino-uno-projects.jpg?resize=800%2C485&ssl=1) [56]
 
 
 breadboard jumper wires for arduino uno board
 Here is a visual of what a completed Arduino circuit looks like when connected to a breadboard.
 
-![https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-breadboard-switch.jpg?resize=800%2C550&ssl=1](https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-breadboard-switch.jpg?resize=800%2C550&ssl=1)
+![https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-breadboard-switch.jpg?resize=800%2C550&ssl=1](https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-breadboard-switch.jpg?resize=800%2C550&ssl=1) [57]
 arduino-uno-breadboard-switch
 
 
@@ -1267,7 +1268,7 @@ Once the circuit has been created on the breadboard, you’ll need to upload the
 
 
 https://www.arduino.cc/en/Main/Software
-![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/19-button-sketch.png?resize=608%2C800&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/19-button-sketch.png?resize=608%2C800&ssl=1)
+![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/19-button-sketch.png?resize=608%2C800&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/19-button-sketch.png?resize=608%2C800&ssl=1) [58]
 arduino uno sketch blink an LED with switch
 
 Every Arduino sketch has two main parts to the program:
@@ -1285,7 +1286,7 @@ FREE EBOOK (PDF) – Ultimate Beginners Guide To Arduino
 Arduino Projects
 You may be wondering what an Arduino board can do besides blink an LED. Below are some example projects which help to showcase how truly amazing this board is and the capabilities of it.  If you’re looking for more project ideas, check out sites such as Instructables or Make Magazine which are loaded with helpful tutorials.
 
-![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/01/mothbot-instructables.jpg?resize=620%2C465&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/01/mothbot-instructables.jpg?resize=620%2C465&ssl=1)
+![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/01/mothbot-instructables.jpg?resize=620%2C465&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/01/mothbot-instructables.jpg?resize=620%2C465&ssl=1) [58]
 Arduino Light Following Robot - Instructables.com
 
 Arduino Light Following Robot – Instructables
@@ -1293,7 +1294,7 @@ Arduino Light Following Robot – Instructables
 arduino based drone quadcopter
 
 
-![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/F1TN5XUIPMVDHQ3.MEDIUM.jpg?resize=620%2C465&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/F1TN5XUIPMVDHQ3.MEDIUM.jpg?resize=620%2C465&ssl=1)
+![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/F1TN5XUIPMVDHQ3.MEDIUM.jpg?resize=620%2C465&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/F1TN5XUIPMVDHQ3.MEDIUM.jpg?resize=620%2C465&ssl=1) [59]
 
 
 
@@ -1312,7 +1313,7 @@ Next we will help to highlight some of the most common tools you will need when 
 arduino uno projects tools
 
 
-![https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/tool-collection.jpg?resize=800%2C761&ssl=1](https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/tool-collection.jpg?resize=800%2C761&ssl=1)
+![https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/tool-collection.jpg?resize=800%2C761&ssl=1](https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/tool-collection.jpg?resize=800%2C761&ssl=1) [60]
 
 
 Needle-nose Pliers
@@ -1340,7 +1341,7 @@ Arduino Sensors
 If you want your Arduino to sense the world around it, you will need to add a sensor.  There are a wide range of sensors to choose from and they each have a specific purpose.  Below you will find some of the commonly used sensors in projects.
 
 
-![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/10346-01.jpg?w=600&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/10346-01.jpg?w=600&ssl=1)
+![https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/10346-01.jpg?w=600&ssl=1](https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/10346-01.jpg?w=600&ssl=1) [61]
 
 
 Distance Ranging Sensor
@@ -1361,7 +1362,7 @@ Electronics Retailers
 Below are some of our favorite places we tend to go when we need makerspace materials or electronic components.
 
 
-![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/sensors.jpg?resize=800%2C277&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/sensors.jpg?resize=800%2C277&ssl=1)
+![https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/sensors.jpg?resize=800%2C277&ssl=1](https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/sensors.jpg?resize=800%2C277&ssl=1) [62]
 
 
 Adafruit
@@ -1375,20 +1376,20 @@ Mouser
 Conclusion
 
 
-![https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-breadboard-300w.jpg?resize=331%2C241&ssl=1](https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-breadboard-300w.jpg?resize=331%2C241&ssl=1)
+![https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-breadboard-300w.jpg?resize=331%2C241&ssl=1](https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/02/arduino-uno-breadboard-300w.jpg?resize=331%2C241&ssl=1) [63]
 
 
 arduino-uno-breadboard-300w
 
 Are you ready to create your first Arduino project?
 
-  Our next post called Simple Arduino Projects For Beginners will walk you step by step from setup to completion.  These simple Arduino projects are a great way to get your feet wet and learn about the board and coding language.
+  Our next post called Simple Arduino Projects For Beginners will walk you step by step from setup to completion.  These simple Arduino projects are a great way to get your feet wet and learn about the board and coding language. [64]
 
 
 9. Breadboard:
 ---------------
 
-![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP)
+![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA39jZoH-96rWJ38coGjFjXCCwVGtBlCI1-KaIXv9ITVpIS2wP) [65]
 
 
 
@@ -1403,13 +1404,13 @@ Wires are components used with a breadboard to create a functioning circuit. Use
 Power Supply and other components.
 ----------------
 
-A breadboard has a long row of holes or nodes at the top and bottom of the board. This serves as an area for power supply additions for circuits. A special attachable battery is one type of power supply and provides energy to light up lights, send information or complete a circuit.
+A breadboard has a long row of holes or nodes at the top and bottom of the board. This serves as an area for power supply additions for circuits. A special attachable battery is one type of power supply and provides energy to light up lights, send information or complete a circuit. [66]
 
 10. Relay
 -----------------
 A relay is an electromagnetic switch operated by a relatively small electric current that can turn on or off a much larger electric current. The heart of a relay is an electromagnet (a coil of wire that becomes a temporary magnet when electricity flows through it).
 
-When the current is switched off, the contacts open again, switching the circuit off. A useful property of relays is that the circuit powering the coil is completely separate from the circuit switched on by the relay. For this reason relays are used where a safe low-voltage circuit controls a high-voltage circuit.
+When the current is switched off, the contacts open again, switching the circuit off. A useful property of relays is that the circuit powering the coil is completely separate from the circuit switched on by the relay. For this reason relays are used where a safe low-voltage circuit controls a high-voltage circuit. [67]
 
 11.Limit switches
 ----------------
@@ -1418,7 +1419,7 @@ A limit switch is an electro-mechanical device that consists of an actuator mech
 Limit switches are used in an assortment of applications and environments due to their ruggedness, simplicity of installation and reliability of operation. 
 
 
-![http://www.galco.com/images/mcro/glaa001e7b_p.jpg](http://www.galco.com/images/mcro/glaa001e7b_p.jpg)
+![http://www.galco.com/images/mcro/glaa001e7b_p.jpg](http://www.galco.com/images/mcro/glaa001e7b_p.jpg) [68]
 
 
 
@@ -1456,19 +1457,21 @@ About This Book: Catalog Entry
 
 View All Images: All Images From Book]
  
-blog.robotiq.com/parallelrobotgripperwork
-www.creativemechanism.com/actuatorsmechanismprinciple
-www.elcropus.com/irsensors
-www.globalspec.com/rackandpiniongearsinformations
-www.instuctables.com/basicpulleymechanism
-www.skillbank.com/controllingservomechanismwithanardiunomicrocontroller
-www.makerspace.com/arduinounoforbeginners-projects,programmingandparts
-components101.com/hc-sr04ultrasonicsensor
-www.techwalla.com/thefunctionsofabreadboard
-https://cdn-learn.adafruit.com/downloads/pdf/breadboards-for-begineers.pdf
-https:www.pfri.uniri.hr/~bopri/documents/16-ME-tal_001.pdf
-www.galco.com/limitswitches
-
+[5],[6],[7],[8] blog.robotiq.com/parallelrobotgripperwork
+[9],[10],[11],[12],[13] www.creativemechanism.com/actuatorsmechanismprinciple
+[14],[15],[16],[17],[18] www.elcropus.com/irsensors
+[19] components101.com/hc-sr04ultrasonicsensor
+[20],[21],[22],[23],[24] www.globalspec.com/rackandpiniongearsinformations
+[25],[26],[27],[28],[28],[29],[30],[31],
+[32],[33],[34],[35],[36],[37],[38],[39],
+[40],[41],[42] www.instuctables.com/basicpulleymechanism
+[43],[44],[45],[46],[47],[48],[49],[50] www.skillbank.com/controllingservomechanismwithanardiunomicrocontroller
+[51],[52],[53],[54],[55],[56],[57],[58],
+[59],[60],[61],[62],[64]www.makerspace.com/arduinounoforbeginners-projects,programmingandparts
+[66] www.techwalla.com/thefunctionsofabreadboard
+[67] https://cdn-learn.adafruit.com/downloads/pdf/breadboards-for-begineers.pdf
+[68] www.galco.com/limitswitches
+[*] https://www.pfri.uniri.hr/~bopri/documents/16-ME-tal_001.pdf
 
 Youtube videos
 --------------
