@@ -1421,6 +1421,22 @@ Limit switches are used in an assortment of applications and environments due to
 
 ![http://www.galco.com/images/mcro/glaa001e7b_p.jpg](http://www.galco.com/images/mcro/glaa001e7b_p.jpg) [68]
 
+3.Conveyor belt
+-----------------
+
+
+
+![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FS5VvV4JrIRIPq8wIxSqnRz0W5kxgeap5KLAmuTteaxly8YP](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FS5VvV4JrIRIPq8wIxSqnRz0W5kxgeap5KLAmuTteaxly8YP)
+ [4] 
+     fig 3.conveyor belt
+
+
+
+
+---------------
+Belt conveyor is a machine taking friction as the driving force to transport materials in continous way. The equipment consists of frame, conveyor belt , support,roller, tensioning  device , driving device etc.
+It can also work with production process in production system to have stream lined conveying line.[3]
+
 
 
 References :
