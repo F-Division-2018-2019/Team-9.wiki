@@ -1,1 +1,51 @@
-a
+
+Objectives
+
+1)cost
+
+2)saftey
+
+3)user friendly
+
+4)capability
+
+Weightage
+
+
+objectives
+
+weightage
+
+
+cost 8 
+saftey 9 
+user friendly 6 
+capability 7 
+
+Design Idea 1
+
+Vertical lift conveyor
+
+
+
+PUGH CHART
+
+
+Objectives
+
+Design 1
+
+Design 2
+
+Design 3
+
+Design 4
+
+
+Cost Datum ++ -- + 
+Saftey Datum + ++ + 
+User friendly Datum - - - 
+Capability Datum + + + 
++ve 0 32 24 24 
+-ve 0 6 22 6 
+Total 0 26 2 18 
