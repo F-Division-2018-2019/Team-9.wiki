@@ -69,9 +69,9 @@ TOTAL| 0 |24 |-3| 15
 
 DESIGN NUMBER|SCORE|JUSTIFICATION
 -------------|------|---------------
-DESIGN 2      | +   | Because the design requires motors,sensors and geared wheels, the cost will be more. 
+DESIGN 1     | +   | Because the design requires motors,sensors and geared wheels, the cost will be more. 
 DESIGN 3       | --  | Because Drones require propellers ,motors and sensor, the total cost will be more. 
-DESIGN 3       | ++   | The components to be used in this system are of affordable price. 
+DESIGN 2       | ++   | The components to be used in this system are of affordable price. 
 
 
 
