@@ -16,7 +16,6 @@
 
 Objective|Weightage
 -----------------
-
 Cost| 9 
 Safety| 5 
 Speed| 7 
@@ -24,7 +23,6 @@ Portability| 3
 
 Conceptual Designs:
 ---------------------
-
 Design Idea 1
 -------------------------
 
@@ -50,7 +48,6 @@ Design Idea 3
 
 Design Idea 4
 --------------------
-
 •Uses a hook in order to pick and unpick the cargo.
 •The cargo box is mounted with an Screw hook and the robot picks it up using another.
 •Uses Geared Wheels and DC motors for locomotion.
@@ -62,8 +59,8 @@ PUGH CHART
 OBJECTIVE
 
 DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4
--------------------------------------------------------------
-COST|DATUM |+ |-- |++ 
+-------------|-------------|-------------|----------------------
+COST   |DATUM |+ |-- |++ 
 SAFETY |DATUM| +| - |++ 
 SPEED |DATUM| + |++| - 
 PORTABILITY |DATUM |+ |++ |-- 
@@ -74,9 +71,9 @@ TOTAL| 0 |24 |-3| 15
 
 DESIGN NUMBER|SCORE|JUSTIFICATION
 -------------|------|---------------
-DESIGN 2| +| Because the design requires motors,sensors and geared wheels, the cost will be more. 
-DESIGN 3| --| Because Drones require propellers ,motors and sensor, the total cost will be more. 
-DESIGN 3| ++| The components to be used in this system are of affordable price. 
+DESIGN 2      | +   | Because the design requires motors,sensors and geared wheels, the cost will be more. 
+DESIGN 3       | --  | Because Drones require propellers ,motors and sensor, the total cost will be more. 
+DESIGN 3       | ++   | The components to be used in this system are of affordable price. 
 
 
 
