@@ -1,0 +1,12 @@
+a. Sprint Planning
+------------------
+i. Flow Chart
+ii. Circuit Diagram 
+iii. BoM
+iv. 3D Modelling
+
+b. Sprint Building 
+-------------------
+
+c. Sprint Testing
+---------------------- 
