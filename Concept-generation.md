@@ -15,7 +15,7 @@
 ----------
 
 Objective|Weightage
------------------
+---------|--------
 Cost| 9 
 Safety| 5 
 Speed| 7 
@@ -48,10 +48,8 @@ Design Idea 3
 
 Design Idea 4
 --------------------
-•Uses a hook in order to pick and unpick the cargo.
-•The cargo box is mounted with an Screw hook and the robot picks it up using another.
-•Uses Geared Wheels and DC motors for locomotion.
-•A flexible link is mounted on the clamp for picking.
+•pic and place rope robot
+•with a robotic arm
 
 PUGH CHART
 ---------------
