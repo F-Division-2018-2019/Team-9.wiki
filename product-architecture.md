@@ -8,10 +8,10 @@ Subsystems list:
 Interaction between the subsystems:
 Sb1	|Sb2|	Sb3
 --------|---|-------------
-Data	|0	|1
-Material|	1|	0
-Energy|	1	|0
-Spatial	|1	|0
+Data	|0   |1
+Material|1  |0
+Energy  |1   |0
+Spatial	|1   |0
 
 Justification
 --------------------
